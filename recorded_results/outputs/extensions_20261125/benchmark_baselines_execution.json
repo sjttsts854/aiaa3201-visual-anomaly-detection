@@ -1,9 +1,0 @@
-{
-  "started_utc": "2026-11-25T13:49:00.9130735Z",
-  "finished_utc": "2026-11-25T13:51:46.2378986Z",
-  "exit_code": 0,
-  "source_sha256": "86feac02425a9da408e58dd91bce70ada7e74268d7c38563b8bef39e5c510fc5",
-  "log": "outputs/extensions_20261125/benchmark_baselines_execution.log",
-  "authorized_scope": "six methods, six categories, 20 calibration images, one warmup and three measured rounds",
-  "quiet_guard": "benchmark refuse_concurrent_workloads uses psutil; CIM inventory unavailable due access restriction"
-}

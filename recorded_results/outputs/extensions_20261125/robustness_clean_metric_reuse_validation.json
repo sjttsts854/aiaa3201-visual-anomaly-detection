@@ -1,8 +1,0 @@
-{
-  "status": "passed",
-  "scope": "CPU integration check using existingclean reference outputs; no new model inference",
-  "maps_exactly_compared": 200,
-  "native_rendering_example_bitwise_equal": true,
-  "source_metrics_sha256": "d4d6e99fdae22b429f1154f6cca1e43c84a7001f9f6b0562986fd59bf7eda4bb",
-  "seconds": 1.2056610584259033
-}

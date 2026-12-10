@@ -1,9 +1,0 @@
-{
-  "pid": 10456,
-  "create_time": 1795613178.2742786,
-  "role": "fresh isolated archive10-method GPU/CPU validation",
-  "started_unix": 1795613179.0221114,
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: '<PROJECT_ROOT>\\\\outputs\\\\extensions_20261125\\\\demo\\\\unpacked_cb0350d48608_20261125T132619731203Z\\\\anomaly_demo_expanded\\\\.cache\\\\torch\\\\hub\\\\facebookresearch_dinov2_main\\\\dinov2\\\\eval\\\\segmentation_m2f\\\\models\\\\plugins\\\\msdeformattn_pixel_decoder.py'",
-  "exit_code": 1,
-  "completed_unix": 1795613181.006109
-}

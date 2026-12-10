@@ -118,7 +118,7 @@ def _normalized_config(job, manifest, implementation):
             "category_manifest_sha256":digest(record), "implementation_sha256":implementation,
             "test_count":sum(map(len,record["test"].values())),
             "cache_timing_note":"Per-image wall times may use cached features and are diagnostic only",
-            "test_settings_predeclared":"extensions/EXECUTION_PLAN.md"}
+            "test_settings_predeclared":"extensions/run_dino.py"}
     return json.loads(json.dumps(config))
 
 

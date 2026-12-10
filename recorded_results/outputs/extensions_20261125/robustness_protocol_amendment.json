@@ -1,9 +1,0 @@
-{
-  "timestamp_utc": "2026-11-25T10:52:39.504346+00:00",
-  "change": "Native-all pixel AUROC/AP/AUPRO and deferred CPU evaluation; fixed corruption and reference protocols unchanged",
-  "reason": "Scientific review: preserve native GT components and distinguish diagnostic grid metrics from formal completion",
-  "formal_prediction_records_before_change": 0,
-  "diagnostic_prediction_records_before_change": 0,
-  "previous_sha256": "c040571c67af97f6a855f04f55274b597ffd0153d74d1f5650aea290dbaa9cf7",
-  "current_sha256": "6671380164ea8c2c208eeb13d440b085f0e251aa560a0bd0391211c7d3555677"
-}

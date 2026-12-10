@@ -190,7 +190,7 @@ def build():
     line()
     line('Memory uses 42 fresh Python workers (seven methods × six categories), each with one backbone and one bank. CPU columns use the Windows process-lifetime peak working set, including shared/private resident pages, imports, model load, bank construction and queries. They are not total system RAM. CUDA query peak comes from measured timing blocks; all-phase allocated/reserved peaks come from the fresh workers and exclude non-PyTorch driver allocations. Bank payload is only retained float32 vectors. No repeated-memory SD or uncertainty claim is available.')
     line()
-    from extensions.build_report_assets import validated_timing,validated_memory,DINO_METHODS
+    from extensions.resource_validation import validated_timing,validated_memory,DINO_METHODS
     timing_path=BASE/'efficiency_expanded.json';memory_path=BASE/'memory_profiles/summary.json'
     timing,te=validated_timing(load(timing_path) if timing_path.exists() else {},required)
     memory,me=validated_memory(load(memory_path) if memory_path.exists() else {},required)

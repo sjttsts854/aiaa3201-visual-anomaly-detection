@@ -1,25 +1,51 @@
+# Local environments and generated experiment artifacts
 .venv/
 .venv-repro/
 .cache/
-data/
+/data/
 /outputs/
-third_party/
+/third_party/
 __pycache__/
 .pytest_cache/
 *.pyc
-tmp/
-submission/*.zip
-output/pdf/*.log
-output/pdf/*.blg
+/tmp/
+/submission/
+/output/
+/recorded_results/
+/provenance/
+/report/
+/report_expanded/
 
+# Local credentials and publication state
 .env
 .env.*
 *.pem
 *.key
 /publication_state.json
+/demo_catalog.json
 
-/report_expanded/*.log
-/report_expanded/*.aux
-/report_expanded/*.out
-/report_expanded/*.blg
-/report_expanded/*.bbl
+# Historical reports, review notes, and delivery helpers retained locally
+/README_CORE.md
+/README_EXPANDED.md
+/README_RESULTS_ZH.md
+/RELEASE_REVIEW.md
+/extensions/BASELINES.md
+/extensions/BLOCKERS.json
+/extensions/CLIP_PROVENANCE.md
+/extensions/DEMO_BUILD.md
+/extensions/DINO_NOTES.md
+/extensions/EXECUTION_PLAN.md
+/extensions/METRICS_AND_RELIABILITY.md
+/extensions/PUBLICATION_REVIEW.md
+/extensions/REQUIREMENTS_CHECKLIST.md
+/extensions/ROBUSTNESS_NOTES.md
+/extensions/WORK_LOG.md
+/extensions/build_report_assets.py
+/extensions/delivery_audit.py
+/extensions/demo_unpacked_validation.py
+/extensions/package_expanded_demo.py
+/extensions/package_review.py
+/extensions/write_completion_zh.py
+/package_demo.py
+/package_pipeline.py
+/package_submission.py

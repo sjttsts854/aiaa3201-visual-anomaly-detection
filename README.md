@@ -1,67 +1,156 @@
 # Few-Shot Industrial Visual Anomaly Detection
 
-AIAA3201 Introduction to Computer Vision, Project 2. This controlled VisA study
-examines normal-memory compression, frozen-feature representations, and the gap
-between anomaly ranking and calibrated OK/NG decisions.
+Code for AIAA3201 Project 2 by **Jiatong SHEN (50027187)** and
+**Kingfung LUO (50012352)**.
 
-**Scope:** 882 clean configurations (360 original + 522 additional), 684 scheduled
-native AP/AUPRO evaluations, 228 robustness configurations including 36 clean
-controls, and separate mechanism, reliability, timing, and memory analyses.
-**AnomalyCLIP and Direction D are not evaluated:** official assets were unavailable.
+This repository implements the RGB template baseline, official AnomalyDINO
+inference, and normal-memory selection for few-shot industrial inspection on VisA.
+The main extension is **Direction E: Memory & Efficiency**, retaining 25% of
+normal patch vectors through reference/view grouping, PCA foreground allocation,
+and coverage selection.
 
-## Read and reproduce
+The repository contains source code, tests, dependency specifications, and this
+guide. Reports, experiment records, datasets, weights, and packaged demos are
+kept separately. Commands below generate results locally in `outputs/`.
 
-- [Report PDF](report_expanded/main.pdf) and [LaTeX source](report_expanded/main.tex): eight body pages plus references.
-- [Complete reproduction instructions](README_EXPANDED.md), including environment, training and evaluation commands.
-- [Core setup instructions](README_CORE.md): pinned upstream source, data and backbone preparation.
-- [Chinese results overview](README_RESULTS_ZH.md).
-- [Experiment tables and analysis](recorded_results/outputs/extensions_20261125/analysis/EXPERIMENT_SUPPLEMENT.md).
-- [All clean results CSV](recorded_results/outputs/extensions_20261125/analysis/expanded_runs.csv).
-- [Robustness results](recorded_results/outputs/extensions_20261125/runs_robustness/summary.json).
-- [Execution plan](extensions/EXECUTION_PLAN.md) and [requirement checklist](extensions/REQUIREMENTS_CHECKLIST.md).
-- [Attribution and upstream licenses](NOTICE.md).
+## Setup
 
-## Main measured results
+Run commands from the repository root in a Python 3.12 environment. The recorded
+CUDA environment uses PyTorch 2.11.0+cu130 and torchvision 0.26.0+cu130 on an RTX 5080.
+The template baseline runs on CPU; the documented DINO experiment/demo path uses CUDA.
 
-Required six categories, 8-shot, equal category weights and three reference seeds.
-AUROC is a ranking metric, not classification accuracy. Reported differences are
-descriptive; these experiments do not establish statistical significance.
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install torch==2.11.0+cu130 torchvision==0.26.0+cu130 --index-url https://download.pytorch.org/whl/cu130
+python -m pip install -r requirements-expanded.txt
+python setup_sources.py
+python bootstrap_model.py
+python download_data.py
+python prepare_data.py
+```
 
-| Method | Image AUROC (%) | Pixel AP (%) | AUPRO@0.30 (%) |
-| --- | ---: | ---: | ---: |
-| Official AnomalyDINO, full bank | 96.62 | 48.64 | 95.14 |
-| Foreground-budget bank, 25% retained | 96.60 | 48.60 | 95.02 |
-| Two-layer DINO features | 96.87 | 49.12 | 95.30 |
-| Synthetic-defect scoring head | 76.12 | 39.76 | 57.37 |
-| CAE, extra 128 normal training images | 77.22 | 4.74 | 52.79 |
+The setup scripts pin upstream sources and verify downloaded assets.
+`requirements-expanded-lock.txt` records the expanded experiment environment;
+`requirements-repro-lock.txt` records the core environment. Data, sources, model
+weights, and caches are created locally and excluded from version control.
 
-The 25% bank reduces vector payload by 75% and measured fresh-feature latency
-from 166.22 to 76.73 ms/image. This is not a 75% reduction in RAM or VRAM.
-Under the fixed rotation-plus-canvas-scaling perturbation, full/compressed FPR
-increases to 40.28/48.61%. Twelve-category 8-shot image AUROC is 92.95/92.87%.
-See the report for fitting budgets, negative results, and protocol limitations.
+## Core experiments
 
-![Actual cross-category missed defects](report_expanded/assets/failures_compact.png)
+```powershell
+python run_suite.py --stage full
+python audit_results.py --stage full
+python final_analysis.py
+python benchmark_efficiency.py
+python final_figures.py
+python compare.py --category candle --shot 1 --seed 0
+```
 
-## Recorded results and large artifacts
+The full suite evaluates five methods: RGB template, full AnomalyDINO, random 25%
+memory, grouped coverage 25%, and foreground-budgeted coverage 25%. It uses:
 
-`recorded_results/outputs/` contains historical evidence, including failures.
-Do not copy it into an active `outputs/` directory or use it to resume a new run.
-Local absolute path prefixes are redacted in this public copy; measured values
-and reference filenames are preserved. [Publication provenance](provenance/PUBLIC_COPY.md)
-explains original versus public file hashes.
+- The official VisA `1cls` split for candle, capsules, cashew, chewinggum, fryum,
+  and pipe_fryum.
+- 1/2/4/8 normal references and three matched deterministic selections, seeds 0/1/2.
+- Twenty separate normal training images per category for the 95th-percentile
+  decision threshold. Calibration images never enter the reference bank.
+- Frozen DINOv2 ViT-S/14, short edge 448, float32 features, and CPU FAISS.
+- Image and native-resolution pixel AUROC, including normal-image zero masks.
+  Categories are averaged within each seed; reported variation is population SD
+  across the three seed means.
 
-Dataset images, raw raster maps, feature caches and local environments are not
-part of this repository. Prepare upstream sources, data and weights using the
-documented commands. The updated report PDF and LaTeX source are available in
-[Release v1.0.1](https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection/releases/tag/v1.0.1).
-The validated demo ZIP and video remain available in
-[Release v1.0.0](https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection/releases/tag/v1.0.0).
-[Release-artifact metadata](provenance/release_assets.json) records their hashes.
+This produces 360 method/category/shot/seed configurations. Completed compatible
+runs are skipped. Keep raw maps for later native pixel evaluation. Run experiment
+and benchmark jobs sequentially; benchmark after other workloads finish.
 
-The demo supports ten methods and 114 calibrated configurations. Its original
-fresh-unpack check reproduced ten fixed cases exactly using the existing dependency
-environment; a clean dependency installation has not been validated.
+## Optional extensions
 
-Public repository: https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Group: Jiatong SHEN (50027187) and Kingfung LUO (50012352).
-No arXiv submission has occurred.
+The `extensions/` modules cover two-layer features, foreground-only memory,
+memory-budget ablations, SSIM/ECC baselines, a synthetic-defect scoring head,
+an extra-data autoencoder, 12-category evaluation, robustness, and selective
+prediction. The autoencoder uses 128 normal training images and is a separate
+training regime from the k-shot methods.
+
+After completing the core suite:
+
+```powershell
+python -m extensions.prepare_extended_data
+python -m extensions.run_dino --stage all --skip-pixel
+python -m extensions.run_baselines --stage template --skip-pixel
+python -m extensions.run_baselines --stage cae --skip-pixel
+python -m extensions.run_baselines --stage synthetic --skip-pixel
+python extensions/run_robustness.py --skip-pixel
+
+python -m extensions.run_baselines --stage template --evaluate-only
+python -m extensions.run_baselines --stage cae --evaluate-only
+python -m extensions.run_baselines --stage synthetic --evaluate-only
+python -m extensions.evaluate_completed --watch
+python extensions/run_robustness.py --evaluate-only --pixel-mode native-all --metric-device cpu
+python -m extensions.ext_evaluate --legacy
+python -m extensions.evaluate_retained_template
+python -m extensions.reliability
+python -m extensions.conformal_supplement
+python -m extensions.summarize_twelve_reliability
+python -m extensions.analyze_threshold_transfer
+python -m extensions.template_mechanism
+python -m extensions.audit_template_mechanism --require-complete
+python -m extensions.analyze_expanded --require-complete
+python -m extensions.analyze_baselines
+
+python -m extensions.benchmark_expanded
+python -m extensions.benchmark_baselines
+python -m extensions.profile_memory --run
+python -m extensions.write_supplement
+```
+
+`--skip-pixel` separates inference from the later native pixel evaluation; complete
+both stages before reporting results. Expanded outputs are written to
+`outputs/extensions_20261125/`. The supplement and CSV tables are generated under
+its `analysis/` directory. AP/AUPRO use native masks and unchanged scores;
+reliability analyses retain the normal-calibrated thresholds.
+
+Optional AnomalyCLIP/fusion adapters are provided in `clip_setup.py`,
+`clip_method.py`, and `run_clip.py` under `extensions/`. They require authentic
+official checkpoints and are not included in the reported experiments. Use
+`python -m extensions.clip_setup --help` for asset setup and
+`python -m extensions.run_clip --stage check` to verify local resources.
+
+## Demo
+
+After core inference has saved references and thresholds, launch the GUI or
+process one image:
+
+```powershell
+python demo.py
+python demo.py --image data/course_view/candle/test/bad/068.JPG --category candle --method balanced_memory
+```
+
+The demo returns an anomaly score, calibrated OK/NG decision, and heatmap. Select
+the product category explicitly. For completed expanded configurations, calibrate
+the interactive inference policy and launch the expanded demo:
+
+```powershell
+python -m extensions.demo_expanded --calibrate
+python -m extensions.demo_expanded --list
+python -m extensions.demo_expanded
+```
+
+## Code and checks
+
+| Files | Purpose |
+| --- | --- |
+| `protocol.py`, `prepare_data.py` | Data splits, reference selections, calibration separation |
+| `template.py`, `memory_selection.py` | Template baseline and memory selection |
+| `run_experiment.py`, `run_suite.py` | Official AnomalyDINO adaptation and core experiments |
+| `metrics.py`, `audit_results.py` | Metrics and experiment consistency checks |
+| `extensions/extra_metrics.py`, `extensions/ext_evaluate.py` | Native AP/AUPRO evaluation |
+| `extensions/resource_validation.py` | Complete timing-grid and isolated-memory validation |
+| `extensions/tests/` | Automated metric, calibration, and corruption tests |
+
+```powershell
+python -m pytest extensions/tests
+python -m extensions.baseline_validation
+python -m extensions.dino_validation --gpu
+```
+
+See [NOTICE.md](NOTICE.md) for upstream sources, pinned revisions, and attribution.
