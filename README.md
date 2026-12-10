@@ -9,9 +9,10 @@ The main extension is **Direction E: Memory & Efficiency**, retaining 25% of
 normal patch vectors through reference/view grouping, PCA foreground allocation,
 and coverage selection.
 
-The repository contains source code, tests, dependency specifications, and this
-guide. Reports, experiment records, datasets, weights, and packaged demos are
-kept separately. Commands below generate results locally in `outputs/`.
+The repository contains source code, tests, dependency specifications, this
+guide, and a small gallery of visual results. Reports, full experiment records,
+datasets, weights, and packaged demos are kept separately. Commands below
+generate results locally in `outputs/`.
 
 ## Setup
 
@@ -62,6 +63,54 @@ memory, grouped coverage 25%, and foreground-budgeted coverage 25%. It uses:
 This produces 360 method/category/shot/seed configurations. Completed compatible
 runs are skipped. Keep raw maps for later native pixel evaluation. Run experiment
 and benchmark jobs sequentially; benchmark after other workloads finish.
+
+## Representative visual results
+
+These saved VisA predictions compare the official **Full DINO** bank with
+**Balanced 25%** memory. Each figure shows the input, ground-truth defect overlay,
+and both methods' heatmaps. `s` is the image anomaly score and `t` is the
+category- and method-specific threshold: **NG when `s > t`, otherwise OK**.
+Brighter heatmap regions indicate a stronger anomaly response.
+
+### Detected defect
+
+Cashew, 8-shot, seed 0: both methods detect the defective image and respond near
+the annotated blemishes. The compressed bank preserves this successful detection.
+
+![Cashew defect: input, ground-truth annotation, and Full DINO versus Balanced 25% heatmaps with NG decisions](docs/images/cashew_detected_defect.png)
+
+### Correctly accepted normal image
+
+Candle, 8-shot, seed 0: both methods return OK. The ground-truth mask is empty.
+The heatmaps respond to legitimate product boundaries, while both image scores
+remain below their thresholds.
+
+![Normal candles: empty defect annotation and Full DINO versus Balanced 25% heatmaps with OK decisions](docs/images/candle_normal.png)
+
+The two examples above are the lower-median-score images among the full bank's
+correct predictions for their category and label. Heatmap display ranges are
+fixed at zero to 1.5 times each method's calibration threshold; images are not
+normalized separately.
+
+### Difficult cases across all six categories
+
+At 1-shot, seed 0, the gallery below shows each category's lowest-scoring
+defective image under Full DINO. All six are missed by the full bank. Balanced
+25% detects the selected capsules defect but still misses the other five.
+Cyan insets enlarge the largest annotated defect region. These examples show
+that compression can retain both useful responses and small-defect limitations.
+
+![Six difficult VisA cases with input, defect annotation, zoomed regions, and paired full-bank and compressed-bank predictions](docs/images/difficult_cases.png)
+
+After completing the core suite, regenerate the galleries from saved predictions:
+
+```powershell
+python -m extensions.qualitative
+python -m extensions.qualitative_successes
+```
+
+The generated figures are saved under `outputs/extensions_20261125/qualitative/`.
+Example images and masks are from VisA (CC BY 4.0); see [NOTICE.md](NOTICE.md).
 
 ## Optional extensions
 

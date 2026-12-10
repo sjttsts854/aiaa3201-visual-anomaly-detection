@@ -26,5 +26,11 @@ Datasets, pretrained weights, and upstream repositories are obtained separately
 by the setup scripts. Retain the licenses distributed with those resources when
 redistributing them.
 
+The README figures in `docs/images/` use VisA images and ground-truth masks
+(Amazon Science; CC BY 4.0). They are resized, annotated, and overlaid with saved
+model predictions; the difficult-case figure also includes cropped zooms.
+The rendering code is in `extensions/qualitative.py` and
+`extensions/qualitative_successes.py`.
+
 Authors: Jiatong SHEN (50027187) and Kingfung LUO (50012352).
 No additional license is assigned to the students' original work.
