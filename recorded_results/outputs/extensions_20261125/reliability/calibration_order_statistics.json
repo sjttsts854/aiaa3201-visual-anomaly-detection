@@ -1,0 +1,80 @@
+{
+  "kind": "analytic finite-sample derivation and fixed Uniform toy sanity check",
+  "is_project_or_visa_experiment": false,
+  "project_results_read": false,
+  "project_settings_changed": false,
+  "n_calibration": 20,
+  "percentile": 95,
+  "decision": "NG iff new normal score > threshold",
+  "numpy_default_method_verified": "linear",
+  "index_identity": {
+    "zero_based_virtual_index": 18.05,
+    "exact_index": "361/20",
+    "lower_one_based_order_statistic": 19,
+    "upper_one_based_order_statistic": 20,
+    "lower_weight": "19/20",
+    "upper_weight": "1/20",
+    "threshold": "(19/20) X_(19) + (1/20) X_(20)"
+  },
+  "uniform_analytic": {
+    "assumptions": "20 IID Uniform[0,1] calibration scores and an independent Uniform[0,1] normal test score; fixed scoring function independent of calibration",
+    "order_statistic_identity": "E[X_(k)] = k/(n+1), from the Beta(k,n+1-k) order-statistic density",
+    "expected_threshold_exact": "127/140",
+    "expected_false_alarm_exact": "13/140",
+    "expected_false_alarm_probability": 0.09285714285714286,
+    "expected_false_alarm_percent": 9.285714285714286,
+    "maximum_threshold_false_alarm_exact": "1/21",
+    "maximum_threshold_false_alarm_percent": 4.761904761904762,
+    "interpretation": "Marginal expectation over randomly drawn calibration sets; not a bound conditional on a particular realized calibration set"
+  },
+  "general_continuous_cdf": {
+    "assumptions": "IID scores from the same continuous normal-score distribution, with scoring function independent of calibration",
+    "marginal_false_alarm_bounds_exact": [
+      "1/21",
+      "2/21"
+    ],
+    "marginal_false_alarm_bounds": [
+      0.047619047619047616,
+      0.09523809523809523
+    ],
+    "proof": "X_(19) <= tau <= X_(20). Thus 1-F(X_(20)) <= P(Y>tau | calibration) <= 1-F(X_(19)). Averaging over calibration gives 1/21 <= E[1-F(tau)] <= 2/21 by the uniform rank/order-statistic identity.",
+    "nonlinear_interpolation_warning": "In general F(0.95 X_(19)+0.05 X_(20)) is not 0.95 F(X_(19))+0.05 F(X_(20)); therefore9.285714% is not a distribution-free exact value.",
+    "fixed_calibration_warning": "The numeric1/21 and2/21 bounds are marginal, not bounds on the conditional FPR for every individual calibration set."
+  },
+  "toy_monte_carlo": {
+    "seed_fixed_before_run": 3201,
+    "calibration_sets": 20000,
+    "scores_per_set": 20,
+    "distribution": "IID Uniform[0,1]",
+    "bit_generator": "PCG64",
+    "estimator": "Average known conditional false-alarm probability1-threshold; no project data or anomalies used",
+    "linear_percentile": {
+      "mean_false_alarm_probability": 0.09314228252476318,
+      "mean_percent": 9.314228252476319,
+      "monte_carlo_standard_error": 0.00043299816725361247,
+      "sample_standard_deviation": 0.06123518806127525,
+      "analytic_expectation": 0.09285714285714286,
+      "analytic_exact_fraction": "13/140",
+      "difference_in_monte_carlo_standard_errors": 0.6585239596483418
+    },
+    "maximum_threshold": {
+      "mean_false_alarm_probability": 0.047692874736073435,
+      "mean_percent": 4.769287473607344,
+      "monte_carlo_standard_error": 0.00031983146704616516,
+      "sample_standard_deviation": 0.04523099983703704,
+      "analytic_expectation": 0.047619047619047616,
+      "analytic_exact_fraction": "1/21",
+      "difference_in_monte_carlo_standard_errors": 0.2308313115893683
+    },
+    "maximum_numpy_vs_order_formula_error": 3.3306690738754696e-16,
+    "all_samplewise_order_bounds_pass": true,
+    "role": "Sanity check only; the exact calculation is the proof and the simulation does not diagnose project failure causes"
+  },
+  "project_limitations": "The prescribed first20 sorted normal training images are not established to be exchangeable with normal test images. This toy neither guarantees project FPR nor identifies the cause or magnitude of its observed excess. It only illustrates that nominal sample percentile95 does not itself ensure a5% marginal false-alarm rate with20 samples. No threshold, model, confidence rule, or report result is retuned.",
+  "source": "https://numpy.org/doc/2.0/reference/generated/numpy.quantile.html (linear/type7 interpolation); order-statistic expectations and bounds are derived above",
+  "runtime": {
+    "python": "3.12.7",
+    "numpy": "2.0.1"
+  },
+  "implementation_sha256": "682fd7b8b02678dc175743f6192f1de4ca4af1a45c28d465ff71bd630c94dd47"
+}

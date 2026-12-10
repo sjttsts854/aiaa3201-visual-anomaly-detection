@@ -1,0 +1,17 @@
+{
+  "category": "candle",
+  "test_count": 200,
+  "test_normal_count": 100,
+  "test_anomaly_count": 100,
+  "image_auroc": 0.8540000000000001,
+  "image_ap": 0.8782039018477905,
+  "demo_threshold": 2.2290862917900087,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "demo_false_positives": 12,
+  "demo_false_negatives": 37,
+  "mean_inference_seconds": 0.010836749499721918,
+  "pixel_auroc": null,
+  "pixel_ap": null,
+  "aupro_030": null,
+  "pixel_evaluation": "pending native-resolution evaluation"
+}

@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "methods": [
+    "template",
+    "template_ssim",
+    "template_ecc_rgb",
+    "template_ecc_ssim",
+    "normal_cae",
+    "cutpaste_head"
+  ],
+  "categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "pipe_fryum"
+  ],
+  "reference_shot": 8,
+  "reference_seed": 0,
+  "cae_shot_marker": 0,
+  "query_images": "all20 held-out normal calibration images/category; identical for all methods",
+  "warmup_rounds": 1,
+  "measured_rounds": 3,
+  "ordering_seed": 20261125,
+  "ordering": "seeded method-block interleaving within each category/round",
+  "includes": "query read, preprocessing, fresh features/reconstruction, raw-map scoring, image aggregation, CUDA synchronization",
+  "excludes": "model initialization/placement, detector setup, fitting, native-map rendering, output writing, metrics",
+  "fresh_cutpaste_features": true,
+  "opencv_threads": 4,
+  "blas_torch_threads": 4,
+  "cutpaste_exported_layers": [
+    5,
+    11
+  ],
+  "cutpaste_consumed_layer": 11,
+  "cutpaste_export_note": "Both blocks5 and11 are exported/copied, although the head consumes11; this implemented overhead preserves the frozen checkpoint/demo feature identity",
+  "memory_unit": "MiB (bytes divided by2**20); legacy *_mb field names are retained",
+  "parity_tolerances": {
+    "formal_atol": 0.0001,
+    "formal_rtol": 1e-05,
+    "repeat_atol": 1e-06,
+    "repeat_rtol": 1e-06
+  },
+  "cudnn_initial_deterministic": false,
+  "cudnn_benchmark": false,
+  "cudnn_policy_by_method": {
+    "template": {
+      "deterministic": false,
+      "benchmark": false
+    },
+    "template_ssim": {
+      "deterministic": false,
+      "benchmark": false
+    },
+    "template_ecc_rgb": {
+      "deterministic": false,
+      "benchmark": false
+    },
+    "template_ecc_ssim": {
+      "deterministic": false,
+      "benchmark": false
+    },
+    "normal_cae": {
+      "deterministic": true,
+      "benchmark": false
+    },
+    "cutpaste_head": {
+      "deterministic": false,
+      "benchmark": false
+    }
+  },
+  "cudnn_policy_scope": "Applied before each method block outside the timer; matches formal CAE deterministic=True and formal C/default=False",
+  "gpu_peak_scope": "PyTorch allocated bytes with only the active model onGPU; inactive models parked onCPU outside timing",
+  "cpu_memory_scope": "sampled processRSS includes all prepared CPU detectors/models; not per-model isolatedRAM",
+  "feature_identity": {
+    "augmentation_sha256": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+    "cache_version": 1,
+    "checkpoint_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "device_type": "cuda",
+    "dinov2_python_source_sha256": "929c0b25f4287511f065c8696667b39d2b9499c68f284bcab30b3e27099a488f",
+    "geometry": "official bicubic resize; top-left crop to multiple of 14",
+    "layers": [
+      5,
+      11
+    ],
+    "model": "dinov2_vits14",
+    "precision": "float32",
+    "resolution_short_edge": 448,
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "wrapper_sha256": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0"
+  },
+  "feature_signature": "aae61741d0b6f363f46247314f8df80f2ffbb82218fe8861c82017f0560266ed",
+  "input_evidence": {
+    "candle/template": {
+      "config.json": "7450b7a43b96eba64c26a375c5afb432863c0a74c3afbcea6fb52b4be7a46ca3",
+      "predictions.json": "03f2955226c8e6470e8f8fde8471fa8c99878f9c5542392647f85597621bda01",
+      "resources.json": "0b5da0265fb64dde740ea5c78ed0f4ebd529e97e517018e4f7f033cd00c02b13"
+    },
+    "candle/template_ssim": {
+      "config.json": "0cf41ef1c13160552c965d40609a8060dca490dde61522c58b66e62d508c0436",
+      "predictions.json": "f3bbd6e2b50cd884268906ce5db6dd6b910f4e48e026239f0d94423dd98a09f7",
+      "resources.json": "942edd99556781df94e41e18e369df4fa97afb4f996aa65ab7c777459f5c302c"
+    },
+    "candle/template_ecc_rgb": {
+      "config.json": "197d33ef781566a1e6565991a40c11ee2eff41cd5a7cafff40445d6b6eb5e958",
+      "predictions.json": "bb7daaabfb96f9fbfdb87896dc8117992ff21cf11fffbf8cf339b28ef277fa12",
+      "resources.json": "8cb19a0da74face76b514afb58ff46f9e461a39d0750d0604a01f206d4e6e6f9"
+    },
+    "candle/template_ecc_ssim": {
+      "config.json": "814bbd20c4fd6b7e64b41e5989398eee7140cf7b6dda8122fabb1dd4cc648036",
+      "predictions.json": "abfbfc3dc8604e37700216708d34143d62aa1964677473de8bac67921edaafc2",
+      "resources.json": "eec7ef483a441df423c56216c70f398d91e73ac2410f2ca9debc7a3dd44ed720"
+    },
+    "candle/normal_cae": {
+      "config.json": "205c370a9f8b130e7eb21554d4da645eba16eb117dea48e12ece2665440d6cfb",
+      "predictions.json": "1bd68b626787ec6987c5e1b459ea709413ca03834627ddd007d687bb0cb44a65",
+      "resources.json": "6ea15500f70cbd4dab0166d214cdec4d436759de77e1df815068d9a9a6a73159",
+      "cae.pt": "4d93d42861b3e2ae9e7d09f2f341fd75144e5b445b8e4094bd065d7249f5e553",
+      "cae.json": "b7ff1269ede25c4acf099a0cf30bda19e2914338e3d333fb8b60cffd4d7ad9fb"
+    },
+    "candle/cutpaste_head": {
+      "config.json": "22a45e21279b9ead3518f477658566a7551649d0adc3f228a39e931be0f876b8",
+      "predictions.json": "4df6d5a1a67ae9810b60a1c806d254fe53147349f29474f0a52587efa7802aa2",
+      "resources.json": "7eee3c082eea111e0ea6b2c044d841e9b122f2a7ddaf37bb8ae53a292749d5b4",
+      "synthetic_head.npz": "e12308f2b4c9b20a559911ced82e65cfbdba9e7fe134b901d0bcfe35bc9fa52f",
+      "synthetic_head.json": "e5d82147f73b368a111b61465952e2800aea57195471509eae85b1cbe1f11448",
+      "synthetic_logits.json": "6e58505fd407f2f10b34b7f0495ac1a221fd2381296d14c1022ddc30e7cecfae"
+    },
+    "capsules/template": {
+      "config.json": "5896c7865c130895aa5fd9a47520e488c187326eadc5d4884eb82f437240b7e3",
+      "predictions.json": "a1495304ccb9eb56c0e41533bf454345d2fe92aea4aaf281bebb689c01a8e1e7",
+      "resources.json": "073fc3c7c5cf53ff24d28bc59a0578b5f7e765b77cddf95f019cd99a88dc00a6"
+    },
+    "capsules/template_ssim": {
+      "config.json": "062ebb318451525168491092b58990eb18571a1e8c36fa7e0730c6167ec0f040",
+      "predictions.json": "0f49010b296b29c633e7cd6eaa6526a6a2fb8415200ac5bc32c3808112600bb1",
+      "resources.json": "71a528f3d5eae19e9cd0b9bf51b5c92732e7aae929f77d48d99c9b7ddbe410fc"
+    },
+    "capsules/template_ecc_rgb": {
+      "config.json": "58a5dd1d8e00f77b8fabd48a005844deeee84164bad7c6924ce343d24b2a0a0e",
+      "predictions.json": "0a80526388c0d5472e9d25e6e4a0e5de02292991c6f80d299b327420af36c19a",
+      "resources.json": "766a08797ff34e4f90d62c74692cc639913e15a42cd1028c86e43a278fdd3920"
+    },
+    "capsules/template_ecc_ssim": {
+      "config.json": "3d0e74ec5958df7ec20407acb6e817237c4d9e1193ab7855a3d54b5376627f98",
+      "predictions.json": "a317ad8084eac6dee73619e66a34438ee1e8cbbededb0b9e2cfbb8627de6536b",
+      "resources.json": "11135acb912c58217e722582895a36aa843327c792f2c08f4221828a5b5bac05"
+    },
+    "capsules/normal_cae": {
+      "config.json": "add0bdc238f8a0675db1ccb87b6a79f428106579f98af32c2903c73b7a9d9a69",
+      "predictions.json": "cb219a0e2d91735a42e04a2c656916fdbf617bae1e46b97d7edeaeff4bcc9302",
+      "resources.json": "481fbb5c0c12079704fca4112071329a6e38fd948392499ccf5ec90a6cb98c45",
+      "cae.pt": "9159fea53b67c08ea550a4d9033af99a924e64649aec0f7d5d1207d4c1bc2afe",
+      "cae.json": "fd846dbe36fc724053a59662f110d71af07310a1a5bb4bbdf97108ea00b8d9b9"
+    },
+    "capsules/cutpaste_head": {
+      "config.json": "2ca7f186a035cfad02828b8c640cc4fbc3d6fed43c5f08dc7588ed64dae3a1c2",
+      "predictions.json": "86562640509b67b8ac01074813961dc10a0b16f309b0d757f6fc2570edcef704",
+      "resources.json": "bd23fae8ea87dd5ce6dcece2fe8966054468d2cd0a9d83b002f05f360a4e8000",
+      "synthetic_head.npz": "7d97376579cc0b16e77e1c796af69600de20533974f0988d7192ffbf5bb498a3",
+      "synthetic_head.json": "6f3ed0eac5a9dd2b894a8be752eb5e2e0815b0fd62377781eb780a7b3951326b",
+      "synthetic_logits.json": "a4bcca8c9472cf547cc5e0cb9e9921d31dde2e25cc537542280e5542c0bc8e6b"
+    },
+    "cashew/template": {
+      "config.json": "48493bf1478866b3a96a658f7c624a4b0dc14099047f7d17bc4602513f16d571",
+      "predictions.json": "62bdded8a0af340120cef6344e63234ff279266e5ae20d9d99573bb0eac44f55",
+      "resources.json": "9da926ef1be7a57fad0f5c90f2623bd166d61e36fc29aabc3156ac32cabb1e67"
+    },
+    "cashew/template_ssim": {
+      "config.json": "80f5f3d82f145c72e1c0f36bb9a0f7c7b0c69666ac70c569e8ac3e20ce250459",
+      "predictions.json": "d9f409f93a60386d324a5f174f925a9f7d8cb80ff96e336b21e8c8a0bf2a49dc",
+      "resources.json": "7d99d4557796c5e748b1295342a392870c383d241bc64c2a3522505f03c2b041"
+    },
+    "cashew/template_ecc_rgb": {
+      "config.json": "80dc5951cb301c2fb89d5822b10c5256e51e488b8a49a263fa9246aef135ea76",
+      "predictions.json": "dbed024958e6b707b4e2de4db3b0642d0313603dd58bed8294768c99fb62a8d9",
+      "resources.json": "3b8eed8993abe330d52f4136d15bc1c19eb3291df2c4895d058156afc247850e"
+    },
+    "cashew/template_ecc_ssim": {
+      "config.json": "3e0f2605b5ae481b7430c7b7ba6d1344451b869b19b6d06fd2127c8917576984",
+      "predictions.json": "fabf33638ca38abe15adcabdcb33d0baf0eaa9848c3cc078318360088644a62e",
+      "resources.json": "c969fb4c0df4fc7c00d3c050a5c3e10e47eddc886cf0983f05192a89f4b03f8d"
+    },
+    "cashew/normal_cae": {
+      "config.json": "6c819418e7678828cfc89f7b489ca566428543564e5367812009aedf74e90b64",
+      "predictions.json": "0867ccca4121c7c9003f5ca29410ad5dfbb88fd77abb59086f23e11632c1a91d",
+      "resources.json": "6c216f510838a8847cafbed2d21e67910ea1f8e0242d1e693afb55a3770a493b",
+      "cae.pt": "a735b74285054f140b1eda93447d452f4aaee3f487721a9314ae56dce059f31c",
+      "cae.json": "86b581332278153be0daee438a12b8983549f1f116a56e8aec4ce7271a0c02b8"
+    },
+    "cashew/cutpaste_head": {
+      "config.json": "54211da8a32225e1045caf98d401f7253dbbbe01a862bf09902d03743474d9ab",
+      "predictions.json": "c00ad0e354da2eb3e82074e42a076a842f1f6b73974982131cd897819dd3ac1c",
+      "resources.json": "eb9734c349ea3bb4fc504cb22bf18557e0a39730bcc436f274f76006e22a830e",
+      "synthetic_head.npz": "5f855976cb0954ba4c1eaef7f2465ef851ed6d718bccf8deaecc93edcf308435",
+      "synthetic_head.json": "32f1529654995f1542b2fdb2cdbf35cbf85abfd390488c340e23446b8a7386d2",
+      "synthetic_logits.json": "c6cab3376b0c779c84763485d5a37c31059cf763ee1afae0b1a76396152e7b58"
+    },
+    "chewinggum/template": {
+      "config.json": "86602879168a592a99ab01ea4b307c6573da165f2d386f84c74cd329524d47ac",
+      "predictions.json": "16296b094198b3147048427f73b08e997d92f7bbae265e4298bc05edaa13b11f",
+      "resources.json": "3d4c8e610a643eb0a68aa72b1467ad7e2620abe584ac7e2b8e06841f0cbbd206"
+    },
+    "chewinggum/template_ssim": {
+      "config.json": "329ae0a0a2020b46257d3216d74d9c4993e49f4819e7a9580713643be81343ef",
+      "predictions.json": "30e9ccb7c7c6ab53d131b024002dde766279dd81d0ea99feb14458e4c5905c08",
+      "resources.json": "78ad78111ce7e56be9f67052400336b395981d5c4101b8b558c69abfe1be48e5"
+    },
+    "chewinggum/template_ecc_rgb": {
+      "config.json": "9419f4a2123abd7e72943fb7702234cd8bdb4d7beb1d484bf27822487a350d36",
+      "predictions.json": "f37bf602347ee02804bc2686b63fa04093241306bb0bf7c2ab9501fc22f3e2a5",
+      "resources.json": "da7d1cc4e7df9420ba34a6d2d4405eb362649f9fc3c76d7f58174ec583da642a"
+    },
+    "chewinggum/template_ecc_ssim": {
+      "config.json": "47890a2518a618c732ad34b17f253c3800d42e68fc46769084b743b62effc634",
+      "predictions.json": "9ac7ff948eeef95b0d5aebda10a217f87e381cf5dee06ad727b30c44d272035f",
+      "resources.json": "e0dbd4453a2c65bee7f1b5538852a6b58e884f6edbfa674f4bf9f74942ebd3e0"
+    },
+    "chewinggum/normal_cae": {
+      "config.json": "e3e37eb139f9064ebce73e0ab0bb2aa938bf85acc7731defd43a582e40f808dc",
+      "predictions.json": "2e17bf3f06b7b855fe8a0acfff2f384b4af09dd6441964ce8eca33102518888b",
+      "resources.json": "b582e3337cce56856eb70888c7ee542943a722b0e7d52f7c18536ad226d632cf",
+      "cae.pt": "16f4d771818cdd5a06bd2dc24e3ccf4a536991786c0057c391be40483f9d831a",
+      "cae.json": "ecfa7b4b83de477b169e15e836bc580927b8e67d9e1293b49fbb04be73ff6c11"
+    },
+    "chewinggum/cutpaste_head": {
+      "config.json": "f46e7e8b3464289f5ef2ee56f48a3cce7565e5fdc119fec77459cfecb55e4ada",
+      "predictions.json": "0dfe7064980c1bff5f19dfe6e0b5e8ba4ef2c038fc72f1b71eff4efa3c177f2f",
+      "resources.json": "113954428867f13ffe3f9d2a38bd8e7575673b222616f6aa0b85feeab15ce9dc",
+      "synthetic_head.npz": "eeda57ce25072d19df93ce7d60b9bd74261c287254565ee7fdf9492072a834b2",
+      "synthetic_head.json": "d83c37d9b65f0b729014660e218a08def1a1fb20743b4419b0356682900c4e83",
+      "synthetic_logits.json": "df25d2c2274a377ab2e7b4df2bc432f61985a70ace152af87424dc17676bb4dc"
+    },
+    "fryum/template": {
+      "config.json": "14a87ea21be9113cb8348f58402181da97bee6f56edfa4e23d9e5aee53019870",
+      "predictions.json": "1fcb1453a4a2b23e18227370ab908692bfc612ed5c3d15a4a6f022454d2a9ae1",
+      "resources.json": "2fdad9ef2580356adaffd99673a32d501da4d8043250df31e84ccc0dfc725e01"
+    },
+    "fryum/template_ssim": {
+      "config.json": "24796b1d149ae2a5316e500cd0137bc65cdd4f79392913b22a7a3a7f87aca53a",
+      "predictions.json": "32d72941bd6786ca2e86fbe23b0b2ea04488df862231472d3fbaf83c2937db4a",
+      "resources.json": "e1f74bb4c1e34f2a8ea1554a0ed013eb1a27cd5ee9964b39b931809f2e1293f4"
+    },
+    "fryum/template_ecc_rgb": {
+      "config.json": "8f2db4934690d328d71f53a80b0e70f4cfd0795b09a6427f4ed53fdcd72cb441",
+      "predictions.json": "3a01f70ad13f0f6ec19129988400944a52bc8a0d09bba503eb5c47a8f1013a86",
+      "resources.json": "18f44145ab4c6073b015622262547f363bd9ce98559cf1cb9d655f832f533383"
+    },
+    "fryum/template_ecc_ssim": {
+      "config.json": "440882963389f2c92bf520d98d704c01db7fd8517329c54b3d591bf36fa9a69c",
+      "predictions.json": "a76e79a6ca97643bf359edcf29c064ddecbb40603b19d603a3c06501292d38af",
+      "resources.json": "704698ebb83bab1286d227c0ae2c65c73274171b24afe0554d0c2dd2a91589bf"
+    },
+    "fryum/normal_cae": {
+      "config.json": "8a3e547e5fc5c0e96e9e388f40099d98c166d9ce635f36ad97349086b80e5d54",
+      "predictions.json": "27c811d5422b3490b257a660588c5b068bfa1e52a7baffd67d1fca2fbfaf1f50",
+      "resources.json": "c73ead32ad8d53e988969ffe4441086c4fe1ccc2c1db342ded4ba1c625963bb6",
+      "cae.pt": "439ecfa238472f9df470afe77f8ce8e1180b8629755d3c948a54ccfc8eb2f3e6",
+      "cae.json": "0e4916da5bca98b25202a8de197aac2cb915d96e9330831e542d9402e5d66d75"
+    },
+    "fryum/cutpaste_head": {
+      "config.json": "a5c631f0ea81cc4393bbd06740c6b7e68747f130bbb935200596a14b2f45c9e7",
+      "predictions.json": "b3bd3d31952065d86bbb49bfda8b3f8079048314ac3cc8aa77abfa281da34214",
+      "resources.json": "4beccf1d3ddb7d5aab784e0fe1734f21efb12aa5bec9ed6b1790b89a83d77a0a",
+      "synthetic_head.npz": "ac7774437d997c23cdf2c60e015031ff34355c1a63cc1207ae93df1ac16e61e4",
+      "synthetic_head.json": "189d0d7ac7b827c6fd80a798ad80d26aecae8dff71a4e82416cf671ec2d28c58",
+      "synthetic_logits.json": "bba8ef3fa9df154c35693c22458cc29370c5e4376a52c64eb305114d44e971b9"
+    },
+    "pipe_fryum/template": {
+      "config.json": "d483c9d6aeceee98c9dd46cc1cc1cf1ec53f61ba3596510ec05d50d41948a568",
+      "predictions.json": "a0c61e661d24ab032d88600f61fd26ae97921df0b108fc0e242a934a1bed422d",
+      "resources.json": "2e57b257c20f7d73f752e1d3f5172fbdf1c058fc6b6d65c763942ee7f7902ae1"
+    },
+    "pipe_fryum/template_ssim": {
+      "config.json": "a9c460ec6faf9a15f8b9f72acedd2197d8dd05d73a4b4bc8d6abfe8530e5c1ed",
+      "predictions.json": "ae33c2c9d2702334068b0f44b807f1686ed2da4b40aa5671cc64a5bcfbbb7e45",
+      "resources.json": "1be2239e9ac75aec18677e6d00179a73013048b4dba55f6d149155ba98fcf7b5"
+    },
+    "pipe_fryum/template_ecc_rgb": {
+      "config.json": "e54039d4d66264afb6ed958e2400996cd02e1f2406edee41864242eed2dae914",
+      "predictions.json": "fe2e6706fc8527e2b9d80f0b218f433b45bd7b2a1a9e376be2936d6e2a397319",
+      "resources.json": "e672b432953d08da38d0267637e8eda3936deacd0ddbb7c6087cd674567f22c3"
+    },
+    "pipe_fryum/template_ecc_ssim": {
+      "config.json": "6afc7432dffabf9833c4a5f3ec335c7dbb03b1ff152f22d16b696d81b9f22d7d",
+      "predictions.json": "ef949666e70462793a7fa79075ca87aad516f18f887090f8328b67fa577e9a59",
+      "resources.json": "94f35ff457668579ae94c69e2ceb5fd4befe33b0fdf531f27c201c8c32247539"
+    },
+    "pipe_fryum/normal_cae": {
+      "config.json": "d2089f34ae9d044bc00a4c02c45e7d4c733db0c2887057ca2c011846cc8970a3",
+      "predictions.json": "c93d40e4ebad4762d5f552993e3a420b31b3d22d5b226302353509377724cc30",
+      "resources.json": "6eafb8d06b1e13510c84558bd5a1454d26a0cf9d52a8a5b3cca0b1b4d131e6af",
+      "cae.pt": "570d4f6fb35f215a92269bc350b29cda1ed5539d98ddc07e9de91e0ce2220cf4",
+      "cae.json": "67f10fd52688e15a8aaedbac441e143adbadd86d6a2006498578b9cf8a62cdaf"
+    },
+    "pipe_fryum/cutpaste_head": {
+      "config.json": "7416c0138ed3a2da1db4e8bd76737276968cc5cae109bbfac34884eddacf66ef",
+      "predictions.json": "e9f3d9124e431e86980abc36c78f28c322b83af7d82add7f18ee930dfb1ecaa9",
+      "resources.json": "c5969b76d87d1826484bb8f93bba5c9fcbea9ff8433592ed3211acf7a8d322ed",
+      "synthetic_head.npz": "4c2048a12e59bca176317da6d1bce9c113671b8893ea1d4e4266863b330516d2",
+      "synthetic_head.json": "84cb6c032ffae9c79027662453bf7863b09d0e4a4ea3a00ae36954152a0244d5",
+      "synthetic_logits.json": "4776fc12ae9e51979fc742fc40c535751f5b35ae7ff88ba9e42b8c509e84f009"
+    }
+  },
+  "source_sha256": {
+    "benchmark_baselines.py": "86feac02425a9da408e58dd91bce70ada7e74268d7c38563b8bef39e5c510fc5",
+    "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24",
+    "baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+    "synthetic_logits.py": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847",
+    "dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e"
+  },
+  "device": "NVIDIA GeForce RTX 5080",
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "torch": "2.11.0+cu130",
+  "opencv": "4.11.0",
+  "numpy": "2.0.1",
+  "accuracy_selection": "none; settings frozen before this timing workload"
+}

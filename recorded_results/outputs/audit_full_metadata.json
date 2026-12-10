@@ -1,0 +1,2937 @@
+{
+  "scope": "full",
+  "counts": {
+    "verified": 360,
+    "missing": 0,
+    "failed": 0
+  },
+  "expected_runs": 360,
+  "complete": true,
+  "validation_scope": "metadata",
+  "raw_maps_checked": false,
+  "pixel_auroc_recomputed": false,
+  "dataset_validation": {
+    "official_split_csv": "matched",
+    "course_view": "same-file identity verified",
+    "counts": {
+      "candle": {
+        "train": 900,
+        "calibration": 20,
+        "normal_test": 100,
+        "defect_test": 100
+      },
+      "capsules": {
+        "train": 542,
+        "calibration": 20,
+        "normal_test": 60,
+        "defect_test": 100
+      },
+      "cashew": {
+        "train": 450,
+        "calibration": 20,
+        "normal_test": 50,
+        "defect_test": 100
+      },
+      "chewinggum": {
+        "train": 453,
+        "calibration": 20,
+        "normal_test": 50,
+        "defect_test": 100
+      },
+      "fryum": {
+        "train": 450,
+        "calibration": 20,
+        "normal_test": 50,
+        "defect_test": 100
+      },
+      "pipe_fryum": {
+        "train": 450,
+        "calibration": 20,
+        "normal_test": 50,
+        "defect_test": 100
+      }
+    }
+  },
+  "runs": [
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "random_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "coverage_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "status": "verified",
+      "reason": null
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "status": "verified",
+      "reason": null
+    }
+  ]
+}

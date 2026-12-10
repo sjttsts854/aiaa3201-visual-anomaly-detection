@@ -1,0 +1,69 @@
+{
+  "method": "full",
+  "seed": 2,
+  "ratio": 1.0,
+  "foreground_budget_fraction": 0.75,
+  "layers": [
+    11
+  ],
+  "fusion": "normalized concatenation; equal layer cosine weights",
+  "feature_dimension": 384,
+  "grouped": true,
+  "reference_foreground_suppression": false,
+  "query_mask": true,
+  "references": [
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\macaroni1\\train\\good\\0034.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\macaroni1\\train\\good\\0035.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\macaroni1\\train\\good\\0036.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\macaroni1\\train\\good\\0037.JPG"
+  ],
+  "reference_image_sha256": [
+    "b9cbbd02c9e2d5dc958ce0de11e61743ff8cdbb942022e21ebb1e44adf9ba14b",
+    "c296293d97d0873be1a1f4742bb1c5221d547257e2250cec64ffb746dc3452cb",
+    "66dd8e8b3178d16e8c09af3bf788468c755bc6d5722631516e216b01baf1ffb1",
+    "dc333dac68a48211aee28a3cfb5629f42c6f62af950690e6a85921f2045e48ce"
+  ],
+  "original_patch_count": 49152,
+  "candidate_patch_count": 49152,
+  "retained_patch_count": 49152,
+  "retention_fraction_of_original": 1.0,
+  "full_bank_mib": 72.0,
+  "candidate_bank_mib": 72.0,
+  "retained_bank_mib": 72.0,
+  "reference_rotation_strata": 32,
+  "selection_sha256": "12ea59c6f416604fb6dde75401f60a14441a9c5c97133c051693c0c5ae6654dc",
+  "selection_seconds": 2.849999873433262e-05,
+  "selected_foreground_fraction": null,
+  "bank_build_seconds": 1.368651900003897,
+  "bank_fresh_feature_seconds": 0.7604492000100436,
+  "bank_cached_views": 0,
+  "bank_historical_feature_seconds": 0.7604492000100436,
+  "timing_note": "Build wall time uses cache when enabled; historical feature time is diagnostic, not a fresh end-to-end measurement",
+  "engine_identity": {
+    "cache_version": 1,
+    "model": "dinov2_vits14",
+    "checkpoint_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "dinov2_python_source_sha256": "929c0b25f4287511f065c8696667b39d2b9499c68f284bcab30b3e27099a488f",
+    "wrapper_sha256": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+    "augmentation_sha256": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+    "layers": [
+      5,
+      11
+    ],
+    "resolution_short_edge": 448,
+    "geometry": "official bicubic resize; top-left crop to multiple of 14",
+    "precision": "float32",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "device_type": "cuda"
+  },
+  "elapsed_seconds": 27.82832299999427,
+  "peak_gpu_allocated_mb": 123.72705078125,
+  "gpu_device": "NVIDIA GeForce RTX 5080",
+  "cpu_rss_sampled_peak_mib": 1660.10546875,
+  "cpu_rss_sample_interval_seconds": 0.05,
+  "cpu_memory_note": "sampled process RSS includes shared model/cache; not isolated malloc peak",
+  "mean_inference_seconds": 0.11564026350031781,
+  "test_cached_predictions": 200,
+  "timing_scope": "diagnostic cached mixed workload; not end-to-end efficiency claim"
+}

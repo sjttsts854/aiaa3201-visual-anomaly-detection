@@ -1,0 +1,35 @@
+{
+  "training_seconds_including_frozen_features": 0.6839337999990676,
+  "reference_count": 1,
+  "extra_normal_images": 0,
+  "synthetic_images": 16,
+  "positive_training_patches": 1355,
+  "negative_training_patches": 2176,
+  "synthetic_images_without_positive_patches": 0,
+  "classifier_iterations": [
+    51
+  ],
+  "classifier_converged": true,
+  "head_parameter_count": 385,
+  "backbone_frozen": true,
+  "score_is_real_defect_probability": false,
+  "score_transform": "logit_before_aggregation",
+  "feature_signature": "aae61741d0b6f363f46247314f8df80f2ffbb82218fe8861c82017f0560266ed",
+  "score_is_probability": false,
+  "classifier_weights_sha256": "c8978f06fb4c319f5592a2028320551d28577a05348f9005157d1291de49e8c0",
+  "process_rss_peak_mb": 1469.8359375,
+  "rss_sampling_interval_seconds": 0.1,
+  "fit_wall_seconds_this_attempt": 0.7022298000083538,
+  "timing_kind": "cached-feature query scoring; not uncached end-to-end latency",
+  "prediction_time_excludes": "map saving, metrics, fitting, model loading",
+  "device": "cuda",
+  "completed_at": "2026-11-25T11:40:51.298047+00:00",
+  "resumed_prediction_count": 0,
+  "inference_peak_gpu_allocated_mb": 93.26416015625,
+  "feature_engine_statistics_process_cumulative": {
+    "cache_hits": 5970,
+    "cache_misses": 2346,
+    "fresh_extraction_seconds": 63.566853699754574,
+    "cache_read_seconds": 57.24457410110335
+  }
+}

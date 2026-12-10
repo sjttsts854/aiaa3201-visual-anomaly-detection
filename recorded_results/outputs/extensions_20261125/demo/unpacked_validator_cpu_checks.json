@@ -1,0 +1,13 @@
+{
+  "cpu_only": true,
+  "gpu_inference_run": false,
+  "checks": [
+    "safe archive extracted and payload SHA256 verified",
+    "existing extraction refused",
+    "path traversal refused",
+    "unlaunched child refused before model loading",
+    "ten fixed cases cover all ten deployed methods"
+  ],
+  "passed": 5,
+  "fixture_directory": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\demo\\validator_cpu_checks\\20261125T113246417172Z"
+}

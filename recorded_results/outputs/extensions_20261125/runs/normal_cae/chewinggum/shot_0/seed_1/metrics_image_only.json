@@ -1,0 +1,17 @@
+{
+  "category": "chewinggum",
+  "test_count": 150,
+  "test_normal_count": 50,
+  "test_anomaly_count": 100,
+  "image_auroc": 0.6484000000000001,
+  "image_ap": 0.807946376233957,
+  "demo_threshold": 0.20329621732234954,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "demo_false_positives": 3,
+  "demo_false_negatives": 82,
+  "mean_inference_seconds": 0.01820470133301569,
+  "pixel_auroc": null,
+  "pixel_ap": null,
+  "aupro_030": null,
+  "pixel_evaluation": "pending native-resolution evaluation"
+}

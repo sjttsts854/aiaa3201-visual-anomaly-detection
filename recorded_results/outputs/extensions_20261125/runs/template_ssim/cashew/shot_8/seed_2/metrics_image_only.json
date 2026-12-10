@@ -1,0 +1,17 @@
+{
+  "category": "cashew",
+  "test_count": 150,
+  "test_normal_count": 50,
+  "test_anomaly_count": 100,
+  "image_auroc": 0.775,
+  "image_ap": 0.8527687816263808,
+  "demo_threshold": 0.6797197043895722,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "demo_false_positives": 1,
+  "demo_false_negatives": 96,
+  "mean_inference_seconds": 0.0435936573332098,
+  "pixel_auroc": null,
+  "pixel_ap": null,
+  "aupro_030": null,
+  "pixel_evaluation": "pending native-resolution evaluation"
+}

@@ -1,0 +1,100 @@
+{
+  "unit": "MiB",
+  "aggregation": "equal-category means or explicit category maxima; one fresh worker per method/category",
+  "cpu_peak_counter": "Windows process-lifetime peak_wset",
+  "phase_peaks": "10ms sampled RSS; model/load retained allocations included",
+  "timing_scope": "phase durations diagnostic only; interleaved benchmark reports inference latency",
+  "runs": [
+    {
+      "method": "anomalydino",
+      "categories": 6,
+      "vector_payload_mean_mib": 119.5,
+      "cpu_lifetime_peak_mean_mib": 1949.2376302083333,
+      "cpu_lifetime_peak_max_mib": 2049.0859375,
+      "model_load_sampled_peak_mean_mib": 1194.5416666666667,
+      "bank_build_sampled_peak_mean_mib": 1910.48828125,
+      "query_sampled_peak_mean_mib": 1609.2259114583333,
+      "query_end_rss_mean_mib": 1595.3665364583333,
+      "cuda_allocated_peak_max_mib": 122.09326171875,
+      "cuda_reserved_peak_max_mib": 152.0
+    },
+    {
+      "method": "balanced_r10",
+      "categories": 6,
+      "vector_payload_mean_mib": 11.95068359375,
+      "cpu_lifetime_peak_mean_mib": 1997.4368489583333,
+      "cpu_lifetime_peak_max_mib": 2097.58984375,
+      "model_load_sampled_peak_mean_mib": 1194.41015625,
+      "bank_build_sampled_peak_mean_mib": 1997.431640625,
+      "query_sampled_peak_mean_mib": 1526.1315104166667,
+      "query_end_rss_mean_mib": 1511.5846354166667,
+      "cuda_allocated_peak_max_mib": 122.09326171875,
+      "cuda_reserved_peak_max_mib": 152.0
+    },
+    {
+      "method": "balanced_memory",
+      "categories": 6,
+      "vector_payload_mean_mib": 29.875,
+      "cpu_lifetime_peak_mean_mib": 1998.5299479166667,
+      "cpu_lifetime_peak_max_mib": 2101.6171875,
+      "model_load_sampled_peak_mean_mib": 1195.5559895833333,
+      "bank_build_sampled_peak_mean_mib": 1998.5260416666667,
+      "query_sampled_peak_mean_mib": 1546.9049479166667,
+      "query_end_rss_mean_mib": 1533.7376302083333,
+      "cuda_allocated_peak_max_mib": 122.09326171875,
+      "cuda_reserved_peak_max_mib": 152.0
+    },
+    {
+      "method": "balanced_r50",
+      "categories": 6,
+      "vector_payload_mean_mib": 59.75,
+      "cpu_lifetime_peak_mean_mib": 1997.685546875,
+      "cpu_lifetime_peak_max_mib": 2103.40625,
+      "model_load_sampled_peak_mean_mib": 1194.5345052083333,
+      "bank_build_sampled_peak_mean_mib": 1997.6744791666667,
+      "query_sampled_peak_mean_mib": 1578.1432291666667,
+      "query_end_rss_mean_mib": 1562.7044270833333,
+      "cuda_allocated_peak_max_mib": 122.09326171875,
+      "cuda_reserved_peak_max_mib": 152.0
+    },
+    {
+      "method": "dino_multilayer",
+      "categories": 6,
+      "vector_payload_mean_mib": 239.0,
+      "cpu_lifetime_peak_mean_mib": 2428.4759114583335,
+      "cpu_lifetime_peak_max_mib": 2626.2734375,
+      "model_load_sampled_peak_mean_mib": 1194.8157552083333,
+      "bank_build_sampled_peak_mean_mib": 2416.453125,
+      "query_sampled_peak_mean_mib": 1729.93359375,
+      "query_end_rss_mean_mib": 1715.9479166666667,
+      "cuda_allocated_peak_max_mib": 124.3447265625,
+      "cuda_reserved_peak_max_mib": 152.0
+    },
+    {
+      "method": "dino_foreground",
+      "categories": 6,
+      "vector_payload_mean_mib": 45.5615234375,
+      "cpu_lifetime_peak_mean_mib": 1653.9759114583333,
+      "cpu_lifetime_peak_max_mib": 1785.3359375,
+      "model_load_sampled_peak_mean_mib": 1195.236328125,
+      "bank_build_sampled_peak_mean_mib": 1584.7408854166667,
+      "query_sampled_peak_mean_mib": 1537.4375,
+      "query_end_rss_mean_mib": 1524.6809895833333,
+      "cuda_allocated_peak_max_mib": 122.09326171875,
+      "cuda_reserved_peak_max_mib": 152.0
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "categories": 6,
+      "vector_payload_mean_mib": 59.75,
+      "cpu_lifetime_peak_mean_mib": 2488.6243489583335,
+      "cpu_lifetime_peak_max_mib": 2690.3203125,
+      "model_load_sampled_peak_mean_mib": 1195.1809895833333,
+      "bank_build_sampled_peak_mean_mib": 2488.623046875,
+      "query_sampled_peak_mean_mib": 1587.939453125,
+      "query_end_rss_mean_mib": 1574.11328125,
+      "cuda_allocated_peak_max_mib": 124.3447265625,
+      "cuda_reserved_peak_max_mib": 152.0
+    }
+  ]
+}

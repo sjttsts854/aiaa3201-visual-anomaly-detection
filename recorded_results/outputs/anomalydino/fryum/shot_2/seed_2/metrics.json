@@ -1,0 +1,15 @@
+{
+  "category": "fryum",
+  "image_auroc": 0.9698,
+  "test_count": 150,
+  "test_normal_count": 50,
+  "test_anomaly_count": 100,
+  "mean_inference_seconds": 0.06641274134318034,
+  "demo_threshold": 0.14080078105131785,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "pixel_auroc": 0.964239825553932,
+  "pixel_evaluation": "exact; native mask resolution; all test images including normal; no score normalization",
+  "demo_false_positives": 7,
+  "demo_false_negatives": 7,
+  "metric_device": "cuda"
+}

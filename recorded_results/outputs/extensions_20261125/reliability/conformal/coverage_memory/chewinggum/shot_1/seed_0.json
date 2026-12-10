@@ -1,0 +1,53 @@
+{
+  "method": "coverage_memory",
+  "category": "chewinggum",
+  "shot": 1,
+  "seed": 0,
+  "teacher_rule": {
+    "threshold": 0.21895970329642298,
+    "false_positives": 11,
+    "false_negatives": 2,
+    "test_fpr": 0.22,
+    "test_fnr": 0.02,
+    "error_fraction": 0.08666666666666667
+  },
+  "rank_calibration": [
+    {
+      "alpha": 0.01,
+      "threshold": null,
+      "threshold_rule": "always OK",
+      "marginal_false_alarm_bound_if_exchangeable": 0.0,
+      "false_positives": 0,
+      "false_negatives": 100,
+      "test_fpr": 0.0,
+      "test_fnr": 1.0,
+      "error_fraction": 0.6666666666666666
+    },
+    {
+      "alpha": 0.05,
+      "threshold": 0.23387635250886282,
+      "threshold_rule": "NG iff score strictly exceeds threshold",
+      "marginal_false_alarm_bound_if_exchangeable": 0.047619047619047616,
+      "false_positives": 7,
+      "false_negatives": 4,
+      "test_fpr": 0.14,
+      "test_fnr": 0.04,
+      "error_fraction": 0.07333333333333333
+    },
+    {
+      "alpha": 0.1,
+      "threshold": 0.21817461649576822,
+      "threshold_rule": "NG iff score strictly exceeds threshold",
+      "marginal_false_alarm_bound_if_exchangeable": 0.09523809523809523,
+      "false_positives": 11,
+      "false_negatives": 2,
+      "test_fpr": 0.22,
+      "test_fnr": 0.02,
+      "error_fraction": 0.08666666666666667
+    }
+  ],
+  "calibration_count": 20,
+  "smallest_pvalue": 0.047619047619047616,
+  "pvalue_is_anomaly_probability": false,
+  "source_predictions_sha256": "46072fd545e1fb54c87b9c9c59a32d4c19760b61c1b50979169d86ee615662e3"
+}

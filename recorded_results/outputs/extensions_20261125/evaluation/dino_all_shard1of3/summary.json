@@ -1,0 +1,2483 @@
+{
+  "status": "complete",
+  "run_count": 120,
+  "expected_runs": 120,
+  "runs": [
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.8983,
+      "image_ap": 0.9175614112648278,
+      "pixel_auroc": 0.9815816199300105,
+      "pixel_ap": 0.2852336276468108,
+      "aupro_030": 0.9578687648933237,
+      "demo_fpr": 0.07,
+      "demo_fnr": 0.23,
+      "pixel_evaluation_seconds": 23.508181800003513,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.8608,
+      "image_ap": 0.8801987696625418,
+      "pixel_auroc": 0.9808834845342722,
+      "pixel_ap": 0.2731344567626114,
+      "aupro_030": 0.9557685597761971,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.16,
+      "pixel_evaluation_seconds": 25.822042200001306,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9250999999999999,
+      "image_ap": 0.9337153253618898,
+      "pixel_auroc": 0.9802227709857452,
+      "pixel_ap": 0.2968118765705224,
+      "aupro_030": 0.9589168634097736,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.08,
+      "pixel_evaluation_seconds": 26.2616815000074,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9298,
+      "image_ap": 0.9390125622033797,
+      "pixel_auroc": 0.9845553261624209,
+      "pixel_ap": 0.3271584527519974,
+      "aupro_030": 0.9602098825548463,
+      "demo_fpr": 0.15,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 25.06434710000758,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9349000000000001,
+      "image_ap": 0.9417140872649338,
+      "pixel_auroc": 0.984094039140591,
+      "pixel_ap": 0.2957820664459319,
+      "aupro_030": 0.962731363106832,
+      "demo_fpr": 0.23,
+      "demo_fnr": 0.08,
+      "pixel_evaluation_seconds": 26.107382299989695,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9307000000000001,
+      "image_ap": 0.9385313502660126,
+      "pixel_auroc": 0.9824851278233839,
+      "pixel_ap": 0.283273487085628,
+      "aupro_030": 0.9635304070498162,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 26.238530500006163,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9775,
+      "image_ap": 0.9873875894453515,
+      "pixel_auroc": 0.9399766321844405,
+      "pixel_ap": 0.29130628367244665,
+      "aupro_030": 0.922850355134947,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.17,
+      "pixel_evaluation_seconds": 24.378107099997578,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9606666666666667,
+      "image_ap": 0.9777771966176645,
+      "pixel_auroc": 0.9442467811157474,
+      "pixel_ap": 0.2690626186705558,
+      "aupro_030": 0.9128428844748687,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.32,
+      "pixel_evaluation_seconds": 24.0295036000025,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9525000000000001,
+      "image_ap": 0.9733488577603868,
+      "pixel_auroc": 0.9468212484984921,
+      "pixel_ap": 0.3204341428698438,
+      "aupro_030": 0.9335731030086779,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.25,
+      "pixel_evaluation_seconds": 23.105296399997314,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.969,
+      "image_ap": 0.9817876175499274,
+      "pixel_auroc": 0.9521707565804,
+      "pixel_ap": 0.3782847233074432,
+      "aupro_030": 0.9445919994822696,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.26,
+      "pixel_evaluation_seconds": 24.644254400001955,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9873333333333334,
+      "image_ap": 0.9928643379571962,
+      "pixel_auroc": 0.9549932858207301,
+      "pixel_ap": 0.4025167251094869,
+      "aupro_030": 0.9540756818157985,
+      "demo_fpr": 0.11666666666666667,
+      "demo_fnr": 0.03,
+      "pixel_evaluation_seconds": 24.224388399990858,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9743333333333333,
+      "image_ap": 0.9862706689078292,
+      "pixel_auroc": 0.9539206717286473,
+      "pixel_ap": 0.3821026367583704,
+      "aupro_030": 0.9549858757204288,
+      "demo_fpr": 0.06666666666666667,
+      "demo_fnr": 0.12,
+      "pixel_evaluation_seconds": 24.890713099986897,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9234,
+      "image_ap": 0.9649097298447009,
+      "pixel_auroc": 0.9865806695188359,
+      "pixel_ap": 0.46922709636956145,
+      "aupro_030": 0.9425135231057029,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.34,
+      "pixel_evaluation_seconds": 32.203017199994065,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9182,
+      "image_ap": 0.960372046548315,
+      "pixel_auroc": 0.9873408217913698,
+      "pixel_ap": 0.49131180674482333,
+      "aupro_030": 0.9435427553953187,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.33,
+      "pixel_evaluation_seconds": 31.692270700004883,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9352,
+      "image_ap": 0.9711102637762332,
+      "pixel_auroc": 0.9879022991212875,
+      "pixel_ap": 0.4975975317268501,
+      "aupro_030": 0.9491714434881756,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.44,
+      "pixel_evaluation_seconds": 31.129939699996612,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9514,
+      "image_ap": 0.9768310145712082,
+      "pixel_auroc": 0.9929686821979594,
+      "pixel_ap": 0.5905662411528391,
+      "aupro_030": 0.9535196077827987,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.34,
+      "pixel_evaluation_seconds": 29.53678260000015,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9554,
+      "image_ap": 0.976835567455123,
+      "pixel_auroc": 0.9928651489725019,
+      "pixel_ap": 0.5966084786292203,
+      "aupro_030": 0.9543678923691261,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.24,
+      "pixel_evaluation_seconds": 29.40061229999992,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9369999999999999,
+      "image_ap": 0.9693777169921588,
+      "pixel_auroc": 0.9932490148891645,
+      "pixel_ap": 0.6096927051646176,
+      "aupro_030": 0.9567622764117267,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.27,
+      "pixel_evaluation_seconds": 29.199815899992245,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9796,
+      "image_ap": 0.9906155741092567,
+      "pixel_auroc": 0.9954657071879977,
+      "pixel_ap": 0.691917105000448,
+      "aupro_030": 0.9023461173477332,
+      "demo_fpr": 0.26,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 21.962191099999472,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9906,
+      "image_ap": 0.9954377979832163,
+      "pixel_auroc": 0.9949720787242303,
+      "pixel_ap": 0.7479577359491606,
+      "aupro_030": 0.9028368019098301,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.07,
+      "pixel_evaluation_seconds": 21.440440100006526,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9796,
+      "image_ap": 0.9914114917854535,
+      "pixel_auroc": 0.9948740667841575,
+      "pixel_ap": 0.6786662681783284,
+      "aupro_030": 0.9188390195462958,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.04,
+      "pixel_evaluation_seconds": 21.61975959999836,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9882,
+      "image_ap": 0.9946518002404573,
+      "pixel_auroc": 0.9956809029231135,
+      "pixel_ap": 0.7325440445421423,
+      "aupro_030": 0.9246006548000232,
+      "demo_fpr": 0.28,
+      "demo_fnr": 0.01,
+      "pixel_evaluation_seconds": 21.31402239999443,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9912000000000001,
+      "image_ap": 0.9960716028985117,
+      "pixel_auroc": 0.9956062576530471,
+      "pixel_ap": 0.7065550606076453,
+      "aupro_030": 0.9263670882794306,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 22.037088900004164,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9836,
+      "image_ap": 0.9930773508423398,
+      "pixel_auroc": 0.9949634185917076,
+      "pixel_ap": 0.6044484109460785,
+      "aupro_030": 0.9221170867453592,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.03,
+      "pixel_evaluation_seconds": 22.252680799996597,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9316000000000001,
+      "image_ap": 0.969935847984088,
+      "pixel_auroc": 0.9608007931678516,
+      "pixel_ap": 0.36488588337317973,
+      "aupro_030": 0.9230551145761128,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.16,
+      "pixel_evaluation_seconds": 48.42299629999616,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9392,
+      "image_ap": 0.9737817699566989,
+      "pixel_auroc": 0.9607702789098882,
+      "pixel_ap": 0.35448424724233385,
+      "aupro_030": 0.9159851671465518,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 49.86082760000136,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.889,
+      "image_ap": 0.9415170544610771,
+      "pixel_auroc": 0.9631147179846614,
+      "pixel_ap": 0.3558952125046135,
+      "aupro_030": 0.931611894319615,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.3,
+      "pixel_evaluation_seconds": 51.156801799996174,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9656,
+      "image_ap": 0.9846845954931949,
+      "pixel_auroc": 0.9711856027181557,
+      "pixel_ap": 0.4194356911794147,
+      "aupro_030": 0.9351805400137418,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 47.41527719999431,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9822,
+      "image_ap": 0.9921840823696639,
+      "pixel_auroc": 0.9715530824785013,
+      "pixel_ap": 0.42512560918978326,
+      "aupro_030": 0.9331883485639252,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.09,
+      "pixel_evaluation_seconds": 47.08342770001036,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9796,
+      "image_ap": 0.9901045455465469,
+      "pixel_auroc": 0.9713145504979426,
+      "pixel_ap": 0.42229688934987397,
+      "aupro_030": 0.9391868317036214,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.04,
+      "pixel_evaluation_seconds": 47.274774299992714,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9333999999999999,
+      "image_ap": 0.9672318725736608,
+      "pixel_auroc": 0.9897599050627218,
+      "pixel_ap": 0.419485526387117,
+      "aupro_030": 0.9598808687844367,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.15,
+      "pixel_evaluation_seconds": 31.63240930000029,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.8912,
+      "image_ap": 0.9396545599483501,
+      "pixel_auroc": 0.9897355472176392,
+      "pixel_ap": 0.4362047178986477,
+      "aupro_030": 0.9582233619496883,
+      "demo_fpr": 0.36,
+      "demo_fnr": 0.09,
+      "pixel_evaluation_seconds": 31.256747199993697,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.946,
+      "image_ap": 0.9723406163017276,
+      "pixel_auroc": 0.9904283554160943,
+      "pixel_ap": 0.45158259904322534,
+      "aupro_030": 0.9625865366625092,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.18,
+      "pixel_evaluation_seconds": 30.385531699997955,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9608,
+      "image_ap": 0.9771084192895187,
+      "pixel_auroc": 0.9920605342901663,
+      "pixel_ap": 0.4706887464308258,
+      "aupro_030": 0.9691171160990671,
+      "demo_fpr": 0.36,
+      "demo_fnr": 0.01,
+      "pixel_evaluation_seconds": 28.897502499996335,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9896,
+      "image_ap": 0.9947024137614704,
+      "pixel_auroc": 0.9916197653367367,
+      "pixel_ap": 0.4549197244030593,
+      "aupro_030": 0.9747613724658096,
+      "demo_fpr": 0.38,
+      "demo_fnr": 0.0,
+      "pixel_evaluation_seconds": 29.462787900003605,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      },
+      "image_auroc": 0.9460000000000001,
+      "image_ap": 0.9691787072719372,
+      "pixel_auroc": 0.9918799363005696,
+      "pixel_ap": 0.4820372289892358,
+      "aupro_030": 0.962450404690642,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.06,
+      "pixel_evaluation_seconds": 28.478464700005134,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      },
+      "image_auroc": 0.9318000000000001,
+      "image_ap": 0.9398737921992866,
+      "pixel_auroc": 0.984455575818349,
+      "pixel_ap": 0.3275589419753642,
+      "aupro_030": 0.9607350197184108,
+      "demo_fpr": 0.13,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 25.15932320000138,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r50\\candle\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      },
+      "image_auroc": 0.937,
+      "image_ap": 0.9422524111189167,
+      "pixel_auroc": 0.9780550691290654,
+      "pixel_ap": 0.2886806289908235,
+      "aupro_030": 0.9503744159928984,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.07,
+      "pixel_evaluation_seconds": 26.49925069999881,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r10\\candle\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      },
+      "image_auroc": 0.9741666666666666,
+      "image_ap": 0.984710186184497,
+      "pixel_auroc": 0.9540377006939618,
+      "pixel_ap": 0.4182560567198174,
+      "aupro_030": 0.9479438520792809,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.17,
+      "pixel_evaluation_seconds": 23.910504200001014,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r50\\capsules\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      },
+      "image_auroc": 0.9763333333333334,
+      "image_ap": 0.9873951633642545,
+      "pixel_auroc": 0.9514615996112474,
+      "pixel_ap": 0.40984263907875795,
+      "aupro_030": 0.9500541831441175,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 23.601060200002394,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r10\\capsules\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      },
+      "image_auroc": 0.9485999999999999,
+      "image_ap": 0.975665661237983,
+      "pixel_auroc": 0.9932097697234573,
+      "pixel_ap": 0.5947698150082971,
+      "aupro_030": 0.955253659115007,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.37,
+      "pixel_evaluation_seconds": 28.876436899998225,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r50\\cashew\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      },
+      "image_auroc": 0.932,
+      "image_ap": 0.9662199266908615,
+      "pixel_auroc": 0.9927843471605808,
+      "pixel_ap": 0.607446607936445,
+      "aupro_030": 0.9507083370768854,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.29,
+      "pixel_evaluation_seconds": 29.29278940000222,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r10\\cashew\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      },
+      "image_auroc": 0.9886,
+      "image_ap": 0.9948079432290639,
+      "pixel_auroc": 0.9957350598193664,
+      "pixel_ap": 0.7326091156617354,
+      "aupro_030": 0.9262983846447176,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.01,
+      "pixel_evaluation_seconds": 22.115103799995268,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r50\\chewinggum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      },
+      "image_auroc": 0.9848,
+      "image_ap": 0.9935190137294081,
+      "pixel_auroc": 0.994570953914349,
+      "pixel_ap": 0.592812922808193,
+      "aupro_030": 0.9186029158165891,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 22.44604939999408,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r10\\chewinggum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      },
+      "image_auroc": 0.9692,
+      "image_ap": 0.9866979590331579,
+      "pixel_auroc": 0.9719876419219584,
+      "pixel_ap": 0.4264851915875008,
+      "aupro_030": 0.9369064408070168,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.06,
+      "pixel_evaluation_seconds": 45.781680200001574,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r50\\fryum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      },
+      "image_auroc": 0.9884000000000001,
+      "image_ap": 0.9942415054518717,
+      "pixel_auroc": 0.9715372959756239,
+      "pixel_ap": 0.4280468766141874,
+      "aupro_030": 0.9398844289673849,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 45.4763982000004,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r10\\fryum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      },
+      "image_auroc": 0.9606,
+      "image_ap": 0.9770150485559018,
+      "pixel_auroc": 0.9920900155319455,
+      "pixel_ap": 0.47131072481178693,
+      "aupro_030": 0.9693311658958236,
+      "demo_fpr": 0.38,
+      "demo_fnr": 0.0,
+      "pixel_evaluation_seconds": 28.710160999995423,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r50\\pipe_fryum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      },
+      "image_auroc": 0.9430000000000001,
+      "image_ap": 0.9674905295688285,
+      "pixel_auroc": 0.991568719799963,
+      "pixel_ap": 0.48035527848513715,
+      "aupro_030": 0.963719245936728,
+      "demo_fpr": 0.26,
+      "demo_fnr": 0.05,
+      "pixel_evaluation_seconds": 28.99887250000029,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_r10\\pipe_fryum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9288000000000001,
+      "image_ap": 0.9363053207352817,
+      "pixel_auroc": 0.98148790242179,
+      "pixel_ap": 0.32758164412108925,
+      "aupro_030": 0.9563173572902502,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.09,
+      "pixel_evaluation_seconds": 26.336715900004492,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\candle\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9420999999999999,
+      "image_ap": 0.949113907205593,
+      "pixel_auroc": 0.9833108854241204,
+      "pixel_ap": 0.3124516212591869,
+      "aupro_030": 0.9598269553157343,
+      "demo_fpr": 0.29,
+      "demo_fnr": 0.06,
+      "pixel_evaluation_seconds": 25.69688450000831,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\candle\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9366,
+      "image_ap": 0.9425792802503462,
+      "pixel_auroc": 0.9804354647475401,
+      "pixel_ap": 0.2906073668001082,
+      "aupro_030": 0.9562294350864206,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.12,
+      "pixel_evaluation_seconds": 26.102035200005048,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\candle\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9790000000000001,
+      "image_ap": 0.9874827406019263,
+      "pixel_auroc": 0.9536584427282104,
+      "pixel_ap": 0.42328779134001776,
+      "aupro_030": 0.9525769398348438,
+      "demo_fpr": 0.08333333333333333,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 23.22084680000262,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\capsules\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9916666666666667,
+      "image_ap": 0.9951805877321616,
+      "pixel_auroc": 0.957422577615901,
+      "pixel_ap": 0.44025441040671726,
+      "aupro_030": 0.9588596417768052,
+      "demo_fpr": 0.11666666666666667,
+      "demo_fnr": 0.03,
+      "pixel_evaluation_seconds": 23.293258100005914,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\capsules\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9831666666666667,
+      "image_ap": 0.9905865404276579,
+      "pixel_auroc": 0.9539458019576623,
+      "pixel_ap": 0.41526554657637166,
+      "aupro_030": 0.9572140331294969,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 23.650754399990547,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\capsules\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9513999999999999,
+      "image_ap": 0.9765647346724053,
+      "pixel_auroc": 0.9932441851930612,
+      "pixel_ap": 0.596503507683384,
+      "aupro_030": 0.9519528005084534,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.35,
+      "pixel_evaluation_seconds": 28.511078199997428,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\cashew\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9510000000000001,
+      "image_ap": 0.973621660377239,
+      "pixel_auroc": 0.9929316732840168,
+      "pixel_ap": 0.6012307582121844,
+      "aupro_030": 0.9535450361651051,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.27,
+      "pixel_evaluation_seconds": 29.414928600002895,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\cashew\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9386,
+      "image_ap": 0.9698379903835717,
+      "pixel_auroc": 0.9933046976348068,
+      "pixel_ap": 0.6155897347010258,
+      "aupro_030": 0.9550591255386994,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.27,
+      "pixel_evaluation_seconds": 28.445744900003774,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\cashew\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.989,
+      "image_ap": 0.9950063559274765,
+      "pixel_auroc": 0.9954389718171694,
+      "pixel_ap": 0.7327706511657123,
+      "aupro_030": 0.929409359236163,
+      "demo_fpr": 0.32,
+      "demo_fnr": 0.01,
+      "pixel_evaluation_seconds": 22.75629509999999,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\chewinggum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9918,
+      "image_ap": 0.996419812799473,
+      "pixel_auroc": 0.9955635226766626,
+      "pixel_ap": 0.7046902346988311,
+      "aupro_030": 0.9272882943816739,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 22.222550099992077,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\chewinggum\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9838,
+      "image_ap": 0.9931067788699192,
+      "pixel_auroc": 0.9947445411437922,
+      "pixel_ap": 0.5988074753195216,
+      "aupro_030": 0.9233910334566683,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.03,
+      "pixel_evaluation_seconds": 21.323812799993902,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\chewinggum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9678,
+      "image_ap": 0.9861442684903721,
+      "pixel_auroc": 0.9723828828898915,
+      "pixel_ap": 0.42797163598369453,
+      "aupro_030": 0.9361365716489456,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.06,
+      "pixel_evaluation_seconds": 44.131188800005475,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\fryum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9880000000000001,
+      "image_ap": 0.9945511797525851,
+      "pixel_auroc": 0.9728174124054619,
+      "pixel_ap": 0.4344181372281291,
+      "aupro_030": 0.9365377411705119,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 43.31147870000859,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\fryum\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9868,
+      "image_ap": 0.9935702113344507,
+      "pixel_auroc": 0.9725436101624374,
+      "pixel_ap": 0.4320007454065405,
+      "aupro_030": 0.9406209922459308,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.02,
+      "pixel_evaluation_seconds": 42.91014580000774,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\fryum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9596,
+      "image_ap": 0.9770409628247286,
+      "pixel_auroc": 0.9921104514176651,
+      "pixel_ap": 0.47369736230776166,
+      "aupro_030": 0.9691160946969876,
+      "demo_fpr": 0.46,
+      "demo_fnr": 0.0,
+      "pixel_evaluation_seconds": 29.43003730000055,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\pipe_fryum\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9864,
+      "image_ap": 0.993070289141325,
+      "pixel_auroc": 0.9916754166861241,
+      "pixel_ap": 0.45786947783317555,
+      "aupro_030": 0.97440696354613,
+      "demo_fpr": 0.34,
+      "demo_fnr": 0.0,
+      "pixel_evaluation_seconds": 29.392167100013467,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\pipe_fryum\\shot_8\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.5
+      },
+      "image_auroc": 0.9352,
+      "image_ap": 0.9634377850685769,
+      "pixel_auroc": 0.9917138782432646,
+      "pixel_ap": 0.48162469487456755,
+      "aupro_030": 0.9631597011509301,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.07,
+      "pixel_evaluation_seconds": 28.84587730000203,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_fg50\\pipe_fryum\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      },
+      "image_auroc": 0.8723000000000001,
+      "image_ap": 0.8856921312988726,
+      "pixel_auroc": 0.9770394119703056,
+      "pixel_ap": 0.2702098405251197,
+      "aupro_030": 0.9503446601506488,
+      "demo_fpr": 0.34,
+      "demo_fnr": 0.12,
+      "pixel_evaluation_seconds": 24.992992200001027,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\coverage_global25\\candle\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      },
+      "image_auroc": 0.9736666666666667,
+      "image_ap": 0.9853726287467097,
+      "pixel_auroc": 0.9454271325891721,
+      "pixel_ap": 0.32361715720301365,
+      "aupro_030": 0.9296564401561155,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.22,
+      "pixel_evaluation_seconds": 23.101158999998006,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\coverage_global25\\capsules\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      },
+      "image_auroc": 0.9372,
+      "image_ap": 0.9697031529332306,
+      "pixel_auroc": 0.988277508705055,
+      "pixel_ap": 0.5110649039125944,
+      "aupro_030": 0.9477318563777404,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.27,
+      "pixel_evaluation_seconds": 28.612376000004588,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\coverage_global25\\cashew\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      },
+      "image_auroc": 0.991,
+      "image_ap": 0.9956230117199008,
+      "pixel_auroc": 0.9949352926524304,
+      "pixel_ap": 0.7401202869677239,
+      "aupro_030": 0.9133807312223221,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.06,
+      "pixel_evaluation_seconds": 21.353027699995437,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\coverage_global25\\chewinggum\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      },
+      "image_auroc": 0.9518,
+      "image_ap": 0.9795973359158344,
+      "pixel_auroc": 0.9604946890097932,
+      "pixel_ap": 0.3593073763585633,
+      "aupro_030": 0.9143824286605123,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 46.761547800007975,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\coverage_global25\\fryum\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      },
+      "image_auroc": 0.8902,
+      "image_ap": 0.9392540005024692,
+      "pixel_auroc": 0.9896406529386379,
+      "pixel_ap": 0.43571888523258967,
+      "aupro_030": 0.9583527425674145,
+      "demo_fpr": 0.44,
+      "demo_fnr": 0.06,
+      "pixel_evaluation_seconds": 29.604592499992577,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\coverage_global25\\pipe_fryum\\shot_1\\seed_1\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.7944,
+      "image_ap": 0.8090636541555793,
+      "pixel_auroc": 0.9868322304271677,
+      "pixel_ap": 0.18487571009157627,
+      "aupro_030": 0.9484781912303035,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.56,
+      "pixel_evaluation_seconds": 22.79538890000549,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8362,
+      "image_ap": 0.8512333980648061,
+      "pixel_auroc": 0.9916074788838004,
+      "pixel_ap": 0.21945361960760273,
+      "aupro_030": 0.9606161966709152,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.47,
+      "pixel_evaluation_seconds": 21.08949820000271,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8272999999999999,
+      "image_ap": 0.8381673284481311,
+      "pixel_auroc": 0.9897395357091365,
+      "pixel_ap": 0.21395037072712877,
+      "aupro_030": 0.9575227837603242,
+      "demo_fpr": 0.09,
+      "demo_fnr": 0.43,
+      "pixel_evaluation_seconds": 21.4539003999962,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_2\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8638999999999999,
+      "image_ap": 0.87779530685611,
+      "pixel_auroc": 0.993305924806688,
+      "pixel_ap": 0.2261706399401505,
+      "aupro_030": 0.9684791361936433,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.5,
+      "pixel_evaluation_seconds": 22.465401699999347,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_2\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.861,
+      "image_ap": 0.8664217474336603,
+      "pixel_auroc": 0.9937216681559949,
+      "pixel_ap": 0.22083283227359274,
+      "aupro_030": 0.970411401006369,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.5,
+      "pixel_evaluation_seconds": 22.201163300007465,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_4\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8674999999999999,
+      "image_ap": 0.8812461607642936,
+      "pixel_auroc": 0.9938607545873196,
+      "pixel_ap": 0.22934970788385314,
+      "aupro_030": 0.9668402572467271,
+      "demo_fpr": 0.11,
+      "demo_fnr": 0.32,
+      "pixel_evaluation_seconds": 21.892254500009585,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_4\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.871,
+      "image_ap": 0.876506118663464,
+      "pixel_auroc": 0.9948984323802932,
+      "pixel_ap": 0.2270095070445641,
+      "aupro_030": 0.9753329714559513,
+      "demo_fpr": 0.11,
+      "demo_fnr": 0.43,
+      "pixel_evaluation_seconds": 22.67589389999921,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8603,
+      "image_ap": 0.8733531598218246,
+      "pixel_auroc": 0.9940813646089703,
+      "pixel_ap": 0.23010706663951944,
+      "aupro_030": 0.9698907504083393,
+      "demo_fpr": 0.07,
+      "demo_fnr": 0.43,
+      "pixel_evaluation_seconds": 22.01860269998724,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.6693,
+      "image_ap": 0.6186584419463006,
+      "pixel_auroc": 0.9781109968481678,
+      "pixel_ap": 0.08951860401984547,
+      "aupro_030": 0.8808623662787762,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.64,
+      "pixel_evaluation_seconds": 22.52134420000948,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.6127999999999999,
+      "image_ap": 0.6197169943811565,
+      "pixel_auroc": 0.9748418660215119,
+      "pixel_ap": 0.0902584457573526,
+      "aupro_030": 0.9005998549965629,
+      "demo_fpr": 0.23,
+      "demo_fnr": 0.57,
+      "pixel_evaluation_seconds": 22.239245100005064,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.6992999999999999,
+      "image_ap": 0.6376526657435517,
+      "pixel_auroc": 0.9801195973897368,
+      "pixel_ap": 0.10471157005754222,
+      "aupro_030": 0.9089676343136049,
+      "demo_fpr": 0.11,
+      "demo_fnr": 0.75,
+      "pixel_evaluation_seconds": 22.966681500009145,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_2\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.7980999999999999,
+      "image_ap": 0.7424497426986356,
+      "pixel_auroc": 0.9828738974732292,
+      "pixel_ap": 0.1063026625093527,
+      "aupro_030": 0.9099776153599081,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.25,
+      "pixel_evaluation_seconds": 22.4126927999896,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_2\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.6811,
+      "image_ap": 0.6679178301254459,
+      "pixel_auroc": 0.9819695439621619,
+      "pixel_ap": 0.11477585314608102,
+      "aupro_030": 0.9204787323295016,
+      "demo_fpr": 0.33,
+      "demo_fnr": 0.41,
+      "pixel_evaluation_seconds": 22.796610699995654,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_4\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.7789,
+      "image_ap": 0.7675630429624714,
+      "pixel_auroc": 0.9828931637146656,
+      "pixel_ap": 0.14473771498665264,
+      "aupro_030": 0.9393927518792078,
+      "demo_fpr": 0.21,
+      "demo_fnr": 0.39,
+      "pixel_evaluation_seconds": 22.429113399994094,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_4\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.7486,
+      "image_ap": 0.7300711977238432,
+      "pixel_auroc": 0.9841286997215586,
+      "pixel_ap": 0.1249879051679787,
+      "aupro_030": 0.9333189183980455,
+      "demo_fpr": 0.32,
+      "demo_fnr": 0.35,
+      "pixel_evaluation_seconds": 22.853938300002483,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.745,
+      "image_ap": 0.741281202976958,
+      "pixel_auroc": 0.9887422138090922,
+      "pixel_ap": 0.12830429126589402,
+      "aupro_030": 0.9467292443222736,
+      "demo_fpr": 0.27,
+      "demo_fnr": 0.33,
+      "pixel_evaluation_seconds": 19.298835900000995,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8688,
+      "image_ap": 0.8649064820794475,
+      "pixel_auroc": 0.9907935747905324,
+      "pixel_ap": 0.7673799246736972,
+      "aupro_030": 0.9050450918401998,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.27,
+      "pixel_evaluation_seconds": 23.462371400004486,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.85,
+      "image_ap": 0.8750451812102409,
+      "pixel_auroc": 0.990137450364412,
+      "pixel_ap": 0.7474757013883699,
+      "aupro_030": 0.8898698025302229,
+      "demo_fpr": 0.07,
+      "demo_fnr": 0.39,
+      "pixel_evaluation_seconds": 23.134009000001242,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8815999999999999,
+      "image_ap": 0.8796988731497444,
+      "pixel_auroc": 0.9913984969876342,
+      "pixel_ap": 0.789996999762617,
+      "aupro_030": 0.9216910693428175,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.24,
+      "pixel_evaluation_seconds": 24.51443769999605,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_2\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9177000000000001,
+      "image_ap": 0.9242342382375439,
+      "pixel_auroc": 0.9913698650556901,
+      "pixel_ap": 0.8096074382876386,
+      "aupro_030": 0.9122707787455175,
+      "demo_fpr": 0.23,
+      "demo_fnr": 0.11,
+      "pixel_evaluation_seconds": 25.38237800000934,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_2\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8945,
+      "image_ap": 0.8963731860223131,
+      "pixel_auroc": 0.99161200284328,
+      "pixel_ap": 0.7944604348799612,
+      "aupro_030": 0.9174942301665912,
+      "demo_fpr": 0.22,
+      "demo_fnr": 0.2,
+      "pixel_evaluation_seconds": 25.067744600004517,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_4\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9189,
+      "image_ap": 0.9236153397129558,
+      "pixel_auroc": 0.9917465911177976,
+      "pixel_ap": 0.7910411973163423,
+      "aupro_030": 0.9186003270831965,
+      "demo_fpr": 0.22,
+      "demo_fnr": 0.13,
+      "pixel_evaluation_seconds": 25.42487099999562,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_4\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9316,
+      "image_ap": 0.9361441774472703,
+      "pixel_auroc": 0.9921376181604644,
+      "pixel_ap": 0.8182562429579132,
+      "aupro_030": 0.9280985047174355,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.09,
+      "pixel_evaluation_seconds": 25.13706409999577,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9289000000000001,
+      "image_ap": 0.9417145331594061,
+      "pixel_auroc": 0.9923861352364527,
+      "pixel_ap": 0.7968523035892477,
+      "aupro_030": 0.9317167017122793,
+      "demo_fpr": 0.13,
+      "demo_fnr": 0.14,
+      "pixel_evaluation_seconds": 24.921174100003554,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8232,
+      "image_ap": 0.8267720656778701,
+      "pixel_auroc": 0.9536567513174847,
+      "pixel_ap": 0.19212783365456254,
+      "aupro_030": 0.852519108622268,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.53,
+      "pixel_evaluation_seconds": 22.104347600004985,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.7655000000000001,
+      "image_ap": 0.769584378468362,
+      "pixel_auroc": 0.9497061331277212,
+      "pixel_ap": 0.15724343215990969,
+      "aupro_030": 0.8286564781030858,
+      "demo_fpr": 0.03,
+      "demo_fnr": 0.81,
+      "pixel_evaluation_seconds": 22.203921299995272,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8604999999999999,
+      "image_ap": 0.8651813402269004,
+      "pixel_auroc": 0.9578890383565586,
+      "pixel_ap": 0.2186043701924516,
+      "aupro_030": 0.8705594701673502,
+      "demo_fpr": 0.06,
+      "demo_fnr": 0.48,
+      "pixel_evaluation_seconds": 23.843453199995565,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_2\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8197,
+      "image_ap": 0.8438093731133592,
+      "pixel_auroc": 0.9559888279341173,
+      "pixel_ap": 0.20701283835695714,
+      "aupro_030": 0.8567750788422753,
+      "demo_fpr": 0.09,
+      "demo_fnr": 0.46,
+      "pixel_evaluation_seconds": 23.688229699997464,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_2\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8655999999999999,
+      "image_ap": 0.886505285571181,
+      "pixel_auroc": 0.9573374147006104,
+      "pixel_ap": 0.2414686749952243,
+      "aupro_030": 0.8630932511222443,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.29,
+      "pixel_evaluation_seconds": 22.832521799995448,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_4\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8768999999999999,
+      "image_ap": 0.8946568790749235,
+      "pixel_auroc": 0.9584281121852994,
+      "pixel_ap": 0.25141000697005916,
+      "aupro_030": 0.8643368027533171,
+      "demo_fpr": 0.15,
+      "demo_fnr": 0.28,
+      "pixel_evaluation_seconds": 23.92217819999496,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_4\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.8724000000000001,
+      "image_ap": 0.8907274928585422,
+      "pixel_auroc": 0.9601689751705652,
+      "pixel_ap": 0.2526214339459939,
+      "aupro_030": 0.8756262143302204,
+      "demo_fpr": 0.15,
+      "demo_fnr": 0.28,
+      "pixel_evaluation_seconds": 24.104463199997554,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8747999999999999,
+      "image_ap": 0.8963478536682395,
+      "pixel_auroc": 0.9591478657635657,
+      "pixel_ap": 0.2521635202115225,
+      "aupro_030": 0.8715528289937271,
+      "demo_fpr": 0.09,
+      "demo_fnr": 0.35,
+      "pixel_evaluation_seconds": 23.574588400006178,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.7778217821782177,
+      "image_ap": 0.8195817228118463,
+      "pixel_auroc": 0.962265303058039,
+      "pixel_ap": 0.2956483641034901,
+      "aupro_030": 0.8372174413309946,
+      "demo_fpr": 0.04950495049504951,
+      "demo_fnr": 0.59,
+      "pixel_evaluation_seconds": 25.247451400005957,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.7731683168316832,
+      "image_ap": 0.7986659826747053,
+      "pixel_auroc": 0.9625117819886119,
+      "pixel_ap": 0.28918721239730144,
+      "aupro_030": 0.8625749620872991,
+      "demo_fpr": 0.0891089108910891,
+      "demo_fnr": 0.53,
+      "pixel_evaluation_seconds": 25.61600759999419,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.874158415841584,
+      "image_ap": 0.8875793494873687,
+      "pixel_auroc": 0.9666847320485032,
+      "pixel_ap": 0.35805018000775074,
+      "aupro_030": 0.8702088288336964,
+      "demo_fpr": 0.0297029702970297,
+      "demo_fnr": 0.45,
+      "pixel_evaluation_seconds": 22.4580799999967,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_2\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.8953465346534654,
+      "image_ap": 0.9014581343583581,
+      "pixel_auroc": 0.9668082970167414,
+      "pixel_ap": 0.3887356302442657,
+      "aupro_030": 0.8581688008765009,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.7,
+      "pixel_evaluation_seconds": 21.7014557000075,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_2\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9241584158415842,
+      "image_ap": 0.9274169347224668,
+      "pixel_auroc": 0.9693994331171838,
+      "pixel_ap": 0.398119715498786,
+      "aupro_030": 0.88899866885179,
+      "demo_fpr": 0.009900990099009901,
+      "demo_fnr": 0.55,
+      "pixel_evaluation_seconds": 22.84081380000862,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_4\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9154455445544554,
+      "image_ap": 0.9136360322216504,
+      "pixel_auroc": 0.9692611048030682,
+      "pixel_ap": 0.38338215423267114,
+      "aupro_030": 0.8732194115038483,
+      "demo_fpr": 0.0297029702970297,
+      "demo_fnr": 0.48,
+      "pixel_evaluation_seconds": 25.345627099988633,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_4\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9272277227722772,
+      "image_ap": 0.9292424690744914,
+      "pixel_auroc": 0.9707708376209961,
+      "pixel_ap": 0.4006458555183958,
+      "aupro_030": 0.8914186619063782,
+      "demo_fpr": 0.009900990099009901,
+      "demo_fnr": 0.59,
+      "pixel_evaluation_seconds": 22.843250700010685,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9301980198019801,
+      "image_ap": 0.9309932256173561,
+      "pixel_auroc": 0.9712201419531377,
+      "pixel_ap": 0.36467834854476033,
+      "aupro_030": 0.8901747773434898,
+      "demo_fpr": 0.0594059405940594,
+      "demo_fnr": 0.33,
+      "pixel_evaluation_seconds": 27.041941199990106,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_8\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9582178217821782,
+      "image_ap": 0.9391908754358567,
+      "pixel_auroc": 0.9598186453823991,
+      "pixel_ap": 0.18038833361085693,
+      "aupro_030": 0.8516490791406242,
+      "demo_fpr": 0.009900990099009901,
+      "demo_fnr": 0.83,
+      "pixel_evaluation_seconds": 38.53132059999916,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_1\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9612871287128714,
+      "image_ap": 0.9416440289467031,
+      "pixel_auroc": 0.9613256773922645,
+      "pixel_ap": 0.18285151875512162,
+      "aupro_030": 0.8596107501153685,
+      "demo_fpr": 0.019801980198019802,
+      "demo_fnr": 0.79,
+      "pixel_evaluation_seconds": 38.54022310000437,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_1\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9668316831683168,
+      "image_ap": 0.9464251018066889,
+      "pixel_auroc": 0.9665778560052304,
+      "pixel_ap": 0.19151082476850326,
+      "aupro_030": 0.8756970169752792,
+      "demo_fpr": 0.009900990099009901,
+      "demo_fnr": 0.85,
+      "pixel_evaluation_seconds": 37.949047800007975,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_2\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9658415841584158,
+      "image_ap": 0.9397311614904705,
+      "pixel_auroc": 0.9611257805674199,
+      "pixel_ap": 0.17108451155553725,
+      "aupro_030": 0.8532137850236725,
+      "demo_fpr": 0.019801980198019802,
+      "demo_fnr": 0.73,
+      "pixel_evaluation_seconds": 38.48903949999658,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_2\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9704950495049505,
+      "image_ap": 0.9479208918184449,
+      "pixel_auroc": 0.9708760982503029,
+      "pixel_ap": 0.22104126242807148,
+      "aupro_030": 0.8874988111340872,
+      "demo_fpr": 0.019801980198019802,
+      "demo_fnr": 0.82,
+      "pixel_evaluation_seconds": 37.764897499990184,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_4\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9882178217821782,
+      "image_ap": 0.9834353738157484,
+      "pixel_auroc": 0.970471330550023,
+      "pixel_ap": 0.24258404072555997,
+      "aupro_030": 0.8903137606511358,
+      "demo_fpr": 0.009900990099009901,
+      "demo_fnr": 0.66,
+      "pixel_evaluation_seconds": 36.723145099997055,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_4\\seed_2\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      },
+      "image_auroc": 0.9836633663366336,
+      "image_ap": 0.9757369785667852,
+      "pixel_auroc": 0.9731916114224645,
+      "pixel_ap": 0.26400424828623487,
+      "aupro_030": 0.8980655087926892,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.82,
+      "pixel_evaluation_seconds": 36.125610399991274,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_8\\seed_0\\metrics.json"
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full"
+      },
+      "image_auroc": 0.9928712871287129,
+      "image_ap": 0.9923713183366139,
+      "pixel_auroc": 0.9722540092151029,
+      "pixel_ap": 0.2749980289049014,
+      "aupro_030": 0.8935227430493436,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.54,
+      "pixel_evaluation_seconds": 36.23819549998734,
+      "metrics_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_8\\seed_2\\metrics.json"
+    }
+  ],
+  "failures": [],
+  "pending": [],
+  "elapsed_seconds": 3341.186359900006,
+  "completed_at": "2026-11-25T11:48:30.748057+00:00"
+}

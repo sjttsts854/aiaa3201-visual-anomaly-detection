@@ -1,0 +1,9 @@
+{
+  "status": "inference_complete",
+  "config_sha256": "09f8adab7e6c44ce2e321abcdd5dec93d6fddac897cf1e344f94e5bf13ef60b7",
+  "completed_at": "2026-11-25T10:32:53.863996+00:00",
+  "test_images": 200,
+  "calibration_images": 20,
+  "pixel_evaluation_pending": true,
+  "runner_sha256": "48b0bf5b1a81b4024211322874c649df0b620cf9f0f1e082ee6332df1d3306c1"
+}

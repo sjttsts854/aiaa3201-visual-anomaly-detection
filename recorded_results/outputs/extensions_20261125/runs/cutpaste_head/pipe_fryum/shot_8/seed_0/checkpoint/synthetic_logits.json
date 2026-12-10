@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "adapter": "SyntheticLogitHead",
+  "score_transform": "logit_before_aggregation",
+  "image_score": "mean of largest1percent patch logits",
+  "pixel_score": "raw patch logit; shared native rendering performed by evaluator",
+  "feature_signature": "aae61741d0b6f363f46247314f8df80f2ffbb82218fe8861c82017f0560266ed",
+  "adapter_source_sha256": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847",
+  "training_metadata_sha256": "84cb6c032ffae9c79027662453bf7863b09d0e4a4ea3a00ae36954152a0244d5",
+  "classifier_weights_sha256": "4c2048a12e59bca176317da6d1bce9c113671b8893ea1d4e4266863b330516d2",
+  "reason": "avoid float32 sigmoid saturation and artificial ranking ties",
+  "selection": "fixed before formal synthetic-head test evaluation",
+  "score_is_probability": false
+}

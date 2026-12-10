@@ -1,0 +1,95 @@
+{
+  "image_auroc": 0.9400000000000001,
+  "image_ap": 0.9477999238537633,
+  "image_ap_positive_class": "anomaly",
+  "image_count": 200,
+  "category": "candle",
+  "method": "balanced_memory",
+  "shot": 8,
+  "seed": 1,
+  "condition": "clean",
+  "threshold": 0.1551957959478552,
+  "false_positives": 26,
+  "false_negatives": 6,
+  "normal_test_count": 100,
+  "defect_test_count": 100,
+  "threshold_policy": "legacy clean-calibration threshold reused without refitting",
+  "pixel_mode": "native-all",
+  "metric_provenance": {
+    "sources": {
+      "extensions/run_robustness.py": "e2c69d27d1f5489d26931fafe9c3a9ff506ca8e260558f65d2c9b3e586f7f476",
+      "extensions/extra_metrics.py": "bfede2c85e5de389b8c2b5116bea5cd9d256bfe243e5c697fdae93897caef777",
+      "extensions/robustness.py": "cdc979e2517a7b2945c035b44eef889acac0b52970c2d7eb6ed00bb2aff1c1d2",
+      "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8",
+      "third_party/AnomalyDINO/src/utils.py": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8"
+    },
+    "map_rendering": "restore raw grid to float64, then official dists2map bilinear native resize and sigma-4 Gaussian smoothing",
+    "valid_support": "reconstructed independently from recorded corruption geometry; invalid pixels excluded",
+    "score_normalization": "none"
+  },
+  "inference_config_sha256": "14d0f2ae4e7f93f9c67b698ed15482ae2a58fc823d0d10d8027b86db8369f204",
+  "predictions_sha256": "55f02b84407d0f7ec92b005f6708ff9410244c336ec538c9c65c9f6bdf8d507f",
+  "native_pixel_metrics": {
+    "pixel_auroc": 0.9835906383540813,
+    "pixel_ap": 0.3083580013646338,
+    "aupro_030": 0.9620824632919921,
+    "evaluation_protocol": {
+      "raster": "native supplied raster; unchanged",
+      "algorithm": "two-pass exact positive-threshold counting; one negative-image sort at a time",
+      "score_normalization": "none",
+      "score_precision": "input scores preserved through float64 conversion",
+      "thresholds": "all distinct positive scores with strict/inclusive negative counts; exact ties",
+      "ap": "non-interpolated average precision; anomaly pixel positive",
+      "aupro": "equal 8-connected GT region weights; global normal-pixel FPR",
+      "aupro_fpr_limit": 0.3,
+      "aupro_normalization": 0.3,
+      "image_count": 200,
+      "normal_image_count": 100,
+      "evaluated_pixel_count": 299942400,
+      "positive_pixel_count": 405291,
+      "negative_pixel_count": 299537109,
+      "excluded_pixel_count": 0,
+      "valid_support": "all pixels unless caller supplies explicit valid support; components on GT intersect valid",
+      "evaluated_component_count": 714,
+      "distinct_positive_score_count": 404016,
+      "evaluated_shapes": [
+        [
+          1168,
+          1284
+        ]
+      ],
+      "raster_resize": "none",
+      "histogram_approximation": false
+    },
+    "reuse_provenance": {
+      "source_metrics": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_8\\seed_1\\metrics.json",
+      "source_metrics_sha256": "ccea958ce7fa9c292562bc4115561d2b6aa30bb9735815fda4128f43855976bc",
+      "source_evaluation_signature": {
+        "protocol_version": 1,
+        "category": "candle",
+        "rendering": "dino",
+        "pixel": true,
+        "record_sha256": "24a91b20f3ba53ef9fdea44c5d0876ccd2679ae6384a49dc030406aee1078520",
+        "predictions_sha256": "0beb271d08ed6db50b6ffa093daa85d2489684d9f1c1255392ac8939b915fa16",
+        "config_sha256": "4238c0ab04da3c3a996986d5f46cad5e9dd3d67452b5661938a5ed1da9f48625",
+        "metric_implementation_sha256": {
+          "ext_evaluate.py": "50a5017490d9581aeb40f643bfd2a02e773a87cc831807d1ab2fbcdce527e247",
+          "extra_metrics.py": "bfede2c85e5de389b8c2b5116bea5cd9d256bfe243e5c697fdae93897caef777",
+          "reliability.py": "a39b3cc7ffd855f9a2c2661926caf65914d31e1b99c3ec3e8b2448cb7664daf5"
+        },
+        "map_metadata_sha256": "1b6062c04684bd8f9cf70ca01566b2047c242b19af670639db3c1fa23b24da99",
+        "data_root": "<PROJECT_ROOT>\\data\\VisA_pytorch\\1cls"
+      },
+      "exact_raw_maps_compared": 200,
+      "all_image_and_calibration_scores_exact": true,
+      "all_test_masks_exact": true,
+      "references_and_calibration_membership_identical": true,
+      "rendering": "identical raw float64 values enter unchanged official dists2map; all native pixels valid"
+    }
+  },
+  "pixel_auroc_native": 0.9835906383540813,
+  "complete": true,
+  "mandatory_native_auroc_complete": true,
+  "native_optional_metrics_complete": true,
+  "diagnostic": false
+}

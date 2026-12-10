@@ -1,0 +1,690 @@
+{
+  "runs": [
+    {
+      "category": "candle",
+      "method": "anomalydino",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "anomalydino",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "balanced_memory",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "balanced_memory",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "dino_foreground",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "dino_foreground",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "template_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "template_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "normal_cae",
+      "shot": 0,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "cutpaste_head",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "candle",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "anomalydino",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "anomalydino",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "balanced_memory",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "balanced_memory",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_foreground",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_foreground",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "template_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "template_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "normal_cae",
+      "shot": 0,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "cutpaste_head",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "capsules",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "anomalydino",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "anomalydino",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "balanced_memory",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "balanced_memory",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_foreground",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_foreground",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "template_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "template_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "normal_cae",
+      "shot": 0,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "cutpaste_head",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "cashew",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "anomalydino",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "anomalydino",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "balanced_memory",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "balanced_memory",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "dino_foreground",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "dino_foreground",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "normal_cae",
+      "shot": 0,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "cutpaste_head",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "chewinggum",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "anomalydino",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "anomalydino",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "balanced_memory",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "balanced_memory",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "dino_foreground",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "dino_foreground",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "template_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "template_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "normal_cae",
+      "shot": 0,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "cutpaste_head",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "fryum",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "anomalydino",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "anomalydino",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "balanced_memory",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "balanced_memory",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "dino_foreground",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "dino_foreground",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "normal_cae",
+      "shot": 0,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "cutpaste_head",
+      "shot": 1,
+      "status": "calibrated and first-query parity verified"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "status": "calibrated and first-query parity verified"
+    }
+  ],
+  "count": 114,
+  "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically"
+}

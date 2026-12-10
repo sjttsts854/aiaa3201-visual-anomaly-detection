@@ -1,0 +1,20 @@
+Loading model: dinov2_vits14
+Device: cuda
+Smaller edge size: 448
+Using cache found in <PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Predicted candle/clean: 2 configurations, shared elapsed 4.8s
+{"category": "candle", "condition": "clean", "method": "anomalydino", "seed": 0, "image_auroc": 1.0, "pixel_auroc_native": 0.9985848446958966, "complete": false}
+{"category": "candle", "condition": "clean", "method": "balanced_memory", "seed": 0, "image_auroc": 1.0, "pixel_auroc_native": 0.9984554311262782, "complete": false}
+Predicted candle/noise_s1: 2 configurations, shared elapsed 4.3s
+{"category": "candle", "condition": "noise_s1", "method": "anomalydino", "seed": 0, "image_auroc": 1.0, "pixel_auroc_native": 0.9988365756369372, "complete": false}
+{"category": "candle", "condition": "noise_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 1.0, "pixel_auroc_native": 0.9987512750286835, "complete": false}
+Predicted candle/rotation_s1: 2 configurations, shared elapsed 3.8s
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.75, "pixel_auroc_native": 0.9986442870419049, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.75, "pixel_auroc_native": 0.9985028874243429, "complete": false}
+{"complete": false, "missing_or_incomplete_count": 228}

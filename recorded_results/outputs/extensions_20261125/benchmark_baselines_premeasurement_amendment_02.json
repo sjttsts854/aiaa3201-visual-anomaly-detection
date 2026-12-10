@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "recorded_utc": "2026-11-25T13:31:12.181633+00:00",
+  "status": "premeasurement amendment; CPU AST preflight passed; timing not started",
+  "reason": "Match per-method formal cuDNN inference policy after the verified CAE runtime diagnosis; this is runtime parity correction, not test-performance selection.",
+  "prior_amendment": "benchmark_baselines_premeasurement_amendment.json",
+  "prior_amendment_sha256": "0e487bee9c2e7fa29a753df5d0820f6a0215e5917c0aa1b52d378976b46f6623",
+  "diagnosis_path": "outputs\\extensions_20261125\\demo\\cae_runtime_diagnosis\\diagnosis.json",
+  "diagnosis_sha256": "ade8ea167e984d13b280ae5948a6a753535b032673116eaeb977f12db5c5597d",
+  "policy_before": {
+    "initial_deterministic": true,
+    "all_method_deterministic": true,
+    "all_method_benchmark": false
+  },
+  "policy_after": {
+    "initial_deterministic": false,
+    "by_method": {
+      "template": {
+        "deterministic": false,
+        "benchmark": false
+      },
+      "template_ssim": {
+        "deterministic": false,
+        "benchmark": false
+      },
+      "template_ecc_rgb": {
+        "deterministic": false,
+        "benchmark": false
+      },
+      "template_ecc_ssim": {
+        "deterministic": false,
+        "benchmark": false
+      },
+      "normal_cae": {
+        "deterministic": true,
+        "benchmark": false
+      },
+      "cutpaste_head": {
+        "deterministic": false,
+        "benchmark": false
+      }
+    },
+    "switch_scope": "before every method block, outside query timer"
+  },
+  "source_before": {
+    "extensions/benchmark_baselines.py": "e777e5b56a54680f8f29ef8f68e130ec03b98388237036353bf9934dbe8df097",
+    "extensions/baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+    "extensions/synthetic_logits.py": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847",
+    "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24",
+    "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8"
+  },
+  "source_after": {
+    "extensions/benchmark_baselines.py": "86feac02425a9da408e58dd91bce70ada7e74268d7c38563b8bef39e5c510fc5",
+    "extensions/baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+    "extensions/synthetic_logits.py": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847",
+    "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24",
+    "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8"
+  },
+  "frozen_model_sources_preserved": true,
+  "formal_result_writes_performed": false,
+  "feature_identity_changed": false,
+  "cutpaste_exported_layers": [
+    5,
+    11
+  ],
+  "cutpaste_consumed_layer": 11,
+  "parity_tolerances_unchanged": true,
+  "parity_tolerances": {
+    "formal_atol": 0.0001,
+    "formal_rtol": 1e-05,
+    "repeat_atol": 1e-06,
+    "repeat_rtol": 1e-06
+  },
+  "measurement_artifacts_absent_before_and_after": true,
+  "cpu_preflight": {
+    "status": "passed",
+    "ast_compile": true,
+    "per_method_policy_evaluated": true,
+    "policy_switch_before_timer": true,
+    "actual_per_block_flags_recorded": true,
+    "opencv_blas_torch_threads": 4,
+    "frozen_source_checks": 5,
+    "gpu_executed": false,
+    "timing_executed": false
+  }
+}

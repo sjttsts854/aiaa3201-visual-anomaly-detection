@@ -1,0 +1,18 @@
+{
+  "opened": true,
+  "path": "tmp\\video_codec_probe\\expanded_avc1_msmf.mp4",
+  "requested_fourcc": "avc1",
+  "requested_backend": "MSMF",
+  "encoder_backend": "MSMF",
+  "decode_opened": true,
+  "decoder_backend": "FFMPEG",
+  "decoded_fourcc": "h264",
+  "fps": 15.0,
+  "dimensions": [
+    1440,
+    900
+  ],
+  "decoded_frames": 10,
+  "bytes": 466025,
+  "avcC_configuration_present": true
+}

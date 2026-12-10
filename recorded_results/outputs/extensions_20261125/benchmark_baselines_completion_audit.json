@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "audited_utc": "2026-11-25T13:52:15.283300+00:00",
+  "execution_exit_code": 0,
+  "complete": true,
+  "scope": "formal six-category benchmark",
+  "method_rounds": 144,
+  "warmup_rounds": 36,
+  "measured_rounds": 108,
+  "query_predictions": 2880,
+  "unique_category_method_groups": 36,
+  "exact_formal_score_parity_groups": 36,
+  "exact_repeat_score_hash_groups": 36,
+  "per_method_cudnn_policies_verified": true,
+  "fresh_feature_cache_hits": 0,
+  "source_sha256": "86feac02425a9da408e58dd91bce70ada7e74268d7c38563b8bef39e5c510fc5",
+  "final_result_sha256": "7a68de1c2bc67c110aa060cf856bcd0f6bd8540cea611fad3c2c97507a6af74f",
+  "runtime_note": "CPU rows retain nonzero shared-process CUDA allocation counters; these are not GPU requirements of CPU template methods. Report CPU methods as CPU and do not interpret residual allocation as per-method VRAM.",
+  "cpu_memory_note": "Sampled process RSS includes all resident prepared models; not isolated per-method memory.",
+  "timing_executed_by_audit": false,
+  "gpu_executed_by_audit": false
+}

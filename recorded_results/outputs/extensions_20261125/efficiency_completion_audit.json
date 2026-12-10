@@ -1,0 +1,746 @@
+{
+  "status": "passed",
+  "process_exit_code": 0,
+  "at": "2026-11-25T13:48:02.649991+00:00",
+  "query_rows": 168,
+  "warmup_rows": 42,
+  "measured_rows": 126,
+  "fresh_banks": 42,
+  "quiet_checks": 7,
+  "actual_thread_limits": {
+    "opencv": 4,
+    "torch": 4,
+    "faiss": 4
+  },
+  "all_repeat_checksums_identical": true,
+  "formal_checksum_matches": 42,
+  "formal_checksum_comparisons": 42,
+  "query_order_note": "Timing resets owned NumPy PCA RNG to0 then scores calibration20; formal batch scores bad test inputs before calibration, advancing its RNG state. Different checksum alone does not establish a method change or quantify score difference.",
+  "magnitude_for_nonmatches": null,
+  "no_extra_inference": true,
+  "formal_comparisons": [
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "formal_score_checksum": "15d009d356e940cbba4a8b5a726446e79046f520a5252945146435d59aaee211",
+      "timing_score_checksum": "15d009d356e940cbba4a8b5a726446e79046f520a5252945146435d59aaee211",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "candle",
+      "formal_score_checksum": "b2040a595f4a90f89f30035d7a680fdd720c4f184a5b4ffcd83c6bf765c31610",
+      "timing_score_checksum": "b2040a595f4a90f89f30035d7a680fdd720c4f184a5b4ffcd83c6bf765c31610",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "formal_score_checksum": "a979cf63c87bfec565d56e51fec9597e0252312278cb1cf43e4ef1081f9593e7",
+      "timing_score_checksum": "a979cf63c87bfec565d56e51fec9597e0252312278cb1cf43e4ef1081f9593e7",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "candle",
+      "formal_score_checksum": "6b337eff68461331a5255fbb9a50fa6bcad4c52d87ae9451d6226a6e23541205",
+      "timing_score_checksum": "6b337eff68461331a5255fbb9a50fa6bcad4c52d87ae9451d6226a6e23541205",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "candle",
+      "formal_score_checksum": "e964f16942c17d8706c5afc7ba8ff6404ffb777a19d261d5fe28e9d77ec4c4ef",
+      "timing_score_checksum": "e964f16942c17d8706c5afc7ba8ff6404ffb777a19d261d5fe28e9d77ec4c4ef",
+      "exact_match": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "candle",
+      "formal_score_checksum": "820505086cf52c6bc3ae61e37f9d1bbb1c70c2581458388cc9d6f51b34178e19",
+      "timing_score_checksum": "820505086cf52c6bc3ae61e37f9d1bbb1c70c2581458388cc9d6f51b34178e19",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "formal_score_checksum": "28871f9bbf249242a28a4b75bd3df6d613471f2e1462998c9a1f5099d78a691a",
+      "timing_score_checksum": "28871f9bbf249242a28a4b75bd3df6d613471f2e1462998c9a1f5099d78a691a",
+      "exact_match": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "formal_score_checksum": "0b80acb83bf52c3e10f77462cf4868144d16b7e69b97e34cae39bbe909fe6c7e",
+      "timing_score_checksum": "0b80acb83bf52c3e10f77462cf4868144d16b7e69b97e34cae39bbe909fe6c7e",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "capsules",
+      "formal_score_checksum": "1b22fce7db1d09fd680ac6253fb91de50eb17963282ca5acc5e66637173f78ab",
+      "timing_score_checksum": "1b22fce7db1d09fd680ac6253fb91de50eb17963282ca5acc5e66637173f78ab",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "formal_score_checksum": "e1cc77c1e74fd49adbecd129e1d6e8114425f8705cabdb8f4582e9f4bc746479",
+      "timing_score_checksum": "e1cc77c1e74fd49adbecd129e1d6e8114425f8705cabdb8f4582e9f4bc746479",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "capsules",
+      "formal_score_checksum": "a7eae8284626952d4cd0aa97987015573907e33eac5eb9809495e04d3166122c",
+      "timing_score_checksum": "a7eae8284626952d4cd0aa97987015573907e33eac5eb9809495e04d3166122c",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "formal_score_checksum": "cca39810c7c2b082ba1131f51111e7dfb047b5ea1f8a5e10d840c7eed70e90ab",
+      "timing_score_checksum": "cca39810c7c2b082ba1131f51111e7dfb047b5ea1f8a5e10d840c7eed70e90ab",
+      "exact_match": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "capsules",
+      "formal_score_checksum": "1d27c90f41b10051844c1041256858c1584ef65c4de8406ad665c3244b0ef4f6",
+      "timing_score_checksum": "1d27c90f41b10051844c1041256858c1584ef65c4de8406ad665c3244b0ef4f6",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "formal_score_checksum": "16bcd9fd141e7d5c5929d289f9e04f97f23c0508f1bbcc24d3728702a8a58cc2",
+      "timing_score_checksum": "16bcd9fd141e7d5c5929d289f9e04f97f23c0508f1bbcc24d3728702a8a58cc2",
+      "exact_match": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "formal_score_checksum": "d200fc8d3c89ffc06f62bf3376982371ef2095e29b38f7546d8e43e14e20d4f1",
+      "timing_score_checksum": "d200fc8d3c89ffc06f62bf3376982371ef2095e29b38f7546d8e43e14e20d4f1",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "cashew",
+      "formal_score_checksum": "81b75956df92b4f14d2e1ae8eff1bd2ede18a35d60b532d84833ef6a9c6687de",
+      "timing_score_checksum": "81b75956df92b4f14d2e1ae8eff1bd2ede18a35d60b532d84833ef6a9c6687de",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "formal_score_checksum": "dfa5d06988d2ec662cbdf66397d5ca0d5275e5b090821410c2b068fec42509a4",
+      "timing_score_checksum": "dfa5d06988d2ec662cbdf66397d5ca0d5275e5b090821410c2b068fec42509a4",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "cashew",
+      "formal_score_checksum": "12ce98b578356f5af949ee8bac30b599ae812ed5695c4d64fdcf381db20045e5",
+      "timing_score_checksum": "12ce98b578356f5af949ee8bac30b599ae812ed5695c4d64fdcf381db20045e5",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "formal_score_checksum": "6c1b0e68c85c57832785436b71c74a12773a43e89620dac2a3301be00cce0713",
+      "timing_score_checksum": "6c1b0e68c85c57832785436b71c74a12773a43e89620dac2a3301be00cce0713",
+      "exact_match": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "cashew",
+      "formal_score_checksum": "6db64336b226986592eb45d4fdf49e1c345b98603e35f781e47658c0a40b3045",
+      "timing_score_checksum": "6db64336b226986592eb45d4fdf49e1c345b98603e35f781e47658c0a40b3045",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "formal_score_checksum": "e507b6ed0476291d49280a9944b421000e3bea21e5e1783f41af6345c3c95418",
+      "timing_score_checksum": "e507b6ed0476291d49280a9944b421000e3bea21e5e1783f41af6345c3c95418",
+      "exact_match": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "formal_score_checksum": "b313360afb959c0f87fc6b0ddf65488a515c757c1baa22ff85091a40d7001de2",
+      "timing_score_checksum": "b313360afb959c0f87fc6b0ddf65488a515c757c1baa22ff85091a40d7001de2",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "formal_score_checksum": "802cb30d80d360ee8ac1a804aff732031f43ca6c8586f2e46701b0943bad7c68",
+      "timing_score_checksum": "802cb30d80d360ee8ac1a804aff732031f43ca6c8586f2e46701b0943bad7c68",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "formal_score_checksum": "ffa967973ee8fbf61a7e3be0204f40cbe883e8e546b37fced63ba539018360e5",
+      "timing_score_checksum": "ffa967973ee8fbf61a7e3be0204f40cbe883e8e546b37fced63ba539018360e5",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "formal_score_checksum": "b65b00645fb307dad75dea7856d0773a266e53d36d31b2292e7180e5a250c64b",
+      "timing_score_checksum": "b65b00645fb307dad75dea7856d0773a266e53d36d31b2292e7180e5a250c64b",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "formal_score_checksum": "fb6b55b4bcaaed877199ed051b1bc4c395efc3b438f7ee584bf6d55427d1bbd3",
+      "timing_score_checksum": "fb6b55b4bcaaed877199ed051b1bc4c395efc3b438f7ee584bf6d55427d1bbd3",
+      "exact_match": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "formal_score_checksum": "520e35ddd81ca27e5dc0c46d3bf3e781c52001d31fa1f3cf18a690826d06d5f8",
+      "timing_score_checksum": "520e35ddd81ca27e5dc0c46d3bf3e781c52001d31fa1f3cf18a690826d06d5f8",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "formal_score_checksum": "fbafc617283d1be57396c9b2b22ee7098bec8195b0bb8be26f3c13d140ecce7e",
+      "timing_score_checksum": "fbafc617283d1be57396c9b2b22ee7098bec8195b0bb8be26f3c13d140ecce7e",
+      "exact_match": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "formal_score_checksum": "39247304276dd315ada0c4723204d1ad7f3032a9b40b90d5bb3fa7c17c7e2515",
+      "timing_score_checksum": "39247304276dd315ada0c4723204d1ad7f3032a9b40b90d5bb3fa7c17c7e2515",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "fryum",
+      "formal_score_checksum": "108b633d6313c8f2b3c1d7abe8c5015e8287c7af8e1931237894fa2bd3bc1b71",
+      "timing_score_checksum": "108b633d6313c8f2b3c1d7abe8c5015e8287c7af8e1931237894fa2bd3bc1b71",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "formal_score_checksum": "09c9a0c350bacc59e7528089cbe7d61800f1504c26f24fef40614c1ffcc549ae",
+      "timing_score_checksum": "09c9a0c350bacc59e7528089cbe7d61800f1504c26f24fef40614c1ffcc549ae",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "fryum",
+      "formal_score_checksum": "f03582ee6c1b3a74809f8b3e150decd0aa8c306e4fa0f67d41fdb6ecd6ba2306",
+      "timing_score_checksum": "f03582ee6c1b3a74809f8b3e150decd0aa8c306e4fa0f67d41fdb6ecd6ba2306",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "formal_score_checksum": "21571b682d495b5ba006ea020a7a9710ef30ce88384e19e4470958e1c928a257",
+      "timing_score_checksum": "21571b682d495b5ba006ea020a7a9710ef30ce88384e19e4470958e1c928a257",
+      "exact_match": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "fryum",
+      "formal_score_checksum": "b2f2e9d5c5ff965afcdd3bdd3c65888e778bb38c8326f62048cc99d6918d775d",
+      "timing_score_checksum": "b2f2e9d5c5ff965afcdd3bdd3c65888e778bb38c8326f62048cc99d6918d775d",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "formal_score_checksum": "cec229b1b57971a79b0a0181baed6c9d346333eab6ef3afc98e03e2f69aa95a4",
+      "timing_score_checksum": "cec229b1b57971a79b0a0181baed6c9d346333eab6ef3afc98e03e2f69aa95a4",
+      "exact_match": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "3cb2970a9374de49ba4a3f34e117ae41fe9ab4a41eb0480bb0afc34f5cc6dc33",
+      "timing_score_checksum": "3cb2970a9374de49ba4a3f34e117ae41fe9ab4a41eb0480bb0afc34f5cc6dc33",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "8035bd5b06427ae46b41ad405ac03dd5baf7852707cf22483dd08330e7d3d2b5",
+      "timing_score_checksum": "8035bd5b06427ae46b41ad405ac03dd5baf7852707cf22483dd08330e7d3d2b5",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "c8c607c14ed164a54f1085f9a70c5af1c5c068858e909d3db613f47a80e11ac4",
+      "timing_score_checksum": "c8c607c14ed164a54f1085f9a70c5af1c5c068858e909d3db613f47a80e11ac4",
+      "exact_match": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "0c5add024cb66ce1f896192422fb8aa77f583e3edb99035e87b01a394cfbf250",
+      "timing_score_checksum": "0c5add024cb66ce1f896192422fb8aa77f583e3edb99035e87b01a394cfbf250",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "059dab6958a16dfbfb38bd1c4e9aac1df1536f1876a6dca29cb9eedf0645bc89",
+      "timing_score_checksum": "059dab6958a16dfbfb38bd1c4e9aac1df1536f1876a6dca29cb9eedf0645bc89",
+      "exact_match": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "7d86d3709e3ea8beb66e0e3d97d9d58b4c36d67d5581d0e6643f04707cba525e",
+      "timing_score_checksum": "7d86d3709e3ea8beb66e0e3d97d9d58b4c36d67d5581d0e6643f04707cba525e",
+      "exact_match": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "formal_score_checksum": "0ff32c9a76be531e5a66101421a10f2dbebfb75472779fddd1803b5c76f11579",
+      "timing_score_checksum": "0ff32c9a76be531e5a66101421a10f2dbebfb75472779fddd1803b5c76f11579",
+      "exact_match": true
+    }
+  ],
+  "bank_provenance_checks": [
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "source": "outputs\\anomalydino\\candle\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r10",
+      "category": "candle",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r10\\candle\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "source": "outputs\\balanced_memory\\candle\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r50",
+      "category": "candle",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r50\\candle\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "candle",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_foreground",
+      "category": "candle",
+      "source": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "source": "outputs\\anomalydino\\capsules\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r10",
+      "category": "capsules",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r10\\capsules\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "source": "outputs\\balanced_memory\\capsules\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r50",
+      "category": "capsules",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r50\\capsules\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_foreground",
+      "category": "capsules",
+      "source": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "source": "outputs\\anomalydino\\cashew\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r10",
+      "category": "cashew",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r10\\cashew\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "source": "outputs\\balanced_memory\\cashew\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r50",
+      "category": "cashew",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r50\\cashew\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_foreground",
+      "category": "cashew",
+      "source": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "source": "outputs\\anomalydino\\chewinggum\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r10\\chewinggum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "source": "outputs\\balanced_memory\\chewinggum\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r50\\chewinggum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "source": "outputs\\anomalydino\\fryum\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r10",
+      "category": "fryum",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r10\\fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "source": "outputs\\balanced_memory\\fryum\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r50",
+      "category": "fryum",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r50\\fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_foreground",
+      "category": "fryum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "source": "outputs\\anomalydino\\pipe_fryum\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r10\\pipe_fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "source": "outputs\\balanced_memory\\pipe_fryum\\shot_8\\seed_0\\resources.json",
+      "fields_checked": [
+        "retained_patch_count"
+      ]
+    },
+    {
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "source": "outputs\\extensions_20261125\\runs\\balanced_r50\\pipe_fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "source": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_8\\seed_0\\bank.json",
+      "fields_checked": [
+        "selection_sha256",
+        "feature_dimension",
+        "retained_patch_count",
+        "retained_bank_mib"
+      ]
+    }
+  ],
+  "result_sha256": "dee38306ca21f9ee5b4c2a39da2235fdfdb69d375849218cba9f2538c8b394b0"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "started_at": "2026-11-25T13:39:23.830115+00:00",
+  "pid": 43160,
+  "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+  "scope": "7 methods x6 required categories x8shot seed0;1 discarded warmup plus3 measured rounds; fresh features and fresh bank construction",
+  "authorization": "root explicit quiet-stage GO after all other experiment/diagnostic processes exited",
+  "cudnn_deterministic": false,
+  "cudnn_benchmark": false,
+  "torch": "2.11.0+cu130",
+  "source_sha256": "44b9c88522381f57b0205e55f6f6932ac1bc5b1f3d2ef6de9f334f5d378fcf39",
+  "backend_flags_changed": false,
+  "completed_at": "2026-11-25T13:47:38.263704+00:00",
+  "result_file": "outputs/extensions_20261125/efficiency_expanded.json",
+  "actual_thread_limits": {
+    "opencv": 4,
+    "torch": 4,
+    "faiss": 4
+  },
+  "quiet_check_count": 7
+}

@@ -1,0 +1,259 @@
+[
+  {
+    "recorded_utc": "2026-11-25T12:05:22.739269+00:00",
+    "kind": "exec_server_transport_interruption",
+    "experiment_settings_changed": false,
+    "verified_absent_pids": [
+      12852,
+      42772,
+      11456,
+      41084
+    ],
+    "template_mechanism_state": {
+      "status": "running",
+      "completed_records": 21,
+      "total_records": 216,
+      "attempts": [
+        {
+          "started_utc": "2026-11-25T11:58:04.951153+00:00",
+          "available_ram_gib": 26.705448150634766
+        }
+      ],
+      "updated_utc": "2026-11-25T12:02:37.848666+00:00"
+    },
+    "synthetic_native_state": {
+      "stage": "synthetic",
+      "status": "running",
+      "runs": [
+        {
+          "method": "cutpaste_head",
+          "category": "candle",
+          "shot": 1,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "candle",
+          "shot": 1,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "candle",
+          "shot": 1,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "candle",
+          "shot": 8,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "candle",
+          "shot": 8,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "candle",
+          "shot": 8,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "capsules",
+          "shot": 1,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "capsules",
+          "shot": 1,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "capsules",
+          "shot": 1,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "capsules",
+          "shot": 8,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "capsules",
+          "shot": 8,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "capsules",
+          "shot": 8,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "cashew",
+          "shot": 1,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "cashew",
+          "shot": 1,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "cashew",
+          "shot": 1,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "cashew",
+          "shot": 8,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "cashew",
+          "shot": 8,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "cashew",
+          "shot": 8,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "chewinggum",
+          "shot": 1,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "chewinggum",
+          "shot": 1,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "chewinggum",
+          "shot": 1,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "chewinggum",
+          "shot": 8,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "chewinggum",
+          "shot": 8,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "chewinggum",
+          "shot": 8,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "fryum",
+          "shot": 1,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "fryum",
+          "shot": 1,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "fryum",
+          "shot": 1,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "fryum",
+          "shot": 8,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "fryum",
+          "shot": 8,
+          "seed": 1,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "fryum",
+          "shot": 8,
+          "seed": 2,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "pipe_fryum",
+          "shot": 1,
+          "seed": 0,
+          "outcome": "reused"
+        },
+        {
+          "method": "cutpaste_head",
+          "category": "pipe_fryum",
+          "shot": 1,
+          "seed": 1,
+          "outcome": "reused"
+        }
+      ],
+      "updated_at": "2026-11-25T12:02:43.914102+00:00"
+    },
+    "free_disk_gib": 28.44826889038086,
+    "available_ram_gib": 27.613117218017578,
+    "action": "Resume existing frozen CPU workloads from saved checkpoints after confirming prior processes absent; no GPU"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "tests": [
+    "AST syntax",
+    "42 fixed workers",
+    "same seven variants as latency benchmark",
+    "RSS sampler and Windows peak_wset available",
+    "invalid source/plan guard rejects before runtime import",
+    "plan-only resume preserves saved protocol"
+  ],
+  "torch_imported": false,
+  "gpu_started": false,
+  "cpu_probe": {
+    "cpu_only_probe": {
+      "seconds": 0.014932099991710857,
+      "rss_before_mib": 27.90234375,
+      "rss_after_mib": 36.01953125,
+      "sampled_rss_peak_mib": 36.01953125,
+      "windows_peak_wset_before_mib": 28.13671875,
+      "windows_peak_wset_after_mib": 36.01953125,
+      "samples": 2,
+      "sampling_interval_seconds": 0.01,
+      "windows_peak_note": "cumulative since worker process creation; not reset between phases",
+      "cuda_allocated_peak_mib": null,
+      "cuda_reserved_peak_mib": null,
+      "cuda_allocated_end_mib": null,
+      "cuda_reserved_end_mib": null
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "method": "ecc_rgb",
+  "reference_count": 8,
+  "resolution_short_edge": 448,
+  "reference_selection": "minimum unaligned mean RGB L1",
+  "alignment": "ECC translation",
+  "ecc_attempts": 180,
+  "ecc_successes": 179,
+  "ecc_fallbacks": 1,
+  "fallback_reasons": {
+    "ecc_nonconvergence": 1
+  },
+  "peak_gpu_allocated_mb": 0.0,
+  "ssim_window": 11,
+  "ssim_sigma": 1.5,
+  "max_translation_fraction": 0.1,
+  "process_rss_peak_mb": 213.47265625,
+  "rss_sampling_interval_seconds": 0.1,
+  "fit_wall_seconds_this_attempt": 0.10918590000073891,
+  "timing_kind": "end-to-end query read, preprocessing, scoring; excludes map saving",
+  "prediction_time_excludes": "map saving, metrics, fitting, model loading",
+  "device": "CPU",
+  "completed_at": "2026-11-25T10:12:20.780063+00:00",
+  "resumed_prediction_count": 0,
+  "inference_peak_gpu_allocated_mb": 0.0
+}

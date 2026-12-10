@@ -1,0 +1,23 @@
+{
+  "status": "predeclared_before_improvement_test_runs",
+  "direction": "E: Memory and efficiency",
+  "hypothesis": "Reference/rotation-stratified coverage selection with a foreground-weighted budget can retain useful normal patch coverage under a 25% memory budget better than uniform random selection, while reducing exact-neighbor search cost.",
+  "main_method": "balanced_memory",
+  "controls": [
+    "anomalydino full memory",
+    "random_memory at 25%",
+    "coverage_memory at 25% without foreground allocation"
+  ],
+  "parameters": {
+    "retention_ratio": 0.25,
+    "projection_dimension": 32,
+    "foreground_budget_fraction": 0.75,
+    "selection": "greedy farthest-first in projected space within each reference/rotation stratum",
+    "matching": "unchanged original 384-dimensional normalized features"
+  },
+  "training": "frozen DINOv2; selection uses the same few-shot normal references only; no calibration or test images fit the memory",
+  "evaluation": "same six categories, four shot counts, three seeds; report AUROC, bank size, build time, and inference time; preserve negative results",
+  "prior_work": "Coreset selection is established in PatchCore and the course directions. This is a course-level adaptation and controlled study, not a claim that coresets or foreground masks are new.",
+  "scope": "Change only memory selection; retain official test preprocessing, masks, distance, and score aggregation.",
+  "success_criterion": "Demonstrate the measured accuracy-memory-latency trade-off, not assume an accuracy gain."
+}

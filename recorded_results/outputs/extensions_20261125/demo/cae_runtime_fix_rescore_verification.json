@@ -1,0 +1,330 @@
+{
+  "complete": true,
+  "rescored_all_configurations": 114,
+  "prior_records_compared": 46,
+  "all_prior_scores_thresholds_unchanged": true,
+  "records": [
+    {
+      "category": "candle",
+      "method": "anomalydino",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "anomalydino",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "balanced_memory",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "balanced_memory",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "dino_foreground",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "dino_foreground",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "dino_multilayer_balanced25",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "template_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "template_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "candle",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "capsules",
+      "method": "template_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "capsules",
+      "method": "template_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "capsules",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "cashew",
+      "method": "template_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "cashew",
+      "method": "template_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "cashew",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "fryum",
+      "method": "template_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "fryum",
+      "method": "template_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "fryum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_rgb",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_ssim",
+      "shot": 1,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "old_new_scores_exactly_equal": true,
+      "old_new_threshold_exactly_equal": true
+    }
+  ]
+}

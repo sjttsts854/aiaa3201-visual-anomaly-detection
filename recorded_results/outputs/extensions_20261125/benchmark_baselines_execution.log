@@ -1,0 +1,243 @@
+Loading model: dinov2_vits14
+Device: cuda
+Smaller edge size: 448
+Using cache found in <PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+BENCH candle/template_ssim round0 31.173ms/image
+BENCH candle/cutpaste_head round0 462.709ms/image
+BENCH candle/normal_cae round0 298.092ms/image
+BENCH candle/template_ecc_ssim round0 75.366ms/image
+BENCH candle/template_ecc_rgb round0 45.771ms/image
+BENCH candle/template round0 31.278ms/image
+BENCH candle/template_ecc_rgb round1 45.790ms/image
+BENCH candle/template_ssim round1 34.166ms/image
+BENCH candle/cutpaste_head round1 26.413ms/image
+BENCH candle/template_ecc_ssim round1 75.559ms/image
+BENCH candle/normal_cae round1 14.177ms/image
+BENCH candle/template round1 32.188ms/image
+BENCH candle/normal_cae round2 14.204ms/image
+BENCH candle/template_ssim round2 34.514ms/image
+BENCH candle/cutpaste_head round2 28.323ms/image
+BENCH candle/template_ecc_ssim round2 74.144ms/image
+BENCH candle/template_ecc_rgb round2 45.945ms/image
+BENCH candle/template round2 31.883ms/image
+BENCH candle/template_ecc_ssim round3 74.547ms/image
+BENCH candle/template_ssim round3 34.506ms/image
+BENCH candle/template_ecc_rgb round3 46.026ms/image
+BENCH candle/normal_cae round3 14.948ms/image
+BENCH candle/template round3 30.629ms/image
+BENCH candle/cutpaste_head round3 27.295ms/image
+BENCH capsules/template_ecc_ssim round0 170.309ms/image
+BENCH capsules/template round0 41.305ms/image
+BENCH capsules/template_ecc_rgb round0 131.908ms/image
+BENCH capsules/template_ssim round0 45.584ms/image
+BENCH capsules/normal_cae round0 18.837ms/image
+BENCH capsules/cutpaste_head round0 30.406ms/image
+BENCH capsules/template round1 43.034ms/image
+BENCH capsules/cutpaste_head round1 27.017ms/image
+BENCH capsules/normal_cae round1 17.065ms/image
+BENCH capsules/template_ecc_ssim round1 174.759ms/image
+BENCH capsules/template_ecc_rgb round1 132.842ms/image
+BENCH capsules/template_ssim round1 45.089ms/image
+BENCH capsules/template round2 41.531ms/image
+BENCH capsules/cutpaste_head round2 30.278ms/image
+BENCH capsules/template_ecc_ssim round2 169.527ms/image
+BENCH capsules/normal_cae round2 16.270ms/image
+BENCH capsules/template_ecc_rgb round2 131.724ms/image
+BENCH capsules/template_ssim round2 44.509ms/image
+BENCH capsules/template_ecc_ssim round3 168.694ms/image
+BENCH capsules/cutpaste_head round3 32.088ms/image
+BENCH capsules/template_ssim round3 45.596ms/image
+BENCH capsules/template round3 42.608ms/image
+BENCH capsules/template_ecc_rgb round3 131.798ms/image
+BENCH capsules/normal_cae round3 16.684ms/image
+BENCH cashew/normal_cae round0 14.895ms/image
+BENCH cashew/template_ssim round0 34.875ms/image
+BENCH cashew/template_ecc_rgb round0 76.066ms/image
+BENCH cashew/template round0 30.957ms/image
+BENCH cashew/cutpaste_head round0 29.800ms/image
+BENCH cashew/template_ecc_ssim round0 103.080ms/image
+BENCH cashew/template_ecc_rgb round1 77.396ms/image
+BENCH cashew/template round1 30.588ms/image
+BENCH cashew/normal_cae round1 14.951ms/image
+BENCH cashew/template_ecc_ssim round1 103.173ms/image
+BENCH cashew/cutpaste_head round1 27.529ms/image
+BENCH cashew/template_ssim round1 34.919ms/image
+BENCH cashew/template_ssim round2 34.597ms/image
+BENCH cashew/cutpaste_head round2 25.246ms/image
+BENCH cashew/template_ecc_rgb round2 75.673ms/image
+BENCH cashew/template round2 30.478ms/image
+BENCH cashew/template_ecc_ssim round2 103.880ms/image
+BENCH cashew/normal_cae round2 15.488ms/image
+BENCH cashew/template_ssim round3 34.359ms/image
+BENCH cashew/cutpaste_head round3 27.905ms/image
+BENCH cashew/normal_cae round3 14.965ms/image
+BENCH cashew/template round3 30.965ms/image
+BENCH cashew/template_ecc_ssim round3 102.454ms/image
+BENCH cashew/template_ecc_rgb round3 75.947ms/image
+BENCH chewinggum/template round0 32.839ms/image
+BENCH chewinggum/cutpaste_head round0 28.860ms/image
+BENCH chewinggum/template_ecc_rgb round0 60.979ms/image
+BENCH chewinggum/template_ssim round0 36.570ms/image
+BENCH chewinggum/template_ecc_ssim round0 90.111ms/image
+BENCH chewinggum/normal_cae round0 16.233ms/image
+BENCH chewinggum/template round1 33.454ms/image
+BENCH chewinggum/template_ecc_rgb round1 60.388ms/image
+BENCH chewinggum/cutpaste_head round1 27.535ms/image
+BENCH chewinggum/template_ssim round1 36.767ms/image
+BENCH chewinggum/template_ecc_ssim round1 90.724ms/image
+BENCH chewinggum/normal_cae round1 13.979ms/image
+BENCH chewinggum/template_ecc_rgb round2 60.434ms/image
+BENCH chewinggum/template_ecc_ssim round2 91.077ms/image
+BENCH chewinggum/normal_cae round2 16.812ms/image
+BENCH chewinggum/template_ssim round2 37.015ms/image
+BENCH chewinggum/cutpaste_head round2 27.524ms/image
+BENCH chewinggum/template round2 33.742ms/image
+BENCH chewinggum/cutpaste_head round3 24.423ms/image
+BENCH chewinggum/template_ecc_ssim round3 91.078ms/image
+BENCH chewinggum/template_ssim round3 36.301ms/image
+BENCH chewinggum/normal_cae round3 13.671ms/image
+BENCH chewinggum/template_ecc_rgb round3 61.053ms/image
+BENCH chewinggum/template round3 32.886ms/image
+BENCH fryum/cutpaste_head round0 30.253ms/image
+BENCH fryum/normal_cae round0 16.026ms/image
+BENCH fryum/template_ecc_rgb round0 71.262ms/image
+BENCH fryum/template_ssim round0 45.322ms/image
+BENCH fryum/template round0 40.668ms/image
+BENCH fryum/template_ecc_ssim round0 106.823ms/image
+BENCH fryum/cutpaste_head round1 31.722ms/image
+BENCH fryum/template round1 41.771ms/image
+BENCH fryum/template_ssim round1 47.192ms/image
+BENCH fryum/normal_cae round1 16.102ms/image
+BENCH fryum/template_ecc_ssim round1 107.125ms/image
+BENCH fryum/template_ecc_rgb round1 70.571ms/image
+BENCH fryum/template_ssim round2 44.037ms/image
+BENCH fryum/template_ecc_ssim round2 109.785ms/image
+BENCH fryum/template_ecc_rgb round2 70.850ms/image
+BENCH fryum/cutpaste_head round2 29.174ms/image
+BENCH fryum/normal_cae round2 16.054ms/image
+BENCH fryum/template round2 40.269ms/image
+BENCH fryum/template round3 40.060ms/image
+BENCH fryum/template_ecc_rgb round3 69.924ms/image
+BENCH fryum/normal_cae round3 16.663ms/image
+BENCH fryum/template_ecc_ssim round3 107.938ms/image
+BENCH fryum/template_ssim round3 44.595ms/image
+BENCH fryum/cutpaste_head round3 31.349ms/image
+BENCH pipe_fryum/template_ssim round0 35.991ms/image
+BENCH pipe_fryum/normal_cae round0 14.307ms/image
+BENCH pipe_fryum/template_ecc_rgb round0 54.369ms/image
+BENCH pipe_fryum/template_ecc_ssim round0 81.529ms/image
+BENCH pipe_fryum/cutpaste_head round0 27.184ms/image
+BENCH pipe_fryum/template round0 32.811ms/image
+BENCH pipe_fryum/template_ecc_rgb round1 54.264ms/image
+BENCH pipe_fryum/template_ecc_ssim round1 82.871ms/image
+BENCH pipe_fryum/normal_cae round1 13.859ms/image
+BENCH pipe_fryum/template round1 31.180ms/image
+BENCH pipe_fryum/cutpaste_head round1 25.472ms/image
+BENCH pipe_fryum/template_ssim round1 36.056ms/image
+BENCH pipe_fryum/template_ecc_rgb round2 54.175ms/image
+BENCH pipe_fryum/template_ssim round2 34.573ms/image
+BENCH pipe_fryum/template_ecc_ssim round2 81.006ms/image
+BENCH pipe_fryum/cutpaste_head round2 28.388ms/image
+BENCH pipe_fryum/template round2 31.891ms/image
+BENCH pipe_fryum/normal_cae round2 13.496ms/image
+BENCH pipe_fryum/template_ssim round3 35.172ms/image
+BENCH pipe_fryum/template_ecc_rgb round3 54.747ms/image
+BENCH pipe_fryum/cutpaste_head round3 24.120ms/image
+BENCH pipe_fryum/template round3 32.377ms/image
+BENCH pipe_fryum/normal_cae round3 13.483ms/image
+BENCH pipe_fryum/template_ecc_ssim round3 81.784ms/image
+{
+  "complete": true,
+  "summary": [
+    {
+      "method": "template",
+      "device": "CPU",
+      "round_macro_ms": [
+        35.36909749988506,
+        34.96585083388103,
+        34.920806666923454
+      ],
+      "mean_ms": 35.08525166689651,
+      "std_ms": 0.201549972170586,
+      "peak_gpu_allocated_mb": 9.125,
+      "process_rss_peak_mb": 1847.12109375,
+      "max_score_difference_from_formal_calibration": 0.0
+    },
+    {
+      "method": "template_ssim",
+      "device": "CPU",
+      "round_macro_ms": [
+        39.03146333383726,
+        38.207250833147555,
+        38.42148249968886
+      ],
+      "mean_ms": 38.55339888889122,
+      "std_ms": 0.3491733207433777,
+      "peak_gpu_allocated_mb": 9.125,
+      "process_rss_peak_mb": 1864.5,
+      "max_score_difference_from_formal_calibration": 0.0
+    },
+    {
+      "method": "template_ecc_rgb",
+      "device": "CPU",
+      "round_macro_ms": [
+        73.5418241667503,
+        73.13378583312442,
+        73.24910250075239
+      ],
+      "mean_ms": 73.30823750020903,
+      "std_ms": 0.17174890887106128,
+      "peak_gpu_allocated_mb": 9.125,
+      "process_rss_peak_mb": 1856.35546875,
+      "max_score_difference_from_formal_calibration": 0.0
+    },
+    {
+      "method": "template_ecc_ssim",
+      "device": "CPU",
+      "round_macro_ms": [
+        105.7019141668813,
+        104.90308000019772,
+        104.41592000061063
+      ],
+      "mean_ms": 105.00697138922988,
+      "std_ms": 0.5301196811141311,
+      "peak_gpu_allocated_mb": 9.125,
+      "process_rss_peak_mb": 1874.57421875,
+      "max_score_difference_from_formal_calibration": 0.0
+    },
+    {
+      "method": "normal_cae",
+      "device": "CUDA",
+      "round_macro_ms": [
+        15.022124165989228,
+        15.387258332824178,
+        15.068790834387375
+      ],
+      "mean_ms": 15.15939111106693,
+      "std_ms": 0.16224887785615424,
+      "peak_gpu_allocated_mb": 31.01904296875,
+      "process_rss_peak_mb": 1846.2421875,
+      "max_score_difference_from_formal_calibration": 0.0
+    },
+    {
+      "method": "cutpaste_head",
+      "device": "CUDA",
+      "round_macro_ms": [
+        27.614544167105727,
+        28.155359165612026,
+        27.86329333309065
+      ],
+      "mean_ms": 27.87773222193613,
+      "std_ms": 0.22102273908003414,
+      "peak_gpu_allocated_mb": 124.66455078125,
+      "process_rss_peak_mb": 1829.37890625,
+      "max_score_difference_from_formal_calibration": 0.0
+    }
+  ]
+}

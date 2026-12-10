@@ -1,0 +1,41 @@
+{
+  "score": 0.6726999282836914,
+  "threshold": 0.6883410036563873,
+  "binary_decision": "OK",
+  "normalized_margin": 2.9349972318068107,
+  "margin_band": 0.25,
+  "score_is_probability": false,
+  "confidence_is_probability": false,
+  "selective_decision": "OK",
+  "decision": "OK",
+  "category": "chewinggum",
+  "method": "template_ssim",
+  "shot": 8,
+  "seed": 0,
+  "references": [
+    "023.JPG",
+    "024.JPG",
+    "025.JPG",
+    "026.JPG",
+    "027.JPG",
+    "028.JPG",
+    "029.JPG",
+    "030.JPG"
+  ],
+  "training_regime": "8 normal reference images",
+  "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+  "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "feature_cache_enabled": false,
+  "heatmap_limits": [
+    0.0,
+    0.8292356133460999
+  ],
+  "inference_seconds": 0.0656141000072239,
+  "source_image_sha256": "0744bba52b948a7f30051e1633bb2b1e1e88e11c56c8c24acd5fac347a165172",
+  "formal_batch_threshold": 0.6883410036563873,
+  "formal_batch_metrics_are_distinct_from_interactive_policy": true,
+  "ground_truth": "good",
+  "source_image": "data/VisA_extended/1cls/chewinggum/test/good/006.JPG",
+  "case_selection": "first sorted test image of this label; fixed before viewing its outcome",
+  "source": "fresh interactive-policy prediction with separately recomputed normal calibration"
+}

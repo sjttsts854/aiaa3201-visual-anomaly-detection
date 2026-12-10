@@ -1,0 +1,20 @@
+{
+  "training_seconds_including_frozen_features": 5.541509600006975,
+  "reference_count": 8,
+  "extra_normal_images": 0,
+  "synthetic_images": 128,
+  "positive_training_patches": 11952,
+  "negative_training_patches": 17408,
+  "synthetic_images_without_positive_patches": 0,
+  "classifier_iterations": [
+    127
+  ],
+  "classifier_converged": true,
+  "head_parameter_count": 385,
+  "backbone_frozen": true,
+  "score_is_real_defect_probability": false,
+  "score_transform": "logit_before_aggregation",
+  "feature_signature": "aae61741d0b6f363f46247314f8df80f2ffbb82218fe8861c82017f0560266ed",
+  "score_is_probability": false,
+  "classifier_weights_sha256": "84604e6b196f763953b1e63eb0cbf1acdcbc152bc60e8b14da42c87c6616ed40"
+}

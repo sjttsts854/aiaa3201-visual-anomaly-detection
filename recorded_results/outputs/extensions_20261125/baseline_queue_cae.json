@@ -1,0 +1,135 @@
+{
+  "stage": "cae",
+  "status": "complete",
+  "runs": [
+    {
+      "method": "normal_cae",
+      "category": "candle",
+      "shot": 0,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "candle",
+      "shot": 0,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "candle",
+      "shot": 0,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "capsules",
+      "shot": 0,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "capsules",
+      "shot": 0,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "capsules",
+      "shot": 0,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "cashew",
+      "shot": 0,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "cashew",
+      "shot": 0,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "cashew",
+      "shot": 0,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "chewinggum",
+      "shot": 0,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "chewinggum",
+      "shot": 0,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "chewinggum",
+      "shot": 0,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "fryum",
+      "shot": 0,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "fryum",
+      "shot": 0,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "fryum",
+      "shot": 0,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "pipe_fryum",
+      "shot": 0,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "pipe_fryum",
+      "shot": 0,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "normal_cae",
+      "category": "pipe_fryum",
+      "shot": 0,
+      "seed": 2,
+      "outcome": "reused"
+    }
+  ],
+  "expected_runs": 18,
+  "pixel_evaluation_requested": true,
+  "updated_at": "2026-11-25T11:48:26.225519+00:00"
+}

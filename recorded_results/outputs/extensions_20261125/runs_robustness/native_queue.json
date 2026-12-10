@@ -1,0 +1,44 @@
+{
+  "pid": 39620,
+  "workers": 2,
+  "threads_per_worker": 2,
+  "minimum_available_gib": 8,
+  "complete": true,
+  "waiting": [],
+  "active": {},
+  "finished": {
+    "candle": {
+      "pid": 12840,
+      "exit_code": 0,
+      "elapsed_seconds": 380.5051531999925
+    },
+    "capsules": {
+      "pid": 43732,
+      "exit_code": 0,
+      "elapsed_seconds": 731.1429567000014
+    },
+    "cashew": {
+      "pid": 17192,
+      "exit_code": 0,
+      "elapsed_seconds": 820.965385500007
+    },
+    "chewinggum": {
+      "pid": 23860,
+      "exit_code": 0,
+      "elapsed_seconds": 640.7549085000064
+    },
+    "fryum": {
+      "pid": 34612,
+      "exit_code": 0,
+      "elapsed_seconds": 1181.3793922999903
+    },
+    "pipe_fryum": {
+      "pid": 42852,
+      "exit_code": 0,
+      "elapsed_seconds": 700.668265500004
+    }
+  },
+  "available_gib": 28.385272979736328,
+  "summary_exit_code": 0,
+  "missing_or_incomplete_count": 0
+}

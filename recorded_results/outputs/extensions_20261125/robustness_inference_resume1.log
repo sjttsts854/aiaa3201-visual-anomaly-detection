@@ -1,0 +1,259 @@
+{"category": "candle", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9353999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.8945000000000002, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.8916, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9389000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9378, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9302, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9249999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.8671, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.8653, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9286000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.927, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9455000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9446, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9123, "pixel_auroc_native": null, "complete": false}
+{"category": "candle", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9121, "pixel_auroc_native": null, "complete": false}
+Loading model: dinov2_vits14
+Device: cuda
+Smaller edge size: 448
+Using cache found in <PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+{"category": "capsules", "condition": "clean", "method": "anomalydino", "seed": 0, "image_auroc": 0.9738333333333333, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "clean", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9778333333333333, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "clean", "method": "anomalydino", "seed": 1, "image_auroc": 0.991, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "clean", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9915, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "clean", "method": "anomalydino", "seed": 2, "image_auroc": 0.979, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "clean", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9785000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9755, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9805, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9925, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9931666666666666, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9798333333333332, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9775, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/noise_s1: 6 configurations, shared elapsed 168.3s
+{"category": "capsules", "condition": "noise_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.983, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "noise_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9818333333333333, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "noise_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9938333333333333, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "noise_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9936666666666667, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "noise_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9818333333333333, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "noise_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9805, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/blur_s1: 6 configurations, shared elapsed 143.9s
+{"category": "capsules", "condition": "blur_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9746666666666666, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "blur_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9785, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "blur_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9921666666666666, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "blur_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.994, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "blur_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9774999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9811666666666666, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/rotation_s1: 6 configurations, shared elapsed 137.6s
+{"category": "capsules", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.8895, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.8883333333333333, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.8899999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.879, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.8986666666666667, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.8961666666666667, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/brightness_s2: 2 configurations, shared elapsed 54.8s
+{"category": "capsules", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9765, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.982, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/noise_s2: 2 configurations, shared elapsed 66.6s
+{"category": "capsules", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9811666666666666, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9821666666666666, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/blur_s2: 2 configurations, shared elapsed 52.2s
+{"category": "capsules", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9845, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9875, "pixel_auroc_native": null, "complete": false}
+Predicted capsules/rotation_s2: 2 configurations, shared elapsed 52.2s
+{"category": "capsules", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9591666666666667, "pixel_auroc_native": null, "complete": false}
+{"category": "capsules", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9506666666666667, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/clean: 6 configurations, shared elapsed 172.6s
+{"category": "cashew", "condition": "clean", "method": "anomalydino", "seed": 0, "image_auroc": 0.9498, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "clean", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9518, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "clean", "method": "anomalydino", "seed": 1, "image_auroc": 0.9512, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "clean", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9506000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "clean", "method": "anomalydino", "seed": 2, "image_auroc": 0.9376, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "clean", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9359999999999999, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/brightness_s1: 6 configurations, shared elapsed 174.6s
+{"category": "cashew", "condition": "brightness_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9483999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "brightness_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9531999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "brightness_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9466, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "brightness_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9444, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "brightness_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9304, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "brightness_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9282, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/noise_s1: 6 configurations, shared elapsed 185.6s
+{"category": "cashew", "condition": "noise_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9484, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "noise_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9506, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "noise_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9540000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "noise_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.953, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "noise_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9418, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "noise_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9414, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/blur_s1: 6 configurations, shared elapsed 173.2s
+{"category": "cashew", "condition": "blur_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9504, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "blur_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9488, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "blur_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9536, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "blur_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.951, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "blur_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9411999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.939, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/rotation_s1: 6 configurations, shared elapsed 160.9s
+{"category": "cashew", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9263999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9248, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9222, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9152000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9226, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9176, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/brightness_s2: 2 configurations, shared elapsed 62.2s
+{"category": "cashew", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9412, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9396, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/noise_s2: 2 configurations, shared elapsed 72.1s
+{"category": "cashew", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9453999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9446, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/blur_s2: 2 configurations, shared elapsed 60.8s
+{"category": "cashew", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9438000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9428000000000001, "pixel_auroc_native": null, "complete": false}
+Predicted cashew/rotation_s2: 2 configurations, shared elapsed 59.5s
+{"category": "cashew", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9298, "pixel_auroc_native": null, "complete": false}
+{"category": "cashew", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.931, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/clean: 6 configurations, shared elapsed 68.7s
+{"category": "chewinggum", "condition": "clean", "method": "anomalydino", "seed": 0, "image_auroc": 0.9887999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "clean", "method": "balanced_memory", "seed": 0, "image_auroc": 0.989, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "clean", "method": "anomalydino", "seed": 1, "image_auroc": 0.992, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "clean", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9928, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "clean", "method": "anomalydino", "seed": 2, "image_auroc": 0.9854, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "clean", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9836, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/brightness_s1: 6 configurations, shared elapsed 70.5s
+{"category": "chewinggum", "condition": "brightness_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9878, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9874, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "brightness_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9904000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9892000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "brightness_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9855999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9843999999999999, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/noise_s1: 6 configurations, shared elapsed 81.5s
+{"category": "chewinggum", "condition": "noise_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9914000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "noise_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9904, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "noise_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.992, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "noise_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9912000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "noise_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9872, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "noise_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9842, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/blur_s1: 6 configurations, shared elapsed 67.3s
+{"category": "chewinggum", "condition": "blur_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9872000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "blur_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.988, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "blur_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9918, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "blur_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9916, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "blur_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9848, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.984, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/rotation_s1: 6 configurations, shared elapsed 72.6s
+{"category": "chewinggum", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9782000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.971, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9802, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9732, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9758000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9742000000000001, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/brightness_s2: 2 configurations, shared elapsed 29.6s
+{"category": "chewinggum", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9742, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9736, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/noise_s2: 2 configurations, shared elapsed 40.1s
+{"category": "chewinggum", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9740000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9753999999999999, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/blur_s2: 2 configurations, shared elapsed 27.6s
+{"category": "chewinggum", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9892000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9894000000000001, "pixel_auroc_native": null, "complete": false}
+Predicted chewinggum/rotation_s2: 2 configurations, shared elapsed 30.3s
+{"category": "chewinggum", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9715999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "chewinggum", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9676, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/clean: 6 configurations, shared elapsed 87.4s
+{"category": "fryum", "condition": "clean", "method": "anomalydino", "seed": 0, "image_auroc": 0.9692, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "clean", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9682, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "clean", "method": "anomalydino", "seed": 1, "image_auroc": 0.9852000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "clean", "method": "balanced_memory", "seed": 1, "image_auroc": 0.986, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "clean", "method": "anomalydino", "seed": 2, "image_auroc": 0.9888, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "clean", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9886, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/brightness_s1: 6 configurations, shared elapsed 88.4s
+{"category": "fryum", "condition": "brightness_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9710000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9705999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "brightness_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9882, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9888, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "brightness_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.99, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9896, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/noise_s1: 6 configurations, shared elapsed 100.0s
+{"category": "fryum", "condition": "noise_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9646, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "noise_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.965, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "noise_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.975, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "noise_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9758, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "noise_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9840000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "noise_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9834, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/blur_s1: 6 configurations, shared elapsed 85.9s
+{"category": "fryum", "condition": "blur_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9708, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "blur_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9691999999999998, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "blur_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9866, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "blur_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9874, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "blur_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9863999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9862, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/rotation_s1: 6 configurations, shared elapsed 84.4s
+{"category": "fryum", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9626000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9546, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9743999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9676, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9688, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9628, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/brightness_s2: 2 configurations, shared elapsed 35.7s
+{"category": "fryum", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9620000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.961, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/noise_s2: 2 configurations, shared elapsed 46.6s
+{"category": "fryum", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9585999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9584, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/blur_s2: 2 configurations, shared elapsed 33.3s
+{"category": "fryum", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9752, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9730000000000001, "pixel_auroc_native": null, "complete": false}
+Predicted fryum/rotation_s2: 2 configurations, shared elapsed 34.3s
+{"category": "fryum", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9456000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "fryum", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9406000000000001, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/clean: 6 configurations, shared elapsed 100.9s
+{"category": "pipe_fryum", "condition": "clean", "method": "anomalydino", "seed": 0, "image_auroc": 0.9606, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "clean", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9594, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "clean", "method": "anomalydino", "seed": 1, "image_auroc": 0.988, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "clean", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9874, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "clean", "method": "anomalydino", "seed": 2, "image_auroc": 0.9462, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "clean", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9402, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/brightness_s1: 6 configurations, shared elapsed 97.8s
+{"category": "pipe_fryum", "condition": "brightness_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9543999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.952, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "brightness_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9874, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.987, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "brightness_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9432, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "brightness_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9392, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/noise_s1: 6 configurations, shared elapsed 132.2s
+{"category": "pipe_fryum", "condition": "noise_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9678, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "noise_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.966, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "noise_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9925999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "noise_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9915999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "noise_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9536, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "noise_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9514, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/blur_s1: 6 configurations, shared elapsed 94.6s
+{"category": "pipe_fryum", "condition": "blur_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9606000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "blur_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9564000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "blur_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9904, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "blur_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9904, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "blur_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9470000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.94, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/rotation_s1: 6 configurations, shared elapsed 80.9s
+{"category": "pipe_fryum", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.9542, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9446, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9832, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9723999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.928, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9216, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/brightness_s2: 2 configurations, shared elapsed 42.2s
+{"category": "pipe_fryum", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9603999999999999, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9583999999999999, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/noise_s2: 2 configurations, shared elapsed 65.1s
+{"category": "pipe_fryum", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9742000000000001, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.973, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/blur_s2: 2 configurations, shared elapsed 34.0s
+{"category": "pipe_fryum", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9598, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9556, "pixel_auroc_native": null, "complete": false}
+Predicted pipe_fryum/rotation_s2: 2 configurations, shared elapsed 31.9s
+{"category": "pipe_fryum", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9554, "pixel_auroc_native": null, "complete": false}
+{"category": "pipe_fryum", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9510000000000001, "pixel_auroc_native": null, "complete": false}
+{"complete": false, "missing_or_incomplete_count": 55}

@@ -1,0 +1,73 @@
+{
+  "method": "full",
+  "seed": 0,
+  "ratio": 1.0,
+  "foreground_budget_fraction": 0.75,
+  "layers": [
+    11
+  ],
+  "fusion": "normalized concatenation; equal layer cosine weights",
+  "feature_dimension": 384,
+  "grouped": true,
+  "reference_foreground_suppression": false,
+  "query_mask": true,
+  "references": [
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\023.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\025.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\028.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\029.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\030.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\031.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\032.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\capsules\\train\\good\\033.JPG"
+  ],
+  "reference_image_sha256": [
+    "24d8df308fd1add15f826c44d5549fadd92bc6e605020df42cb6f66f4c90952d",
+    "6f84f373d3ae42fa7bc37dfde186cb45ff72d9b936b9bdbaaef43c9a35ae192f",
+    "168aab9300f5934ef735d96cf693b5c04c1b594391786e713a2c92c1b99bde32",
+    "3ce61b048f70b66778fdee17e78e8b72d9822415f53db17896390acbb5308148",
+    "1d251f95570dad34ae2843abf879170220c24628afc54233ef7e3a8e86d9e681",
+    "3bcc4473abd2ef50f902ecfb815efe26b1902eeac6c50b7af7d9147ab698b324",
+    "77fd8f6164066129b3ceaabf05f1b3c8ea5c4b428661023eaae4b1748186b0a8",
+    "3f5b145df3410501d3c939a149c61fee56164476c1d67ca8c4a60220dde942da"
+  ],
+  "original_patch_count": 98304,
+  "candidate_patch_count": 98304,
+  "retained_patch_count": 98304,
+  "retention_fraction_of_original": 1.0,
+  "full_bank_mib": 144.0,
+  "candidate_bank_mib": 144.0,
+  "retained_bank_mib": 144.0,
+  "reference_rotation_strata": 64,
+  "selection_sha256": "beb526ea557059f98cedd1b02920f3dd08ff3b746c5f15c3bb3935870ee3f2a6",
+  "selection_seconds": 4.430000262800604e-05,
+  "selected_foreground_fraction": null,
+  "bank_build_seconds": 0.48799559999315534,
+  "bank_fresh_feature_seconds": 0.0,
+  "bank_cached_views": 64,
+  "bank_historical_feature_seconds": 1.4352881000959314,
+  "timing_note": "Build wall time uses cache when enabled; historical feature time is diagnostic, not a fresh end-to-end measurement",
+  "engine_identity": {
+    "cache_version": 1,
+    "model": "dinov2_vits14",
+    "checkpoint_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "dinov2_python_source_sha256": "929c0b25f4287511f065c8696667b39d2b9499c68f284bcab30b3e27099a488f",
+    "wrapper_sha256": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+    "augmentation_sha256": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+    "layers": [
+      11
+    ],
+    "resolution_short_edge": 448,
+    "geometry": "official bicubic resize; top-left crop to multiple of 14",
+    "precision": "float32",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "device_type": "cuda"
+  },
+  "shared_condition_wall_seconds": 168.32746220000263,
+  "shared_fresh_extraction_seconds": 15.37010459996236,
+  "shared_active_detectors": 6,
+  "end_to_end_latency_claimed": false,
+  "diagnostic_only_timing": true,
+  "corrupt_feature_disk_cache": false
+}

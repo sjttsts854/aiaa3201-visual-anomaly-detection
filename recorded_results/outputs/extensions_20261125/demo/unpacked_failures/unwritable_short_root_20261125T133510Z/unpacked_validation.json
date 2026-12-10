@@ -1,0 +1,12 @@
+{
+  "complete": false,
+  "archive_path": "<PROJECT_ROOT>\\submission\\anomaly_demo_expanded.zip",
+  "archive_sha256": "bf60022ec2eb7e4cbcf960a80a1c672d822d2b821ffc40d2240218424118dde5",
+  "assignment_filename_path": "<PROJECT_ROOT>\\submission\\expanded\\anomaly_demo.zip",
+  "assignment_filename_sha256": "bf60022ec2eb7e4cbcf960a80a1c672d822d2b821ffc40d2240218424118dde5",
+  "fresh_extraction_directory": "C:\\workspace\\p2v_bf60022e_2a44e2",
+  "started_utc": "2026-11-25T13:32:50.518027+00:00",
+  "error": "PermissionError: [WinError 5] 拒绝访问。: 'C:\\\\workspace'",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\Anaconda\\envs\\UIE\\Lib\\pathlib.py\", line 1311, in mkdir\n    os.mkdir(self, mode)\nFileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'C:\\\\workspace\\\\p2v_bf60022e_2a44e2'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<PROJECT_ROOT>\\extensions\\demo_unpacked_validation.py\", line 208, in validate_archive\n    extracted_root = _safe_extract(archive, destination)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<PROJECT_ROOT>\\extensions\\demo_unpacked_validation.py\", line 73, in _safe_extract\n    destination.mkdir(parents=True)\n  File \"D:\\Anaconda\\envs\\UIE\\Lib\\pathlib.py\", line 1315, in mkdir\n    self.parent.mkdir(parents=True, exist_ok=True)\n  File \"D:\\Anaconda\\envs\\UIE\\Lib\\pathlib.py\", line 1311, in mkdir\n    os.mkdir(self, mode)\nPermissionError: [WinError 5] 拒绝访问。: 'C:\\\\workspace'\n",
+  "failed_utc": "2026-11-25T13:32:50.521029+00:00"
+}

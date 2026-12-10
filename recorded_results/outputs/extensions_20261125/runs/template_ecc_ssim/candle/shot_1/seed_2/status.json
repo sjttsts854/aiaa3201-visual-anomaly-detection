@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "inference_complete": true,
+  "attempts": [
+    {
+      "started_at": "2026-11-25T10:22:02.335518+00:00",
+      "resumed_predictions": 0,
+      "finished_at": "2026-11-25T10:22:24.209634+00:00"
+    }
+  ],
+  "configuration_sha256": "7a0bdf6213d249856aa71e145dd80750caf2d7f960674c91a812700614677ddc",
+  "pixel_evaluation_complete": true,
+  "prediction_count": 220,
+  "completed_at": "2026-11-25T10:22:24.209634+00:00",
+  "last_checked_at": "2026-11-25T11:20:47.498723+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "crops": [
+    {
+      "image": "039.JPG",
+      "box_xyxy": [
+        239,
+        817,
+        491,
+        1069
+      ],
+      "selection": "ground-truth bounding box with fixed padding rule; post-hoc visualization only"
+    },
+    {
+      "image": "050.JPG",
+      "box_xyxy": [
+        845,
+        786,
+        1082,
+        1023
+      ],
+      "selection": "ground-truth bounding box with fixed padding rule; post-hoc visualization only"
+    }
+  ],
+  "heatmap_scale": "same fixed method-specific calibration scale as full images; no crop normalization or new inference"
+}

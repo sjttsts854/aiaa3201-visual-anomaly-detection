@@ -1,0 +1,135 @@
+{
+  "complete": true,
+  "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "identity": {
+    "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "category": "fryum",
+    "method": "normal_cae",
+    "shot": 0,
+    "config_sha256": "8a3e547e5fc5c0e96e9e388f40099d98c166d9ce635f36ad97349086b80e5d54",
+    "reference_sha256": {},
+    "source_sha256": {
+      "extensions/demo_expanded.py": "776090a10ca8b51bdd27ec708be02216a848da5bd4193bdb7b42b0630efd6d83",
+      "extensions/baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+      "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24"
+    },
+    "device": "cuda",
+    "checkpoint_sha256": {
+      "cae.json": "0e4916da5bca98b25202a8de197aac2cb915d96e9330831e542d9402e5d66d75",
+      "cae.pt": "439ecfa238472f9df470afe77f8ce8e1180b8629755d3c948a54ccfc8eb2f3e6"
+    }
+  },
+  "identity_sha256": "eaa9a1a68b1989a0357f6b3730298d8b301c6ce9c3fdb52ea2507cdb178301f8",
+  "category": "fryum",
+  "method": "normal_cae",
+  "shot": 0,
+  "seed": 0,
+  "names": [
+    "000.JPG",
+    "001.JPG",
+    "002.JPG",
+    "003.JPG",
+    "004.JPG",
+    "005.JPG",
+    "007.JPG",
+    "008.JPG",
+    "009.JPG",
+    "010.JPG",
+    "011.JPG",
+    "014.JPG",
+    "015.JPG",
+    "016.JPG",
+    "017.JPG",
+    "018.JPG",
+    "019.JPG",
+    "020.JPG",
+    "021.JPG",
+    "022.JPG"
+  ],
+  "source_sha256": {
+    "000.JPG": "e75b22f67206f2ec4951bc701def13e62fe58cbd768cdc6d9e335a7a7dc51c35",
+    "001.JPG": "db8c5161667fad672a900f9720ab101f91bbaf813e7bbe0a2d9e39806f98cb4e",
+    "002.JPG": "0ac8a8dafbd607c42130c0f2edc27d30b0bcd7e7674bb10f8003c30e52ef0eff",
+    "003.JPG": "1cb6417647c8830da9d18f469ddb37fb6f29ced9ed6c09a03f90780583731bff",
+    "004.JPG": "e39301c8d875d8e2f74dcd0cd3f3032656942640587260231917347f92d55566",
+    "005.JPG": "19294ded34b72293913a939244cc3cf3024cec3aa7489c5feddaa6e05037ef00",
+    "007.JPG": "a54e6da817931eb50e6200cdbeb81ddb41363ee9ff8681dff3e5925f3d4d4740",
+    "008.JPG": "3ad1f6d45cdde79f598f46420d608a19f2358ab97d6e18b07103257c20157dfa",
+    "009.JPG": "f021585e5e8a9f683af291fdf7d0395d7a68212a483306adaaaee7cbd846bcf7",
+    "010.JPG": "00772ea832178b01ed94b2af98e9b0e0423226d2c654e4ce57f9bb752f443ead",
+    "011.JPG": "94f3c2c9bb77fa5672fc9a7587d466f880ac9f4168858063fd4f37137c9fa137",
+    "014.JPG": "a26025f4c4befb0f10395ecf5b53dd2bdcc3a333b6e0d107ff7a9e52f62d8e41",
+    "015.JPG": "b85c01693454dbe1f7b5e39de68f93313f9b89a71ed617abf9a33d12c3bb335d",
+    "016.JPG": "b3c3892be523c1e7eec4816caff60f0dcedfc9c973a41745ebe12ba5503cbf77",
+    "017.JPG": "3ffd7a64ab15e87c4e39103296900aaf5baf8684a0641880271e1b7000877e05",
+    "018.JPG": "2443fe812646b8a5621eeafa3bb67a6ac2d6f6c0494d9cd56a77936c15b56c55",
+    "019.JPG": "d24a1fa945f61f6992ab7906fd04629f86110a9f6a47c837a7edf48f665b8411",
+    "020.JPG": "ca9ca86c29489c7fceba1fe9e11e181699da1fac3ec11319f367d92f3038a41c",
+    "021.JPG": "d7afcd20c1cb22e11c477b36b8bcc5f07ffdce79c866ea97d5642db3b680a7d8",
+    "022.JPG": "2a9466b4425786e848511ac4c57ed599dea971b5d9a95819605b168ad77d1fa8"
+  },
+  "scores": [
+    0.17077608406543732,
+    0.17697249352931976,
+    0.17082375288009644,
+    0.1671600490808487,
+    0.17204201221466064,
+    0.1648632436990738,
+    0.171207994222641,
+    0.17090725898742676,
+    0.17627711594104767,
+    0.16237105429172516,
+    0.16073311865329742,
+    0.16370420157909393,
+    0.16545787453651428,
+    0.17048612236976624,
+    0.176045224070549,
+    0.16456416249275208,
+    0.16957910358905792,
+    0.16359221935272217,
+    0.16480334103107452,
+    0.17124305665493011
+  ],
+  "threshold": 0.17631188482046128,
+  "threshold_rule": "95th percentile of twenty held-out normal scores",
+  "calibration_used_to_fit_model": false,
+  "heatmap_limits": [
+    0.0,
+    0.47554969787597656
+  ],
+  "heatmap_limits_rule": "fixed global min/max across twenty normal raw maps; vmin includes zero; display only",
+  "formal_batch_threshold": 0.17631188482046128,
+  "calibration_score_max_abs_change_vs_batch": 0.0,
+  "formal_batch_metrics_unchanged": true,
+  "created_utc": "2026-11-25T13:18:31.448410+00:00",
+  "verification": {
+    "first_bad": {
+      "name": "000.JPG",
+      "image_sha256": "44139ec9efb05d7106c45000d65f9310edf3bb47a9931b6a080b91ddd64222d5",
+      "interactive_score": 0.19271738827228546,
+      "formal_batch_score": 0.19271738827228546,
+      "score_absolute_difference": 0.0,
+      "parity_expected": true,
+      "raw_map_max_absolute_difference": 0.0,
+      "map_shape": [
+        448,
+        672
+      ],
+      "parity_passed": true
+    },
+    "first_good": {
+      "name": "006.JPG",
+      "image_sha256": "14645fde04e076f2362aaba6688710c8b29cffe94be14439e880f9cf039f0f83",
+      "interactive_score": 0.16866159439086914,
+      "formal_batch_score": 0.16866159439086914,
+      "score_absolute_difference": 0.0,
+      "parity_expected": true,
+      "raw_map_max_absolute_difference": 0.0,
+      "map_shape": [
+        448,
+        672
+      ],
+      "parity_passed": true
+    }
+  }
+}

@@ -1,0 +1,1440 @@
+{
+  "scope": [
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.1
+      }
+    },
+    {
+      "stage": "budgets",
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.5
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "foreground",
+      "method": "balanced_fg25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25,
+        "fg_fraction": 0.25
+      }
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      }
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      }
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      }
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      }
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      }
+    },
+    {
+      "stage": "global",
+      "method": "coverage_global25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "coverage",
+        "ratio": 0.25,
+        "grouped": false
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 0,
+      "parameters": {
+        "method": "full"
+      }
+    },
+    {
+      "stage": "twelve",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 1,
+      "parameters": {
+        "method": "balanced",
+        "ratio": 0.25
+      }
+    }
+  ],
+  "expected_runs": 120,
+  "cpu_threads": 1,
+  "global_expected_runs": 360,
+  "shard_index": 0,
+  "shard_count": 3,
+  "manifest_sha256": "993ace29a5fc852ab963d38e41df51bd2583b653d1c3cd82a67249b507e72a3b",
+  "metrics": "exact native pixel AUROC/AP/AUPRO at FPR 0.30; image AUROC/AP; calibration-only reliability",
+  "inference_timing": "read-only diagnostic cached times; not a controlled efficiency benchmark"
+}

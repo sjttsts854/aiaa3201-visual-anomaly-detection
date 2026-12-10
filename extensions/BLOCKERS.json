@@ -1,0 +1,40 @@
+{
+  "recorded_date": "2026-11-25",
+  "status": "blocked_external_assets",
+  "affected_work": [
+    "Official AnomalyCLIP VisA evaluation at518 and448",
+    "Direction D AnomalyCLIP/DINO image-score fusion"
+  ],
+  "unaffected_work": "DINOv2-based Direction C synthetic-defect scoring can run with the existing DINOv2 weights",
+  "reason": "Executor network connections were denied with Windows socket error10013. The browser network-access attempt and saved-policy retry were denied by the existing permission policy. The user could not locate the permission setting and explicitly requested continuing the remaining experiments. No further download, mirror, alternate-shell, or browser workaround will be attempted without new authorization.",
+  "latest_user_direction": "Permission setting could not be found; proceed with the other experiments and keep official AnomalyCLIP/fusion pending resources.",
+  "required_assets": [
+    {
+      "name": "Official AnomalyCLIP source archive including MVTec-trained prompt checkpoint",
+      "official_repository": "https://github.com/zqhang/AnomalyCLIP",
+      "required_checkpoint": "checkpoints/9_12_4_multiscale_visa/epoch_15.pth",
+      "auxiliary_training_data": "MVTec AD, including anomaly supervision",
+      "source_pin": "Record actual official commit when available; otherwise retain archive SHA256 and per-file inventory"
+    },
+    {
+      "name": "Official OpenAI CLIP ViT-L/14@336px backbone",
+      "official_url": "https://openaipublic.azureedge.net/clip/models/3035c92b350959924f9f00213499208652fc7ea050643e8b385c2dac08641f02/ViT-L-14-336px.pt",
+      "sha256": "3035c92b350959924f9f00213499208652fc7ea050643e8b385c2dac08641f02"
+    }
+  ],
+  "offline_install_command": "python -m extensions.clip_setup --source-zip PATH_TO_OFFICIAL_SOURCE.zip --base-weights PATH_TO_ViT-L-14-336px.pt",
+  "availability_check_command": "python -m extensions.run_clip --stage check",
+  "future_evaluation_commands": [
+    "python -m extensions.run_clip --stage clip --resolutions 518 448",
+    "python -m extensions.run_clip --stage dino-development --shots 1 8 --seeds 0 1 2",
+    "python -m extensions.run_clip --stage fusion --resolutions 518 448 --shots 1 8 --seeds 0 1 2"
+  ],
+  "direction_d_protocol": {
+    "score_scale_fitting": "32 normal training files at sorted indices44:76, disjoint from first20 calibration files and every1/2/4/8-shot seed0/1/2 reference selection",
+    "extra_normal_training_images": 32,
+    "fusion_weight": 0.5,
+    "calibration_usage": "first20 normals set the final95th-percentile OK/NG threshold only",
+    "localization": "unchanged DINO map, explicitly disclosed",
+    "results": "not run; no fabricated or substitute CLIP results"
+  }
+}

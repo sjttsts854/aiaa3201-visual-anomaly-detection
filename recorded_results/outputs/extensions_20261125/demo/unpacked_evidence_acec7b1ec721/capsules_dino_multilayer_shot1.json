@@ -1,0 +1,60 @@
+{
+  "category": "capsules",
+  "method": "dino_multilayer",
+  "shot": 1,
+  "seed": 0,
+  "device": "cuda",
+  "source_image": "examples/capsules/bad.JPG",
+  "source_image_sha256": "c7e81efefcdb31b22bf6087ad74575446013eb2f3925c0e3265d467a2caaad7c",
+  "result": {
+    "score": 0.2238553007443746,
+    "threshold": 0.22014136652151745,
+    "binary_decision": "NG",
+    "normalized_margin": 0.42305038569469794,
+    "margin_band": 0.25,
+    "score_is_probability": false,
+    "confidence_is_probability": false,
+    "selective_decision": "NG",
+    "decision": "NG",
+    "category": "capsules",
+    "method": "dino_multilayer",
+    "shot": 1,
+    "seed": 0,
+    "references": [
+      "023.JPG"
+    ],
+    "training_regime": "1 normal reference images",
+    "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+    "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "feature_cache_enabled": false,
+    "heatmap_limits": [
+      0.0,
+      0.35968685150146484
+    ],
+    "inference_seconds": 0.08546049999131355,
+    "source_image_sha256": "c7e81efefcdb31b22bf6087ad74575446013eb2f3925c0e3265d467a2caaad7c",
+    "formal_batch_threshold": 0.22014136652151745,
+    "formal_batch_metrics_are_distinct_from_interactive_policy": true
+  },
+  "native_image_shape": [
+    1000,
+    1500,
+    3
+  ],
+  "raw_map_shape": [
+    32,
+    48
+  ],
+  "native_map_shape": [
+    1000,
+    1500
+  ],
+  "arrays_path": "validation_actual_outputs/capsules_dino_multilayer_shot1.npz",
+  "arrays_sha256": "8380d56cd6a3532fabcd0ce60295af243ec384c00390e54bbee30d13547cc95c",
+  "feature_cache_enabled": false,
+  "bundled_reference_paths": [
+    "data/VisA_extended/1cls/capsules/train/good/023.JPG"
+  ],
+  "bundled_checkpoint_dir": null,
+  "calibration_sha256": "2f0ef9f42e09e9b7aee2da584dc5081c93876ca390e9e8543914addca81b7322"
+}

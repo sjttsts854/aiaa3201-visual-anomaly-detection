@@ -1,0 +1,62 @@
+{
+  "stage": "twelve",
+  "method": "balanced_memory",
+  "category": "pcb1",
+  "shot": 2,
+  "seed": 1,
+  "parameters": {
+    "method": "balanced",
+    "ratio": 0.25
+  },
+  "family": "dino",
+  "data_root": "<PROJECT_ROOT>\\data\\VisA_extended\\1cls",
+  "references": [
+    "0028.JPG",
+    "0029.JPG"
+  ],
+  "calibration": [
+    "0000.JPG",
+    "0001.JPG",
+    "0002.JPG",
+    "0003.JPG",
+    "0004.JPG",
+    "0005.JPG",
+    "0006.JPG",
+    "0007.JPG",
+    "0008.JPG",
+    "0009.JPG",
+    "0010.JPG",
+    "0012.JPG",
+    "0014.JPG",
+    "0015.JPG",
+    "0017.JPG",
+    "0018.JPG",
+    "0019.JPG",
+    "0020.JPG",
+    "0021.JPG",
+    "0022.JPG"
+  ],
+  "resolution": 448,
+  "preprocess": "agnostic",
+  "backbone": "dinov2_vits14",
+  "precision": "float32",
+  "faiss_device": "cpu",
+  "cpu_threads": 4,
+  "raw_map_format": "official float64 patch-grid nearest-neighbor distances",
+  "raw_map_layout": "raw_maps/{label}/{stem}.npy",
+  "query_order": [
+    "bad",
+    "calibration",
+    "good"
+  ],
+  "category_manifest_sha256": "cebd4d9c9e7162e4816fb4fde36c11e674ab0f5aab00b7568d487866dc1ca3cd",
+  "implementation_sha256": {
+    "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "memory_selection.py": "71375a537161757cbe7944db840b5f7a7d768dbac15ee727ac11eeddc9977b52",
+    "third_party/AnomalyDINO/src/backbones.py": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+    "third_party/AnomalyDINO/src/utils.py": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8"
+  },
+  "test_count": 200,
+  "cache_timing_note": "Per-image wall times may use cached features and are diagnostic only",
+  "test_settings_predeclared": "extensions/EXECUTION_PLAN.md"
+}

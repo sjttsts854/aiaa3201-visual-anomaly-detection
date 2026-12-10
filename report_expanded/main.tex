@@ -1,0 +1,540 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[pagenumbers]{cvpr}
+\usepackage{graphicx,amsmath,amssymb,booktabs,balance,xcolor}
+\usepackage[breaklinks,colorlinks,allcolors=blue]{hyperref}
+\def\confName{AIAA3201 Course Project}
+\def\confYear{2027}
+\newcommand{\pending}{\textcolor{red}{PENDING}}
+\input{assets/numbers}
+\title{Normal Memory, Representation, and Reliability\\for Few-Shot Industrial Anomaly Detection}
+\author{English names: \rule{1.55in}{0.3pt}\\Student IDs: \rule{1.7in}{0.3pt}\\AIAA3201 -- Introduction to Computer Vision}
+\begin{document}
+\maketitle
+\begin{abstract}
+We reproduce official AnomalyDINO and template difference under the required
+six-category VisA protocol: 1/2/4/8-shot and three matched reference selections.
+A view-stratified, foreground-budgeted memory retains 25\% of vectors. At 8-shot,
+full/compressed image AUROC is 96.62$\pm$.57\% / 96.60$\pm$.63\%, with fresh
+inference latency 166.22/76.73 ms/image: a 2.17-fold speed ratio. The tradeoff
+changes under rotation plus fit-to-canvas scaling: false-positive rates rise from
+15.96/16.19\% to 40.28/48.61\% at unchanged clean thresholds. We evaluate
+alignment/SSIM, reconstruction, synthetic scoring, two-layer features, background
+suppression, ablations, all 12 categories, and selective prediction. Native AP,
+region overlap, and cross-category failures expose small-defect limitations hidden
+by high pixel AUROC. Clean ranking preservation does not imply robust decisions. Official
+AnomalyCLIP and its fusion remain blocked by unavailable weights.
+Public repository: {\normalfont\urlstyle{same}\url{https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection}}.
+
+\end{abstract}
+
+\section{Introduction}
+Inspection must separate defects from legitimate pose, lighting, texture, and
+arrangement changes using few normal references. Ranking quality alone does not
+ensure acceptable false alarms at a deployed decision threshold.
+
+Frozen DINOv2 features offer a useful normal-comparison space. AnomalyDINO stores
+patches from normal references and rotated views, then retrieves a nearest normal
+neighbor for each query patch. Our central question is whether a smaller bank can
+preserve useful appearance coverage. Removing vectors reduces retained storage;
+removing rare normal appearances can also cause false alarms. We therefore study
+compression with matched random and coverage controls, rather than assume that a
+foreground heuristic or a larger representation must help.
+
+We ask which normal memory is worth retaining, whether alternative representations
+address retrieval failures, and how ranking translates to OK/NG decisions. Optional
+directions have traceable implementations or explicit blockers. This is a controlled
+course-project adaptation, not a claim that coresets or synthetic defects are new.
+
+\section{Related Work}
+MVTec AD~\cite{bergmann2019} established normal-training, anomalous-testing inspection;
+VisA~\cite{zou2022} adds diverse objects and multi-object scenes. MVTec AD
+2~\cite{heckler2026} emphasizes difficult illumination, transparent objects, and
+small defects. We evaluate VisA, not MVTec AD 2, and do not compare incompatible
+published protocols as if they were matched experiments.
+
+PaDiM~\cite{defard2021} models patch-feature distributions, whereas
+PatchCore~\cite{roth2022} retains representative normal features. The latter is the
+closest antecedent to our bank-selection experiment. DINOv2~\cite{oquab2024}
+provides self-supervised visual features; AnomalyDINO~\cite{damm2025} combines them
+with few-shot patch retrieval and masking. We preserve the official implementation
+as an anchor and isolate changes through separate adapters.
+
+DRAEM~\cite{zavrtanik2021} combines reconstruction and discriminative learning from
+simulated anomalies. CutPaste~\cite{li2021} uses synthetic patch relocation for
+representation learning. Our reconstruction baseline and frozen-feature logistic
+head test related mechanisms with much smaller, explicitly different training
+budgets. They do not reproduce either full method. AnomalyCLIP~\cite{zhou2024}
+transfers object-agnostic prompts learned on auxiliary data; its official checkpoint
+is required before a valid comparison. EfficientAD~\cite{batzner2024} motivates
+measuring latency alongside accuracy, although its architecture and protocol differ.
+
+\clearpage
+\twocolumn[{
+\begin{minipage}{\textwidth}
+\centering\includegraphics[width=.98\textwidth]{assets/pipeline.pdf}
+\captionof{figure}{Normal-memory pipeline. The original full bank bypasses the green
+selection blocks. The same references, query encoder, distance, and aggregation
+support matched memory comparisons. Twenty separate normal images calibrate each
+decision threshold; they never fit the bank or scoring head. Additional adapters
+change only the component named in Sec.~\ref{sec:method}.}
+\label{fig:pipeline}
+\end{minipage}\vspace{8pt}}]
+\section{Methods}\label{sec:method}
+\subsection{Frozen reference comparison}
+References $R_c=\{r_1,\ldots,r_k\}$ define score $s(x)$ and map $A(x)$. A query
+is NG when $s(x)>\tau_c$; the score is not a defect probability. We use AnomalyDINO
+commit \texttt{dd35b0f}, DINOv2 ViT-S/14, float32 features, CUDA extraction, and
+exact CPU FAISS retrieval. Images preserve aspect ratio with shorter edge 448
+and top-left cropping to patch-size multiples. Each normal reference contributes
+eight rotations, $0,45,\ldots,315$ degrees.
+
+For unit-normalized patch $q$ and bank $B$, the score is
+\begin{equation}
+ d(q,B)=\tfrac12\min_{b\in B}\|q-b\|_2^2,
+\end{equation}
+equal to nearest cosine distance. The unmasked bank and official query PCA mask,
+including flattened-grid morphology, are preserved. Image scores average the top
+1\% of the full patch grid with maximum fallback. Maps use bilinear native resizing
+and Gaussian $\sigma=4$, never independent per-image normalization.
+
+\subsection{E: controlled memory budgets}
+A bank of $N$ vectors retains exactly $m=\lceil\rho N\rceil$ distinct indices.
+Reference/rotation groups receive proportional budgets by largest-remainder
+rounding. Coverage selection uses a seeded 384-to-32-dimensional Gaussian
+projection, starts farthest from the group mean, and repeatedly chooses the point
+farthest from its selected neighbors. Matching still uses original 384-dimensional
+vectors; the projection selects examples rather than approximating their distance.
+
+Balanced memory allocates 75\% of each view's budget to PCA foreground and
+redistributes unused capacity. Reference-mask computation restores query randomness.
+Uniform random and grouped coverage are controls. Ablations fix
+$\rho\in\{.10,.25,.50,1\}$, foreground fractions $.25,.50,.75,1$, and global
+versus grouped coverage.
+
+For $B'\subseteq B$, $d(q,B')\geq d(q,B)$: normal and defective scores can both
+rise, without a monotonic AUROC guarantee. Retained payload is $4md$ bytes;
+materializing the full bank means savings need not reduce peak RAM or VRAM.
+
+\subsection{A/B: representation and background}
+Direction A concatenates normalized DINO blocks 6/12 (zero-based 5/11), then
+normalizes the 768-dimensional result. It tests intermediate detail with unchanged
+448-pixel geometry and aggregation. Dimension and search work double; A plus a
+25\% bank retains about 50\% of the original full bank's payload, not 25\%.
+
+Direction B restricts reference memory to PCA foreground while keeping query
+masking fixed. It tests whether background conceals defects or supplies useful
+normal support. No ground-truth object masks are used; erroneous PCA masks can
+remove valid object appearances.
+
+\subsection{Alignment and structural difference}
+The unchanged template baseline chooses the normal reference with smallest mean
+RGB absolute difference, smooths its difference map with $\sigma=1$, and averages
+the largest 1\% for its image score. Extensions retain that reference-choice rule.
+SSIM~\cite{wang2004} uses an $11\times11$ Gaussian window, $\sigma=1.5$, population
+moments, $C_1=.01^2$, $C_2=.03^2$, and RGB-averaged $(1-\mathrm{SSIM})/2$.
+ECC~\cite{evangelidis2008} estimates translation with at most 50 iterations and
+displacement capped at 10\% of each dimension. Failed alignment uses the original
+difference; exposed borders also retain it. SSIM validity excludes windows touching
+invalid borders. We evaluate SSIM, ECC+RGB, and ECC+SSIM separately.
+
+\clearpage
+\section{Training, Decisions, and Protocol}
+\subsection{Reconstruction and synthetic scoring}
+The convolutional autoencoder (CAE) has four stride-two convolutional encoder
+layers with channels 16/32/64/64 and a mirrored decoder, ReLU activations, a sigmoid
+output, and no skip connections. It trains with normal-image MSE, Adam at $10^{-3}$,
+batch size eight, and exactly 15 epochs. All seeds use the first 128 eligible
+normal images; initialization and batch order vary. Training uses neither early
+stopping nor test-based selection.
+The anomaly map is smoothed absolute RGB reconstruction error; the image score
+uses its top 1\%. This is an \emph{extra-data} baseline, never labeled $k$-shot.
+Its checkpoint includes the actual training filenames, loss history, steps,
+training time, and parameter count.
+
+Direction C uses only the matched $k$ normal references. For each, 16 synthetic
+images relocate a same-image rectangle with area 2--12\%, aspect ratio .5--2,
+gain .75--1.25, and channel offsets $[-25,25]$. Frozen final-layer DINO features
+receive synthetic patch labels: occupancy at least .5 is positive, zero occupancy
+is negative, and ambiguous boundary patches are excluded. At most 128 patches
+per class per image fit a standardized, class-balanced logistic head with $C=1$
+and 300 maximum iterations. The image score averages the top 1\% of \emph{logits},
+avoiding float32 sigmoid saturation. The raw head score is not a probability of
+a real industrial defect. Synthetic texture boundaries may differ substantially
+from scratches, contamination, and missing parts.
+
+\subsection{F: calibrated decisions and selective prediction}
+Each model scores the same first 20 sorted normal-training images, excluded
+before reference selection. Its threshold is their 95th percentile. A confidence
+margin $u(x)=|s(x)-\tau_c|/\max(\mathrm{IQR}_c,10^{-12})$ permits rejection of
+ambiguous decisions. The primary fixed band rejects $u<.25$; bands .5 and 1 are
+predeclared sensitivities. Coverage is the retained test fraction; risk is the
+error fraction among accepted examples. Equal-confidence ties are kept together
+in diagnostic risk--coverage curves. Rejection does not erase the underlying
+binary OK/NG output. Neither confidence nor band is fitted to test errors.
+
+\subsection{AnomalyCLIP and D: explicit access limitation}
+The intended VisA comparison uses the official MVTec-trained AnomalyCLIP checkpoint,
+\texttt{9\_12\_4\_multiscale\_visa/epoch\_15.pth}, with OpenAI ViT-L/14@336 base
+weights. The auxiliary MVTec training regime differs from normal-only VisA fitting.
+The adapter specifies official 518-square preprocessing and a 448-square sensitivity;
+these differ from aspect-preserving DINO geometry and require separate cost reporting.
+The model assets are unavailable locally and download permission was denied.
+There are \emph{no AnomalyCLIP or D results} in this report.
+
+The implemented D design averages independently standardized image scores with
+fixed equal weights. Its 32 development normals are disjoint from calibration and
+all reference candidates; they add data and are disclosed separately. Localization
+inherits the DINO map, so no pixel improvement may be attributed to this image-only
+fusion. This remains an unexecuted design, not evidence that fusion helps.
+
+\subsection{Data and fixed experimental scopes}
+The required categories are candle, capsules, cashew, chewinggum, fryum, and
+pipe\_fryum, with 960 test images, including 600 defects. The full official VisA
+1cls split has 12 categories, 8,659 normal training images, and 2,162 test images,
+including 1,200 defects. Prepared filenames are checked against the official CSV.
+For seed index $j\in\{0,1,2\}$ and $k\in\{1,2,4,8\}$, references are the sorted
+eligible slice $[jk:(j+1)k]$. These are deterministic, disjoint slices per $k$,
+not independent random samples; sets across shots need not be nested.
+
+The original five methods retain all 360 six-category runs. New representation,
+background, template, and synthetic variants use 1/8-shot, six categories, and
+three seeds; each method therefore has 36 configurations. CAE has 18 extra-data
+fits. Budget/foreground sweeps use 8-shot; grouping uses 1-shot. Full and balanced
+memory expand to all 12 categories at every required shot and seed. Scopes were
+fixed before new outcomes, after the original test results were known. All attempts
+and negative results are retained: 882 clean runs, comprising 360 preserved and 522 new.
+
+\subsection{Native metrics and aggregation}
+Image AP ranks whole images. Pixel AP pools native-resolution pixels within each
+category, including the zero masks of normal test images. AP integrates stepwise
+precision over recall changes at tied-score groups; it is not trapezoidal PR area.
+Pixel AUROC uses exact ranks with half credit for ties. AUPRO averages overlap
+equally across 8-connected defective regions and integrates it against background
+FPR only up to .30, divided by .30. Normal-image pixels contribute to FPR. The
+native evaluator preserves tiny regions; a 256-grid diagnostic is not formal evidence.
+For every metric, categories are averaged equally within each seed, then the mean
+and population SD of three seed macros are reported. SD is not a confidence interval.
+
+\clearpage
+\twocolumn[{
+\begin{minipage}{\textwidth}\centering\scriptsize\setlength{\tabcolsep}{2.8pt}
+\input{assets/full_macro_table}
+\captionof{table}{Unchanged complete core protocol: six-category macro AUROC (\%),
+mean $\pm$ population SD over three matched seeds. All five methods have 72 runs.
+The new experiments do not overwrite or replace these results.}
+\label{tab:core}
+\vspace{9pt}
+\input{assets/category_eight}
+\captionof{table}{Required six categories at 8-shot, mean $\pm$ SD over seeds.
+Full and foreground-budgeted 25\% memory use identical references and queries.
+I-AUC and P-AUC denote image and native pixel AUROC.}
+\label{tab:category}
+\end{minipage}\vspace{8pt}}]
+\section{Core Results and Category Transfer}
+\subsection{Few-shot behavior and matched controls}
+At 1-shot, RGB template image AUROC is 53.17$\pm$.53\%, versus
+94.61$\pm$.84\% for full AnomalyDINO (Table~\ref{tab:core}). Full DINO reaches
+96.62$\pm$.57\% at 8-shot; pixel AUROC rises from 97.76$\pm$.06\% to
+98.21$\pm$.02\%. These macro gains need not be monotonic per seed because
+references are not nested. This compares complete pipelines: DINO alone includes
+its official rotation augmentation and query PCA masking.
+
+Balanced memory obtains 94.61$\pm$.73\% image AUROC at 1-shot and
+96.60$\pm$.63\% at 8-shot. Relative to the full bank, image changes across all
+four shots range from $-.020$ to $+.002$ percentage points; pixel changes range
+from $-.076$ to $-.023$. These small changes accompany an exact 75\% retained-vector
+reduction. Three seeds do not establish statistical equivalence, and the small
+positive value is not evidence of a meaningful accuracy improvement.
+
+Random selection loses .482 image-AUROC points at 1-shot and .174 at 8-shot.
+Grouped coverage preserves more of the full-bank ranking. Adding foreground
+allocation to grouped coverage changes image AUROC by +.007, +.136, +.010, and
+$-.046$ points at 1/2/4/8-shot, respectively. Its pixel changes are +.076, +.049,
++.057, and +.032 points. This supports a small localization benefit in this protocol,
+with an inconsistent image-level effect. It does not establish foreground masking
+as universally useful. The global/grouped ablation in Sec.~\ref{sec:extensions} separates grouping
+from coverage more directly than the original random control.
+
+\subsection{What category means can hide}
+Table~\ref{tab:category} retains every required category rather than replacing
+an unfavorable class or seed. Native AP and region overlap qualify the high AUROC:
+at 8-shot, full/balanced pixel AP is 48.64/48.60\% and AUPRO is 95.14/95.02\%,
+despite pixel AUROC above 98\%. The small .041/.120-point AP/PRO losses support
+an efficiency tradeoff, not an accuracy improvement. Easy background pixels can
+dominate AUROC while precision on sparse defects remains limited. A few normal
+boundaries can also dominate the image's top-1\% score. All 144 full/balanced
+native recomputations match the preserved pixel AUROCs within $2\times10^{-12}$.
+
+\subsection{All 12 categories}
+Across all 12 categories, full/balanced 8-shot image AUROC is
+92.95$\pm$.50/92.87$\pm$.51\%, below the required-six 96.62/96.60\%.
+Native pixel AP falls to 41.66/41.58\%. Full-bank calibrated FNR rises from
+9.39\% to 24.17\%; the original subset was more favorable. Macaroni2 illustrates
+weak ranking despite high pixel AUROC: image AUROC 75.48\%, pixel AUROC 98.77\%,
+but pixel AP 13.56\%. The required six remain the primary benchmark. Complete
+results for every category, shot, and seed are
+\texttt{EXPERIMENT\_SUPPLEMENT.md} and \texttt{expanded\_runs.csv} under
+\path{outputs/extensions_20261125/analysis/}.
+
+\begin{table}[h]
+\centering\scriptsize\setlength{\tabcolsep}{2.0pt}\input{assets/twelve_table}
+\caption{Optional 12-category macro AUROC means (\%); seed SDs are saved. This broader scope is not directly
+interchangeable with the six-category result.}
+\label{tab:twelve}
+\end{table}
+
+\clearpage
+\twocolumn[{
+\begin{minipage}{\textwidth}\centering\scriptsize\setlength{\tabcolsep}{3.2pt}
+\input{assets/expanded_table}
+\captionof{table}{Matched six-category extensions, 1/8-shot, three seeds, all scores
+in percent. AP is labeled by level; PRO is native AUPRO at FPR .30. Each numeric
+entry uses the complete six-category/three-seed grid.}
+\label{tab:expanded}
+\vspace{8pt}\input{assets/cae_table}
+\captionof{table}{Extra-data reconstruction baseline, six categories and three seeds.
+This row uses 128 training normals per category and has no 1/8-shot interpretation.}
+\label{tab:cae}
+\end{minipage}\vspace{8pt}}]
+\section{Extensions, Ablations, and Negative Results}\label{sec:extensions}
+\subsection{Representation and background tradeoffs}
+Two layers attain \LayerOne\%/\LayerEight\% image AUROC at 1/8-shot,
+but double feature dimension. At 1-shot, pixel AP/PRO is 43.89/93.79\%, below
+full DINO's 44.35/94.03\%: image and localization gains differ. A+E reaches
+96.79\% at 8-shot with half the original full-bank payload.
+
+Foreground-only memory reaches \ForegroundOne\% at 1-shot. AP/PRO fall
+in all six categories at both shots; capsules AP loses 6.17/3.96 points.
+Loss of useful normal context is plausible, not proven. Hard removal differs
+from a foreground budget.
+
+\subsection{Pixel baselines and training regimes}
+A six-category, three-seed normal-only follow-up was fixed after clean results,
+before execution. Dimming by .7 gives SSIM/RGB FPR
+1.44/9.26\%; lower scores could also hide defects, which this scope cannot test.
+Under translations of $(+.03W,-.03H)$, ECC+RGB lowers FPR from RGB's 26.39 to
+16.39\%, but clean FPR rises from 3.15 to 7.54\%. Thresholds remain unchanged.
+
+CAE obtains 77.22$\pm$1.01\% image AUROC with 128 normals, but only 4.74\%
+pixel AP. Candle seed AUROCs span 43.11--76.67\% despite low normal MSE;
+pipe\_fryum seed 0 stalls at high training error. All seeds remain included.
+Normal reconstruction quality alone does not ensure useful anomaly ranking.
+
+C obtains 75.84$\pm$2.50/76.12$\pm$3.07\% image AUROC at 1/8-shot, well
+below DINO, despite every head converging. Its pixel AP improves 35.86 to 39.76\%,
+while PRO falls 61.38 to 57.37\%; localization does not uniformly fail or improve.
+Candle image AUROC drops 12.48 points, whereas cashew gains 16.32. Reference
+dependence and synthetic mismatch remain hypotheses.
+
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2.4pt}\input{assets/budget_table}
+\caption{Retention sweep at 8-shot, six categories and three seeds. MiB counts
+retained float32 vectors. Accuracy and native localization remain separate axes.}
+\label{tab:budget}
+\end{table}
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}\input{assets/components_table}
+\caption{Foreground allocation and grouping ablations. All methods retain 25\%
+of rows. Foreground targets can be capacity-limited; actual counts are recorded.}
+\label{tab:components}
+\end{table}
+
+\subsection{What the budget and component sweeps identify}
+At 10\% retention, image AUROC stays 96.55\%, but PRO falls .50 points
+relative to full memory (Table~\ref{tab:budget}). Pixel AP is not monotonic with
+budget. FG target 50\% has slightly higher image AUROC/AP than target 75\%, but
+lower pixel AUROC/PRO; target 100\% lowers AP to 47.73\%. We retain the predeclared 75\% target. Global/grouped 1-shot image AUROC is
+94.75/94.60\%: no grouping advantage is observed. Grouped AP/PRO were not evaluated.
+
+\clearpage
+\twocolumn[{
+\begin{minipage}{\textwidth}\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\input{assets/robustness_table}
+\captionof{table}{Fixed corruption stress test, six categories, 8-shot, three seeds.
+Clean normal-calibration thresholds remain unchanged. Native pixel metrics exclude
+only invalid geometric fill; rotations also rescale to fit the canvas.
+Seed-0 sensitivity is reported separately
+in repository materials and is not pooled into these three-seed means.}
+\label{tab:robust}
+\end{minipage}\vspace{8pt}}]
+\section{Robustness and Reliability}
+\subsection{Controlled stress tests}
+All 228 configurations are complete: 36 clean controls, 144 three-seed corruption
+runs, and 48 seed-0 sensitivities. Primary stresses are brightness .7, Gaussian
+noise SD .03 on $[0,1]$ RGB, blur $\sigma=1$, and $-10^\circ$ rotation;
+sensitivities use 1.3, .06, 2, and $+10^\circ$, respectively.
+
+Masks share transforms with nearest-neighbor interpolation. Fit-to-canvas scaling
+retains 69.3\% mean positive area; no defect disappears in the 600-image/two-angle
+preflight. Only pixel metrics exclude invalid fill; image scoring retains it.
+Brightness/noise/blur closely track clean ranking. Rotation plus scale reduces
+full/balanced image AUROC to 93.99/93.43\% and raises FPR to 40.28/48.61\% at
+unchanged clean thresholds. This composite shift does not isolate physical pose.
+
+Two fixed post-hoc support rules yield 72 variants: excluded scores are zeroed,
+preserving the full-grid top-1\% count and clean thresholds. Fully-valid support
+lowers full/balanced FPR to 24.44/30.96\%
+but raises FNR from 9.33/8.61\% to 13.61/12.94\%. Majority-valid support gives
+an intermediate tradeoff. Both remain separate from formal results; global
+attention still mixes reflected context into retained features.
+
+\subsection{Ranking versus actual decisions}
+Clean 8-shot full/balanced image AP is 97.87/97.85\%, yet calibrated FNR is
+9.39/9.44\%. With 20 IID Uniform calibration scores and an independent Uniform
+test score, linear 95th-percentile interpolation gives 9.29\% marginal FPR;
+the sample maximum gives 4.76\%. This toy does not predict our sorted split.
+
+Post-hoc PCB4 analysis finds 98.77\% image AUROC but 67.67\% calibrated FNR
+at .33\% FPR; diagnostic ROC FNR@5\% is 2.33\%. Calibration 95th percentiles
+.210--.254 exceed normal-test .162--.167: an observed upper-tail mismatch, not
+proof of drift. Macaroni2's 77\% diagnostic FNR shows that threshold placement
+alone cannot fix every category. ROC operating points are diagnostic only.
+
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2.3pt}\input{assets/reliability_table}
+\caption{Decision reliability (\%). FPR/FNR use normal-only calibration. FNR@5\%
+is evaluation-only ROC diagnosis. Coverage and accepted risk use fixed band .25.
+All values are category/seed macro means; detailed SDs are saved.}
+\label{tab:reliability}
+\end{table}
+
+\subsection{F: what rejection achieves}
+The primary band retains 95.09/95.25\% of full/balanced queries at accepted risk
+10.15/10.36\%, versus binary risk 11.75/12.02\%. Deferred examples are excluded.
+Balanced band 1 retains 80.94\% at 6.48\% risk, as a sensitivity only.
+Confident misses can survive rejection; accepted risk is not defect safety.
+
+\paragraph{Rank-threshold sensitivity.} A separate prespecified rank rule uses
+$p=(1+\#\{s_i\geq s(x)\})/21$~\cite{bates2023}. At $\alpha=.05$, NG requires a
+score above every calibration normal. Full/balanced FPR falls to 7.28/7.06\%, but
+FNR rises to 17.06/17.11\%; AUROC is unchanged. These p-values are not defect
+probabilities. Sorted calibration leaves exchangeability unverified; no FPR
+guarantee is asserted. The teacher's percentile rule remains primary.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{assets/risk_coverage.pdf}
+\caption{Observed risk--coverage behavior for the unchanged core predictions.
+Confidence is normal-calibration margin, not a learned correctness probability.
+Lower risk at lower coverage must be interpreted together with review workload.}
+\label{fig:reliability}
+\end{figure}
+
+\clearpage
+\twocolumn[{
+\begin{minipage}{\textwidth}\centering
+\includegraphics[width=\textwidth]{assets/failures_compact.png}
+\captionof{figure}{Six actual cross-category false negatives under full DINO,
+1-shot seed 0: the lowest-scoring defective test image in each required category.
+Selection is post-evaluation diagnosis, not representative random sampling. Cyan
+insets enlarge the largest ground-truth component using unchanged full-image
+predictions. Each category uses one calibration-derived color scale, from
+zero to 1.5 times its calibration threshold; no per-image map normalization is used. Labels show actual
+score and decision. Companion full/balanced and normal-error figures are included in repository
+supplementary materials.}
+\label{fig:failures}
+\end{minipage}\vspace{8pt}}]
+\section{Cross-Category Failure Diagnosis}
+All six selected defective products in Fig.~\ref{fig:failures} are accepted by the
+full bank. The candle response misses a small annotated blemish; the capsules
+case is complicated by multiple visually similar items. Cashew, chewinggum,
+fryum, and pipe\_fryum show that low-scoring defects are not confined to one
+category. Heatmaps can respond to legitimate boundaries while an annotated region
+contributes too little to the image's top-1\% summary. Balanced compression often
+preserves the same difficulty; saving memory does not solve this mechanism.
+
+Of 600 unique defective images, 439 have total annotated area at most .5\%,
+114 lie between .5 and 2\%, and 47 exceed 2\%. At 8-shot, full-bank FNR is
+11.55$\pm$3.19\% in the tiny group versus .60$\pm$.21\% in the intermediate group.
+The corresponding balanced tiny-defect FNR is 11.66$\pm$2.61\%. Zero observed
+errors for large defects cover only four categories and 47 images, not a guarantee.
+Groups are observational and confounded with category and defect type.
+
+\begin{table}[h]
+\centering\scriptsize\setlength{\tabcolsep}{2.4pt}\input{assets/size_table}
+\caption{Post-hoc native-mask size groups, 8-shot. FNR averages available categories
+within each seed; category support is explicitly shown.}
+\label{tab:size}
+\end{table}
+
+Only seven defects lie within 5\% of the image border in three categories,
+too few for strong conclusions. An image border is not a product boundary.
+
+Background interference is assessed through the matched
+foreground-bank intervention and normal-error examples, without pretending that
+defect masks provide object/background segmentation. Native evaluation matters:
+in the candle pilot, reducing masks to a 256 grid changes 714 connected defect
+regions to 308. Formal AUPRO therefore uses the original masks.
+
+\clearpage
+\twocolumn[{
+\begin{minipage}{\textwidth}\centering\scriptsize\setlength{\tabcolsep}{5pt}
+\input{assets/efficiency_table}
+\captionof{table}{New isolated 8-shot benchmark, six categories, seed 0: 20 normal
+calibration queries per category, one warm-up and three measured rounds. Latency
+includes fresh feature extraction and final aggregation. Build time, retained CPU
+vector payload, and query CUDA allocation are distinct. CPU peak is the maximum
+Windows lifetime working set over six separate fresh-process profiles.}
+\label{tab:efficiency}
+\end{minipage}\vspace{8pt}}]
+\section{Efficiency, Reproducibility, and Limitations}
+\subsection{Storage, construction, and inference}
+Fresh full/balanced latency is 166.22$\pm$.46/76.73$\pm$.43 ms/image at 8-shot,
+a 2.17-fold ratio (Table~\ref{tab:efficiency}). Mean construction takes 1.88/2.95 s;
+all 42 method/category checksums match formal scores. Timing-round SD does not
+measure reference-seed variability or guarantee production throughput.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{assets/storage_tradeoff.pdf}
+\caption{Measured 8-shot accuracy versus retained vector payload. Each point
+requires the complete six-category/three-seed grid; SD reflects seed macros.
+This is a storage tradeoff, not a claim about peak process RAM.}
+\label{fig:storage}
+\end{figure}
+
+Hardware is an RTX 5080 (16 GB), Ryzen 7 9800X3D (8 cores/16 threads), about
+48 GiB system RAM, and four CPU threads for FAISS, PyTorch, and OpenCV. Despite
+75\% fewer vectors, full/balanced lifetime CPU peaks are 2049/2102 MiB; both have
+122.09 MiB all-phase CUDA allocated peaks. Full-bank materialization and selection
+prevent proportional peak-memory savings. CPU peaks include runtime and model load;
+10 ms phase RSS samples can miss transients. CUDA excludes non-PyTorch allocations.
+
+\subsection{Auditable outputs and demonstration}
+Original runs remain intact. Separate configurations, reference/calibration lists,
+hashes, scores, maps, checkpoints, and resource logs support resumption. Caches bind
+model/preprocessing/source identity; deployment timings recompute features.
+
+Sources include AnomalyDINO~\cite{dinorepo}, VisA~\cite{spotrepo}, and
+DINOv2~\cite{dinov2repo}. The legacy audit checks all 360 configurations for
+data membership, disjoint calibration, thresholds, indices, budgets, maps, and image
+metrics. A 100\%-retention adapter reproduces official scores/maps. Exact AP/AUPRO
+passes independent brute-force tied-threshold tests; formal metrics use all native pixels.
+
+The demo's 114 configurations return score, calibrated OK/NG, heatmap, and optional
+UNCERTAIN advice. Per-image deterministic PCA has matched calibration; formal batch
+outputs remain unchanged. Ten method cases in a fresh unpacked archive reproduce
+scores and maps exactly with network/cache disabled. Uploads never retrain models.
+The measured-output video is labeled as rendered. Group identities remain blank
+pending user input; code and records use the public link in the abstract.
+
+\subsection{Limits of the evidence}
+Three deterministic reference slices give limited sampling evidence; small changes
+do not establish significance. Test labels serve evaluation and disclosed post-hoc
+diagnosis. CAE uses extra normal data; CLIP/fusion would add auxiliary pretraining
+or development data. These regimes do not provide identical few-shot access.
+
+Corruptions do not substitute for deployment or external datasets. Margins have
+no correctness guarantee. Missing official weights leave AnomalyCLIP and D
+unexecuted; no replacement model is presented as their result.
+
+\paragraph{Conclusion.} A 25\% bank preserves clean ranking and speeds inference,
+but rotation plus scale increases compressed-bank FPR to 48.61\%, versus 40.28\%
+for full memory. Representation, masking, and alignment have metric-specific costs;
+native region metrics and calibrated errors qualify high AUROC. Future work should
+test higher-resolution tiny-defect scoring and independently sampled calibration
+on separate normal-development data, with settings frozen before new evaluation.
+
+\clearpage
+\balance
+{\small\bibliographystyle{ieeenat_fullname}\bibliography{references}}
+\end{document}

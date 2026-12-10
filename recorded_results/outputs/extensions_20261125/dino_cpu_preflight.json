@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "configurations": 360,
+  "stage_counts": {
+    "directions": 108,
+    "budgets": 36,
+    "foreground": 54,
+    "global": 18,
+    "twelve": 144
+  },
+  "engine_checks": {
+    "single_layer_matches_faiss": true,
+    "concat_cosine_equals_mean_layer_cosine": true,
+    "input_features_preserved": true,
+    "budget_configurations": 96
+  }
+}

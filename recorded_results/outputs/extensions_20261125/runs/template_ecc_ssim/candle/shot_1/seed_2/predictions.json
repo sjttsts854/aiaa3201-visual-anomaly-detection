@@ -1,0 +1,2862 @@
+{
+  "bad/000.JPG": {
+    "score": 0.4951402246952057,
+    "seconds": 0.0885437999968417,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9647768785826452,
+      "translation_xy": [
+        -0.09074123203754425,
+        -1.150964379310608
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "bad/001.JPG": {
+    "score": 0.4955361783504486,
+    "seconds": 0.09267539999564178,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9408841922923308,
+      "translation_xy": [
+        2.647531270980835,
+        -6.2026214599609375
+      ],
+      "valid_fraction": 0.9387026239067056
+    }
+  },
+  "bad/002.JPG": {
+    "score": 0.4962380528450012,
+    "seconds": 0.0892599000071641,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9547958332456522,
+      "translation_xy": [
+        0.5624163150787354,
+        -8.828814506530762
+      ],
+      "valid_fraction": 0.9360923833819242
+    }
+  },
+  "bad/003.JPG": {
+    "score": 0.4975139796733856,
+    "seconds": 0.10666099999798462,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9240295112217836,
+      "translation_xy": [
+        0.35867735743522644,
+        -3.826498508453369
+      ],
+      "valid_fraction": 0.9489795918367347
+    }
+  },
+  "bad/004.JPG": {
+    "score": 0.4938385486602783,
+    "seconds": 0.11149120000482071,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9382462085331904,
+      "translation_xy": [
+        2.355231761932373,
+        -4.66374397277832
+      ],
+      "valid_fraction": 0.9428480320699708
+    }
+  },
+  "bad/005.JPG": {
+    "score": 0.499685674905777,
+    "seconds": 0.12655490000906866,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.8811265734529673,
+      "translation_xy": [
+        -3.471435308456421,
+        -8.040010452270508
+      ],
+      "valid_fraction": 0.934356778425656
+    }
+  },
+  "bad/006.JPG": {
+    "score": 0.49702849984169006,
+    "seconds": 0.1233046999986982,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9312738796590487,
+      "translation_xy": [
+        1.7541471719741821,
+        -5.340464115142822
+      ],
+      "valid_fraction": 0.9428480320699708
+    }
+  },
+  "bad/007.JPG": {
+    "score": 0.4994767904281616,
+    "seconds": 0.11670159999630414,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.8777483113572812,
+      "translation_xy": [
+        -0.7017380595207214,
+        -6.384387493133545
+      ],
+      "valid_fraction": 0.9426384839650146
+    }
+  },
+  "bad/008.JPG": {
+    "score": 0.4977128207683563,
+    "seconds": 0.08498210000107065,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9011782682446642,
+      "translation_xy": [
+        1.5361864566802979,
+        -3.5793466567993164
+      ],
+      "valid_fraction": 0.9450255102040817
+    }
+  },
+  "bad/009.JPG": {
+    "score": 0.49919137358665466,
+    "seconds": 0.09968400000070687,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.8896012785365953,
+      "translation_xy": [
+        -2.6002752780914307,
+        -8.391042709350586
+      ],
+      "valid_fraction": 0.934356778425656
+    }
+  },
+  "bad/010.JPG": {
+    "score": 0.49409034848213196,
+    "seconds": 0.08300719999533612,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9615371137945686,
+      "translation_xy": [
+        0.5062053799629211,
+        -0.8703165650367737
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/011.JPG": {
+    "score": 0.4940677285194397,
+    "seconds": 0.08569269999861717,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9633270087789177,
+      "translation_xy": [
+        -0.5703864693641663,
+        1.2051907777786255
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/012.JPG": {
+    "score": 0.4944206774234772,
+    "seconds": 0.07876010000472888,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9474409570362259,
+      "translation_xy": [
+        -1.7636569738388062,
+        -1.074657678604126
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "bad/013.JPG": {
+    "score": 0.4930620789527893,
+    "seconds": 0.08313369999814313,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9647927052004096,
+      "translation_xy": [
+        -1.1155779361724854,
+        1.2840009927749634
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/014.JPG": {
+    "score": 0.47291553020477295,
+    "seconds": 0.07621600000129547,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9806314718728034,
+      "translation_xy": [
+        1.1812012195587158,
+        -2.718109369277954
+      ],
+      "valid_fraction": 0.949184584548105
+    }
+  },
+  "bad/015.JPG": {
+    "score": 0.4833916425704956,
+    "seconds": 0.07825180000509135,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9789087035639205,
+      "translation_xy": [
+        0.738562822341919,
+        -1.864067554473877
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/016.JPG": {
+    "score": 0.4830457270145416,
+    "seconds": 0.07279809999454301,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9790830386666844,
+      "translation_xy": [
+        0.8061816692352295,
+        -1.846369981765747
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/017.JPG": {
+    "score": 0.47061458230018616,
+    "seconds": 0.07703359999868553,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9821555418251356,
+      "translation_xy": [
+        0.835098385810852,
+        -1.3047598600387573
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/018.JPG": {
+    "score": 0.4885408580303192,
+    "seconds": 0.0876910999941174,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9748855384855835,
+      "translation_xy": [
+        1.7739393711090088,
+        2.0138590335845947
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "bad/019.JPG": {
+    "score": 0.4938669502735138,
+    "seconds": 0.08325120000517927,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9556398681943847,
+      "translation_xy": [
+        1.0578566789627075,
+        -1.8490917682647705
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/020.JPG": {
+    "score": 0.48241308331489563,
+    "seconds": 0.09661130000313278,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9757768488230723,
+      "translation_xy": [
+        0.07566366344690323,
+        -5.891902923583984
+      ],
+      "valid_fraction": 0.9446064139941691
+    }
+  },
+  "bad/021.JPG": {
+    "score": 0.4739129841327667,
+    "seconds": 0.07803399999102112,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.984155578386483,
+      "translation_xy": [
+        0.6078475117683411,
+        -0.4979040324687958
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/022.JPG": {
+    "score": 0.4896213114261627,
+    "seconds": 0.0771116000105394,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9650814586291924,
+      "translation_xy": [
+        0.6019737124443054,
+        -2.0542376041412354
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/023.JPG": {
+    "score": 0.485051691532135,
+    "seconds": 0.08112390000314917,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9775882248254355,
+      "translation_xy": [
+        -0.23260310292243958,
+        -2.3833866119384766
+      ],
+      "valid_fraction": 0.9533527696793003
+    }
+  },
+  "bad/024.JPG": {
+    "score": 0.4866098463535309,
+    "seconds": 0.08869680001225788,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9745560745204294,
+      "translation_xy": [
+        1.226674199104309,
+        -1.6212540864944458
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/025.JPG": {
+    "score": 0.48174968361854553,
+    "seconds": 0.08738900000753347,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9811556639073935,
+      "translation_xy": [
+        0.6179495453834534,
+        -1.971137523651123
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/026.JPG": {
+    "score": 0.49298521876335144,
+    "seconds": 0.0790658999903826,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9587764607923165,
+      "translation_xy": [
+        1.0543036460876465,
+        0.4164187014102936
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/027.JPG": {
+    "score": 0.48975154757499695,
+    "seconds": 0.0860541000001831,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9705826116262214,
+      "translation_xy": [
+        1.399071216583252,
+        -1.6209639310836792
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/028.JPG": {
+    "score": 0.48710376024246216,
+    "seconds": 0.10374179999053013,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9742444728487348,
+      "translation_xy": [
+        2.7556891441345215,
+        -3.2944676876068115
+      ],
+      "valid_fraction": 0.9452213921282799
+    }
+  },
+  "bad/029.JPG": {
+    "score": 0.4949530065059662,
+    "seconds": 0.08381220001319889,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.955775857915416,
+      "translation_xy": [
+        2.828495979309082,
+        -0.6408287286758423
+      ],
+      "valid_fraction": 0.9495672376093295
+    }
+  },
+  "bad/030.JPG": {
+    "score": 0.4949858784675598,
+    "seconds": 0.10171829999308102,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9576084495553459,
+      "translation_xy": [
+        2.8291478157043457,
+        -3.3755416870117188
+      ],
+      "valid_fraction": 0.9452213921282799
+    }
+  },
+  "bad/031.JPG": {
+    "score": 0.4913215935230255,
+    "seconds": 0.08660830000007991,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9585554997311282,
+      "translation_xy": [
+        2.363363027572632,
+        -3.8170859813690186
+      ],
+      "valid_fraction": 0.9450255102040817
+    }
+  },
+  "bad/032.JPG": {
+    "score": 0.49686098098754883,
+    "seconds": 0.08994679999887012,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9415967144154882,
+      "translation_xy": [
+        -1.087981939315796,
+        -1.519880771636963
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/033.JPG": {
+    "score": 0.4898417592048645,
+    "seconds": 0.10670630000822712,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9593420714704985,
+      "translation_xy": [
+        -2.1842353343963623,
+        -4.894251346588135
+      ],
+      "valid_fraction": 0.9428480320699708
+    }
+  },
+  "bad/034.JPG": {
+    "score": 0.49625012278556824,
+    "seconds": 0.0889793000096688,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9370379600110795,
+      "translation_xy": [
+        0.42847365140914917,
+        -2.6780667304992676
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "bad/035.JPG": {
+    "score": 0.4961194396018982,
+    "seconds": 0.0826260000030743,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9259980732244972,
+      "translation_xy": [
+        2.3387532234191895,
+        -4.5842461585998535
+      ],
+      "valid_fraction": 0.9428480320699708
+    }
+  },
+  "bad/036.JPG": {
+    "score": 0.49650394916534424,
+    "seconds": 0.0884580999991158,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9161030422118767,
+      "translation_xy": [
+        0.6377549767494202,
+        -2.3144354820251465
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/037.JPG": {
+    "score": 0.4990127682685852,
+    "seconds": 0.12893700000131503,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9266228924997414,
+      "translation_xy": [
+        0.19209018349647522,
+        -3.0774030685424805
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "bad/038.JPG": {
+    "score": 0.4943917691707611,
+    "seconds": 0.09989529999438673,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9276849047506173,
+      "translation_xy": [
+        -1.4610661268234253,
+        -7.321736812591553
+      ],
+      "valid_fraction": 0.9404564504373177
+    }
+  },
+  "bad/039.JPG": {
+    "score": 0.4984051287174225,
+    "seconds": 0.1872412000084296,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9071701128439825,
+      "translation_xy": [
+        -2.675837516784668,
+        -9.923271179199219
+      ],
+      "valid_fraction": 0.9300109329446065
+    }
+  },
+  "bad/040.JPG": {
+    "score": 0.4929547905921936,
+    "seconds": 0.09828990000823978,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9684066460080542,
+      "translation_xy": [
+        0.1817903220653534,
+        0.11700370907783508
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "bad/041.JPG": {
+    "score": 0.49232029914855957,
+    "seconds": 0.09124830001383089,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9677563277470371,
+      "translation_xy": [
+        1.5041379928588867,
+        -3.9746549129486084
+      ],
+      "valid_fraction": 0.9450255102040817
+    }
+  },
+  "bad/042.JPG": {
+    "score": 0.49618563055992126,
+    "seconds": 0.08541390000027604,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9488801093807173,
+      "translation_xy": [
+        0.6291969418525696,
+        -2.9710237979888916
+      ],
+      "valid_fraction": 0.949184584548105
+    }
+  },
+  "bad/043.JPG": {
+    "score": 0.4759056568145752,
+    "seconds": 0.07695789998979308,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9835551813901031,
+      "translation_xy": [
+        -0.5439977645874023,
+        -0.4446810483932495
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/044.JPG": {
+    "score": 0.47591811418533325,
+    "seconds": 0.0780125000019325,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9770344451967199,
+      "translation_xy": [
+        -0.21252740919589996,
+        -0.42983877658843994
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "bad/045.JPG": {
+    "score": 0.48359203338623047,
+    "seconds": 0.0748580000072252,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9788571522507238,
+      "translation_xy": [
+        -0.11977586150169373,
+        0.4477415680885315
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "bad/046.JPG": {
+    "score": 0.49736839532852173,
+    "seconds": 0.10293680000177119,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9508396412166186,
+      "translation_xy": [
+        0.5620137453079224,
+        2.4802701473236084
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/047.JPG": {
+    "score": 0.49024906754493713,
+    "seconds": 0.09494220001215581,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9603736923659029,
+      "translation_xy": [
+        -1.9244818687438965,
+        -3.65747332572937
+      ],
+      "valid_fraction": 0.9450255102040817
+    }
+  },
+  "bad/048.JPG": {
+    "score": 0.491862952709198,
+    "seconds": 0.09624699999403674,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9572721131984653,
+      "translation_xy": [
+        1.1156164407730103,
+        -0.646271288394928
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/049.JPG": {
+    "score": 0.4828025996685028,
+    "seconds": 0.1017678999924101,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9709300304677813,
+      "translation_xy": [
+        -2.722935199737549,
+        -2.722595453262329
+      ],
+      "valid_fraction": 0.9452213921282799
+    }
+  },
+  "bad/050.JPG": {
+    "score": 0.492395281791687,
+    "seconds": 0.10185369999089744,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9585057929584296,
+      "translation_xy": [
+        -0.2871820628643036,
+        -3.1119091510772705
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "bad/051.JPG": {
+    "score": 0.4931968152523041,
+    "seconds": 0.08988909999607131,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9585807154744665,
+      "translation_xy": [
+        1.4102617502212524,
+        -0.9761990904808044
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/052.JPG": {
+    "score": 0.4908590316772461,
+    "seconds": 0.08661689999280497,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9732757056078285,
+      "translation_xy": [
+        1.5382859706878662,
+        -1.9794777631759644
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "bad/053.JPG": {
+    "score": 0.4987773597240448,
+    "seconds": 0.08001289999810979,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9555599043794575,
+      "translation_xy": [
+        -0.521324098110199,
+        -0.7391518354415894
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/054.JPG": {
+    "score": 0.49601155519485474,
+    "seconds": 0.08467380001093261,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9675398779506248,
+      "translation_xy": [
+        0.6571925282478333,
+        -2.4945309162139893
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/055.JPG": {
+    "score": 0.48909175395965576,
+    "seconds": 0.08783560000301804,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.972332811735868,
+      "translation_xy": [
+        0.16210345923900604,
+        1.7067829370498657
+      ],
+      "valid_fraction": 0.9533527696793003
+    }
+  },
+  "bad/056.JPG": {
+    "score": 0.4973004460334778,
+    "seconds": 0.1231646000087494,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9271923557119911,
+      "translation_xy": [
+        1.468644380569458,
+        -6.110312461853027
+      ],
+      "valid_fraction": 0.9426384839650146
+    }
+  },
+  "bad/057.JPG": {
+    "score": 0.4862673878669739,
+    "seconds": 0.08409760000358801,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9695247738619588,
+      "translation_xy": [
+        -1.309448480606079,
+        0.2968357801437378
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/058.JPG": {
+    "score": 0.49507203698158264,
+    "seconds": 0.09251800000492949,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9513628770254159,
+      "translation_xy": [
+        -1.3237990140914917,
+        -4.507741451263428
+      ],
+      "valid_fraction": 0.9448205174927113
+    }
+  },
+  "bad/059.JPG": {
+    "score": 0.49075907468795776,
+    "seconds": 0.12214940000558272,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9600499405199237,
+      "translation_xy": [
+        0.10427963733673096,
+        -4.04321813583374
+      ],
+      "valid_fraction": 0.9489795918367347
+    }
+  },
+  "bad/060.JPG": {
+    "score": 0.49168187379837036,
+    "seconds": 0.08331469999393448,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9700099584137467,
+      "translation_xy": [
+        0.3000839352607727,
+        -1.4710484743118286
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "bad/061.JPG": {
+    "score": 0.49278444051742554,
+    "seconds": 0.09827499999664724,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9661720909891159,
+      "translation_xy": [
+        1.1305603981018066,
+        -4.051855564117432
+      ],
+      "valid_fraction": 0.9470025510204082
+    }
+  },
+  "bad/062.JPG": {
+    "score": 0.49788057804107666,
+    "seconds": 0.078573899998446,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9586233417995224,
+      "translation_xy": [
+        -0.7687973380088806,
+        -0.0003686230629682541
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/063.JPG": {
+    "score": 0.49278679490089417,
+    "seconds": 0.09615510000730865,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9636579416675665,
+      "translation_xy": [
+        -0.6719452738761902,
+        -3.9793312549591064
+      ],
+      "valid_fraction": 0.9470025510204082
+    }
+  },
+  "bad/064.JPG": {
+    "score": 0.4965938329696655,
+    "seconds": 0.0912733000004664,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9468559344875647,
+      "translation_xy": [
+        0.058490119874477386,
+        -2.6174633502960205
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "bad/065.JPG": {
+    "score": 0.49921876192092896,
+    "seconds": 0.11490629999025259,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.8918509648299127,
+      "translation_xy": [
+        1.5277824401855469,
+        -1.5987247228622437
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "bad/066.JPG": {
+    "score": 0.49462196230888367,
+    "seconds": 0.13049640000099316,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9400516165438382,
+      "translation_xy": [
+        -0.05572563409805298,
+        -6.995747089385986
+      ],
+      "valid_fraction": 0.9424198250728864
+    }
+  },
+  "bad/067.JPG": {
+    "score": 0.497618168592453,
+    "seconds": 0.10476580000249669,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.913253028998505,
+      "translation_xy": [
+        0.6482310891151428,
+        -2.163071393966675
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/068.JPG": {
+    "score": 0.4980480372905731,
+    "seconds": 0.09998119999363553,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9230968347849481,
+      "translation_xy": [
+        1.6807197332382202,
+        -3.3038015365600586
+      ],
+      "valid_fraction": 0.9472029883381924
+    }
+  },
+  "bad/069.JPG": {
+    "score": 0.49871906638145447,
+    "seconds": 0.11795010000059847,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.8991182944552122,
+      "translation_xy": [
+        -1.5787326097488403,
+        -5.233604907989502
+      ],
+      "valid_fraction": 0.9428480320699708
+    }
+  },
+  "bad/070.JPG": {
+    "score": 0.4960712194442749,
+    "seconds": 0.09940920000371989,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9471661249259798,
+      "translation_xy": [
+        3.0643746852874756,
+        2.3691658973693848
+      ],
+      "valid_fraction": 0.9473943148688047
+    }
+  },
+  "bad/071.JPG": {
+    "score": 0.49846765398979187,
+    "seconds": 0.10171509999781847,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9396661634704929,
+      "translation_xy": [
+        2.5954196453094482,
+        0.7228578329086304
+      ],
+      "valid_fraction": 0.9495672376093295
+    }
+  },
+  "bad/072.JPG": {
+    "score": 0.49177512526512146,
+    "seconds": 0.1144888999988325,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9590812677660382,
+      "translation_xy": [
+        0.8424835205078125,
+        -1.043687105178833
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/073.JPG": {
+    "score": 0.49439316987991333,
+    "seconds": 0.09207939999760129,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9513213299306376,
+      "translation_xy": [
+        0.5461257696151733,
+        -3.1782846450805664
+      ],
+      "valid_fraction": 0.949184584548105
+    }
+  },
+  "bad/074.JPG": {
+    "score": 0.49675554037094116,
+    "seconds": 0.10324149999360088,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9447046113647019,
+      "translation_xy": [
+        0.35878655314445496,
+        -4.438268184661865
+      ],
+      "valid_fraction": 0.9489795918367347
+    }
+  },
+  "bad/075.JPG": {
+    "score": 0.497466504573822,
+    "seconds": 0.11160789999121334,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9452045747277524,
+      "translation_xy": [
+        2.118715286254883,
+        -5.629971981048584
+      ],
+      "valid_fraction": 0.9406705539358601
+    }
+  },
+  "bad/076.JPG": {
+    "score": 0.4923475682735443,
+    "seconds": 0.10189959999115672,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9652354001808346,
+      "translation_xy": [
+        2.9634034633636475,
+        -2.5729806423187256
+      ],
+      "valid_fraction": 0.9452213921282799
+    }
+  },
+  "bad/077.JPG": {
+    "score": 0.4918537139892578,
+    "seconds": 0.0981508999975631,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9630390081606011,
+      "translation_xy": [
+        1.2218562364578247,
+        1.7597450017929077
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "bad/078.JPG": {
+    "score": 0.4957870543003082,
+    "seconds": 0.08951580000575632,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9234354517568792,
+      "translation_xy": [
+        1.7917518615722656,
+        -6.026820182800293
+      ],
+      "valid_fraction": 0.9406705539358601
+    }
+  },
+  "bad/079.JPG": {
+    "score": 0.4958443343639374,
+    "seconds": 0.09493099999963306,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9569029121965809,
+      "translation_xy": [
+        1.2011245489120483,
+        -1.2286527156829834
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/080.JPG": {
+    "score": 0.49942895770072937,
+    "seconds": 0.09449380000296514,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9538770948553108,
+      "translation_xy": [
+        -0.27473145723342896,
+        -2.6591217517852783
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "bad/081.JPG": {
+    "score": 0.49959704279899597,
+    "seconds": 0.13067830000363756,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9418807494838592,
+      "translation_xy": [
+        1.9622622728347778,
+        -1.0293538570404053
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "bad/082.JPG": {
+    "score": 0.4974985420703888,
+    "seconds": 0.09182840000721626,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9496531394279072,
+      "translation_xy": [
+        1.5272808074951172,
+        -0.7846396565437317
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "bad/083.JPG": {
+    "score": 0.49757206439971924,
+    "seconds": 0.10407650000706781,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9448524797749585,
+      "translation_xy": [
+        1.3217495679855347,
+        -6.5503082275390625
+      ],
+      "valid_fraction": 0.9404564504373177
+    }
+  },
+  "bad/084.JPG": {
+    "score": 0.4981440305709839,
+    "seconds": 0.11220010000397451,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9319222510911405,
+      "translation_xy": [
+        3.565656900405884,
+        -2.7294750213623047
+      ],
+      "valid_fraction": 0.9432397959183674
+    }
+  },
+  "bad/085.JPG": {
+    "score": 0.4894026219844818,
+    "seconds": 0.09015819999331143,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.969651647796914,
+      "translation_xy": [
+        -0.4439775347709656,
+        0.8577755689620972
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "bad/086.JPG": {
+    "score": 0.4885983467102051,
+    "seconds": 0.09697959999903105,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9708287389308032,
+      "translation_xy": [
+        -1.03994619846344,
+        -0.23986344039440155
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/087.JPG": {
+    "score": 0.49621543288230896,
+    "seconds": 0.09001100000750739,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9395679465122142,
+      "translation_xy": [
+        -1.2343053817749023,
+        -0.1308262050151825
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "bad/088.JPG": {
+    "score": 0.49325093626976013,
+    "seconds": 0.09006760000193026,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9582926906787895,
+      "translation_xy": [
+        -0.016346517950296402,
+        1.0734283924102783
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "bad/089.JPG": {
+    "score": 0.4979894161224365,
+    "seconds": 0.1185239000042202,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9350792635105681,
+      "translation_xy": [
+        0.7153521180152893,
+        7.885921478271484
+      ],
+      "valid_fraction": 0.938274416909621
+    }
+  },
+  "bad/090.JPG": {
+    "score": 0.48735561966896057,
+    "seconds": 0.10822840000037104,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9751925907548499,
+      "translation_xy": [
+        -0.19596771895885468,
+        -4.255879878997803
+      ],
+      "valid_fraction": 0.9489795918367347
+    }
+  },
+  "bad/091.JPG": {
+    "score": 0.4905077815055847,
+    "seconds": 0.08075480000115931,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9674234126637139,
+      "translation_xy": [
+        -0.26648008823394775,
+        0.678139328956604
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "bad/092.JPG": {
+    "score": 0.4983243942260742,
+    "seconds": 0.09025009999459144,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9387751361868086,
+      "translation_xy": [
+        4.0675883293151855,
+        -0.5354771018028259
+      ],
+      "valid_fraction": 0.9475765306122449
+    }
+  },
+  "bad/093.JPG": {
+    "score": 0.4919314682483673,
+    "seconds": 0.0962718000082532,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9586871037757856,
+      "translation_xy": [
+        0.8090836405754089,
+        0.6044352054595947
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/094.JPG": {
+    "score": 0.49804309010505676,
+    "seconds": 0.08200799999758601,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9384182124499229,
+      "translation_xy": [
+        -0.05635266751050949,
+        -0.08034179359674454
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "bad/095.JPG": {
+    "score": 0.4946104884147644,
+    "seconds": 0.10018949999357574,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9625809789135362,
+      "translation_xy": [
+        0.3525439202785492,
+        -2.458453893661499
+      ],
+      "valid_fraction": 0.9533527696793003
+    }
+  },
+  "bad/096.JPG": {
+    "score": 0.4882962703704834,
+    "seconds": 0.09925869999278802,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9707762185112587,
+      "translation_xy": [
+        -0.08739679306745529,
+        -1.8004765510559082
+      ],
+      "valid_fraction": 0.9533527696793003
+    }
+  },
+  "bad/097.JPG": {
+    "score": 0.4949359893798828,
+    "seconds": 0.08485040000232402,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9579046711475482,
+      "translation_xy": [
+        0.1473708152770996,
+        0.7857933640480042
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "bad/098.JPG": {
+    "score": 0.49795278906822205,
+    "seconds": 0.08668340000440367,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9407040138733269,
+      "translation_xy": [
+        1.2620996236801147,
+        -1.3576092720031738
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "bad/099.JPG": {
+    "score": 0.49460944533348083,
+    "seconds": 0.08012160001089796,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9415313019687658,
+      "translation_xy": [
+        0.1618746519088745,
+        -0.9762881398200989
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "calibration/0000.JPG": {
+    "score": 0.49007025361061096,
+    "seconds": 0.09419269999489188,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9697319864082524,
+      "translation_xy": [
+        1.4943314790725708,
+        12.528666496276855
+      ],
+      "valid_fraction": 0.927364249271137
+    }
+  },
+  "calibration/0001.JPG": {
+    "score": 0.49453848600387573,
+    "seconds": 0.11239920000662096,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9585183847535705,
+      "translation_xy": [
+        2.8633475303649902,
+        12.514204978942871
+      ],
+      "valid_fraction": 0.9234921647230321
+    }
+  },
+  "calibration/0002.JPG": {
+    "score": 0.4934324622154236,
+    "seconds": 0.09697920001053717,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.947004479435708,
+      "translation_xy": [
+        2.8495991230010986,
+        10.46205997467041
+      ],
+      "valid_fraction": 0.9300109329446065
+    }
+  },
+  "calibration/0003.JPG": {
+    "score": 0.469752699136734,
+    "seconds": 0.09957269999722484,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9808645617353708,
+      "translation_xy": [
+        2.1913280487060547,
+        12.166679382324219
+      ],
+      "valid_fraction": 0.9276056851311953
+    }
+  },
+  "calibration/0004.JPG": {
+    "score": 0.4919285178184509,
+    "seconds": 0.123865499990643,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9616152887106222,
+      "translation_xy": [
+        3.15332293510437,
+        11.898091316223145
+      ],
+      "valid_fraction": 0.9256650874635568
+    }
+  },
+  "calibration/0005.JPG": {
+    "score": 0.4895764887332916,
+    "seconds": 0.13135670000337996,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9672502207468716,
+      "translation_xy": [
+        0.9577885270118713,
+        10.73261833190918
+      ],
+      "valid_fraction": 0.9317283163265306
+    }
+  },
+  "calibration/0006.JPG": {
+    "score": 0.48545390367507935,
+    "seconds": 0.10922410000057425,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9745250876760805,
+      "translation_xy": [
+        -0.03722778335213661,
+        16.586870193481445
+      ],
+      "valid_fraction": 0.9205539358600583
+    }
+  },
+  "calibration/0007.JPG": {
+    "score": 0.48702311515808105,
+    "seconds": 0.09211720000894275,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9675699669909202,
+      "translation_xy": [
+        -0.40167754888534546,
+        14.478089332580566
+      ],
+      "valid_fraction": 0.9271137026239067
+    }
+  },
+  "calibration/0008.JPG": {
+    "score": 0.48848623037338257,
+    "seconds": 0.08965520000492688,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9738973018036741,
+      "translation_xy": [
+        0.9210386276245117,
+        13.461668014526367
+      ],
+      "valid_fraction": 0.927364249271137
+    }
+  },
+  "calibration/0009.JPG": {
+    "score": 0.4895673394203186,
+    "seconds": 0.10952939999697264,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.96301510526905,
+      "translation_xy": [
+        2.294189453125,
+        15.074585914611816
+      ],
+      "valid_fraction": 0.9210732507288629
+    }
+  },
+  "calibration/0010.JPG": {
+    "score": 0.48415160179138184,
+    "seconds": 0.09496909999870695,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9718381571012406,
+      "translation_xy": [
+        1.0771476030349731,
+        13.609573364257812
+      ],
+      "valid_fraction": 0.9251822157434403
+    }
+  },
+  "calibration/0012.JPG": {
+    "score": 0.4940449595451355,
+    "seconds": 0.10365989999263547,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9561360964658434,
+      "translation_xy": [
+        1.6376097202301025,
+        13.849570274353027
+      ],
+      "valid_fraction": 0.9232507288629738
+    }
+  },
+  "calibration/0014.JPG": {
+    "score": 0.47948139905929565,
+    "seconds": 0.11172959998657461,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9825946617203316,
+      "translation_xy": [
+        2.9593634605407715,
+        11.87088394165039
+      ],
+      "valid_fraction": 0.9256650874635568
+    }
+  },
+  "calibration/0015.JPG": {
+    "score": 0.4957095682621002,
+    "seconds": 0.12287600000854582,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9543281721436168,
+      "translation_xy": [
+        1.670194387435913,
+        8.287068367004395
+      ],
+      "valid_fraction": 0.9363155976676385
+    }
+  },
+  "calibration/0017.JPG": {
+    "score": 0.49061453342437744,
+    "seconds": 0.09376659999543335,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9527622857148926,
+      "translation_xy": [
+        -4.086317539215088,
+        11.711164474487305
+      ],
+      "valid_fraction": 0.9237244897959184
+    }
+  },
+  "calibration/0018.JPG": {
+    "score": 0.49051833152770996,
+    "seconds": 0.1027676999947289,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9618119379719733,
+      "translation_xy": [
+        -0.6584765315055847,
+        11.709440231323242
+      ],
+      "valid_fraction": 0.9295462827988338
+    }
+  },
+  "calibration/0019.JPG": {
+    "score": 0.49434372782707214,
+    "seconds": 0.10391170000366401,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9579873445890039,
+      "translation_xy": [
+        0.29702228307724,
+        11.209957122802734
+      ],
+      "valid_fraction": 0.9336734693877551
+    }
+  },
+  "calibration/0020.JPG": {
+    "score": 0.493568480014801,
+    "seconds": 0.09013110000523739,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.953716061566162,
+      "translation_xy": [
+        -2.2215158939361572,
+        6.988419532775879
+      ],
+      "valid_fraction": 0.9384930758017492
+    }
+  },
+  "calibration/0021.JPG": {
+    "score": 0.49127957224845886,
+    "seconds": 0.10892050000256859,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9675169788694192,
+      "translation_xy": [
+        -0.9577475190162659,
+        10.108250617980957
+      ],
+      "valid_fraction": 0.9339103498542274
+    }
+  },
+  "calibration/0022.JPG": {
+    "score": 0.4949883818626404,
+    "seconds": 0.10293850000016391,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9535041471718969,
+      "translation_xy": [
+        -4.501889228820801,
+        4.482497215270996
+      ],
+      "valid_fraction": 0.939094387755102
+    }
+  },
+  "good/0011.JPG": {
+    "score": 0.48086199164390564,
+    "seconds": 0.09732450000592507,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9724970491658864,
+      "translation_xy": [
+        2.0972795486450195,
+        14.838723182678223
+      ],
+      "valid_fraction": 0.9210732507288629
+    }
+  },
+  "good/0013.JPG": {
+    "score": 0.4846295416355133,
+    "seconds": 0.10188519999792334,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9763947069862775,
+      "translation_xy": [
+        1.2169103622436523,
+        15.342411041259766
+      ],
+      "valid_fraction": 0.9230001822157434
+    }
+  },
+  "good/0016.JPG": {
+    "score": 0.491787850856781,
+    "seconds": 0.09280860000581015,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.964247389415506,
+      "translation_xy": [
+        0.9311849474906921,
+        13.751181602478027
+      ],
+      "valid_fraction": 0.9251822157434403
+    }
+  },
+  "good/0024.JPG": {
+    "score": 0.49609631299972534,
+    "seconds": 0.11040999999386258,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.934985744582906,
+      "translation_xy": [
+        -2.1829965114593506,
+        4.521328449249268
+      ],
+      "valid_fraction": 0.9428480320699708
+    }
+  },
+  "good/0026.JPG": {
+    "score": 0.48095670342445374,
+    "seconds": 0.09052179999707732,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9790618886764476,
+      "translation_xy": [
+        -1.5992646217346191,
+        0.9106151461601257
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0027.JPG": {
+    "score": 0.4641851782798767,
+    "seconds": 0.10421769999084063,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9782388471348271,
+      "translation_xy": [
+        0.9039999842643738,
+        4.797828674316406
+      ],
+      "valid_fraction": 0.9448205174927113
+    }
+  },
+  "good/0046.JPG": {
+    "score": 0.47635650634765625,
+    "seconds": 0.09351109999988694,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.975487659627295,
+      "translation_xy": [
+        0.5080131888389587,
+        -2.425469398498535
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0100.JPG": {
+    "score": 0.4992773234844208,
+    "seconds": 0.10659779999696184,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.950051222010436,
+      "translation_xy": [
+        -0.5469816327095032,
+        -2.0305638313293457
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0107.JPG": {
+    "score": 0.4944438338279724,
+    "seconds": 0.0993017000000691,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.943307001711138,
+      "translation_xy": [
+        0.12433715164661407,
+        5.640949249267578
+      ],
+      "valid_fraction": 0.9446064139941691
+    }
+  },
+  "good/0159.JPG": {
+    "score": 0.5003816485404968,
+    "seconds": 0.10542070001247339,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9243305203257214,
+      "translation_xy": [
+        -0.1344982385635376,
+        0.3622503876686096
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0168.JPG": {
+    "score": 0.4986457824707031,
+    "seconds": 0.1271998000011081,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9331794743476081,
+      "translation_xy": [
+        1.138963222503662,
+        2.051767110824585
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0170.JPG": {
+    "score": 0.4950721263885498,
+    "seconds": 0.08359209999616724,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9458452392205678,
+      "translation_xy": [
+        0.3692619800567627,
+        0.4612797498703003
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0172.JPG": {
+    "score": 0.4965989291667938,
+    "seconds": 0.089544600006775,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9495295377613652,
+      "translation_xy": [
+        3.044382095336914,
+        0.7821243405342102
+      ],
+      "valid_fraction": 0.9495672376093295
+    }
+  },
+  "good/0174.JPG": {
+    "score": 0.49701207876205444,
+    "seconds": 0.0718615000077989,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9357822943589895,
+      "translation_xy": [
+        1.267842411994934,
+        1.091747760772705
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0178.JPG": {
+    "score": 0.4960121512413025,
+    "seconds": 0.09104169999773148,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9498009688041734,
+      "translation_xy": [
+        0.7085965275764465,
+        0.31908977031707764
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0187.JPG": {
+    "score": 0.4912119507789612,
+    "seconds": 0.086019700000179,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9586775300744282,
+      "translation_xy": [
+        -1.0659061670303345,
+        3.710891008377075
+      ],
+      "valid_fraction": 0.9470025510204082
+    }
+  },
+  "good/0196.JPG": {
+    "score": 0.4954279065132141,
+    "seconds": 0.0972909999982221,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9551418775260856,
+      "translation_xy": [
+        -0.6831279397010803,
+        3.747952461242676
+      ],
+      "valid_fraction": 0.9470025510204082
+    }
+  },
+  "good/0208.JPG": {
+    "score": 0.4930274188518524,
+    "seconds": 0.08647670000209473,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9621467569064787,
+      "translation_xy": [
+        0.7669079899787903,
+        0.6562390923500061
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0214.JPG": {
+    "score": 0.49256765842437744,
+    "seconds": 0.09657870000228286,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9609433437911896,
+      "translation_xy": [
+        1.0685116052627563,
+        2.61783766746521
+      ],
+      "valid_fraction": 0.949184584548105
+    }
+  },
+  "good/0215.JPG": {
+    "score": 0.4984944462776184,
+    "seconds": 0.07969159999629483,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9357682151998072,
+      "translation_xy": [
+        1.2576267719268799,
+        0.05742780119180679
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0237.JPG": {
+    "score": 0.49819135665893555,
+    "seconds": 0.08040400000754744,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9344817335190914,
+      "translation_xy": [
+        1.2587021589279175,
+        -1.829964280128479
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0261.JPG": {
+    "score": 0.4912826716899872,
+    "seconds": 0.08902579999994487,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9653226343788825,
+      "translation_xy": [
+        -0.3856130838394165,
+        4.266674995422363
+      ],
+      "valid_fraction": 0.9489795918367347
+    }
+  },
+  "good/0286.JPG": {
+    "score": 0.49278783798217773,
+    "seconds": 0.08711700000276323,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9531434081677677,
+      "translation_xy": [
+        1.2644270658493042,
+        -0.790723979473114
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0294.JPG": {
+    "score": 0.49358081817626953,
+    "seconds": 0.09717959999397863,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9525663218337407,
+      "translation_xy": [
+        -1.1250154972076416,
+        2.320631265640259
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0297.JPG": {
+    "score": 0.5008875131607056,
+    "seconds": 0.08421469999302644,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.919829462659552,
+      "translation_xy": [
+        0.11943503469228745,
+        -0.05271448194980621
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0303.JPG": {
+    "score": 0.49599137902259827,
+    "seconds": 0.09174699999857694,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.946564302131432,
+      "translation_xy": [
+        1.7498987913131714,
+        1.5923796892166138
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0306.JPG": {
+    "score": 0.48279792070388794,
+    "seconds": 0.09336289999191649,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.976182115118016,
+      "translation_xy": [
+        0.5045962333679199,
+        2.467305898666382
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0320.JPG": {
+    "score": 0.48982828855514526,
+    "seconds": 0.09341899999708403,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9717223876624693,
+      "translation_xy": [
+        0.35491567850112915,
+        6.629374980926514
+      ],
+      "valid_fraction": 0.9424198250728864
+    }
+  },
+  "good/0333.JPG": {
+    "score": 0.4835241734981537,
+    "seconds": 0.10519450000720099,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.977429480298456,
+      "translation_xy": [
+        -0.26622089743614197,
+        11.21652889251709
+      ],
+      "valid_fraction": 0.9336734693877551
+    }
+  },
+  "good/0363.JPG": {
+    "score": 0.5003844499588013,
+    "seconds": 0.08617100000265054,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9195290825859104,
+      "translation_xy": [
+        -1.0069595575332642,
+        -0.09049618989229202
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0377.JPG": {
+    "score": 0.49975401163101196,
+    "seconds": 0.08541500000865199,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9376910062328296,
+      "translation_xy": [
+        0.8010991811752319,
+        -0.8492961525917053
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0394.JPG": {
+    "score": 0.48845788836479187,
+    "seconds": 0.08695709999301471,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9650380722580146,
+      "translation_xy": [
+        -1.7835049629211426,
+        1.6502645015716553
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0400.JPG": {
+    "score": 0.44678428769111633,
+    "seconds": 0.07869260000006761,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9884378458443935,
+      "translation_xy": [
+        0.2320794016122818,
+        -0.5563750863075256
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "good/0402.JPG": {
+    "score": 0.49041423201560974,
+    "seconds": 0.07657920000201557,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9659598087913909,
+      "translation_xy": [
+        0.551910400390625,
+        -0.8040930032730103
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0417.JPG": {
+    "score": 0.49262699484825134,
+    "seconds": 0.08101119998900685,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.962478803772924,
+      "translation_xy": [
+        0.6692853569984436,
+        0.09241461753845215
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0423.JPG": {
+    "score": 0.48344191908836365,
+    "seconds": 0.08077110000886023,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.972480259341842,
+      "translation_xy": [
+        0.770003616809845,
+        0.5896824598312378
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0427.JPG": {
+    "score": 0.4852316677570343,
+    "seconds": 0.07987060000596102,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9792085071419662,
+      "translation_xy": [
+        0.16762511432170868,
+        -0.7861601114273071
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "good/0457.JPG": {
+    "score": 0.4814004898071289,
+    "seconds": 0.08954630000516772,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9757022032381064,
+      "translation_xy": [
+        2.0649502277374268,
+        0.9996445178985596
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0469.JPG": {
+    "score": 0.48709186911582947,
+    "seconds": 0.08940920000895858,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.978750942833902,
+      "translation_xy": [
+        0.47978475689888,
+        3.362976551055908
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "good/0479.JPG": {
+    "score": 0.4896329641342163,
+    "seconds": 0.09821389999706298,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9717424077554727,
+      "translation_xy": [
+        1.399711012840271,
+        5.556646347045898
+      ],
+      "valid_fraction": 0.9426384839650146
+    }
+  },
+  "good/0483.JPG": {
+    "score": 0.48780688643455505,
+    "seconds": 0.09269720000156667,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.975333294196682,
+      "translation_xy": [
+        2.0525074005126953,
+        1.9791420698165894
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0484.JPG": {
+    "score": 0.4888612926006317,
+    "seconds": 0.09607870000763796,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9741392038165093,
+      "translation_xy": [
+        0.4537416100502014,
+        5.059401988983154
+      ],
+      "valid_fraction": 0.9467930029154519
+    }
+  },
+  "good/0488.JPG": {
+    "score": 0.4867424964904785,
+    "seconds": 0.09212410000327509,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9804007891632138,
+      "translation_xy": [
+        1.8817449808120728,
+        4.226677894592285
+      ],
+      "valid_fraction": 0.9450255102040817
+    }
+  },
+  "good/0490.JPG": {
+    "score": 0.4907672703266144,
+    "seconds": 0.10316969999985304,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9742012907793604,
+      "translation_xy": [
+        1.5426992177963257,
+        6.230818271636963
+      ],
+      "valid_fraction": 0.9406705539358601
+    }
+  },
+  "good/0514.JPG": {
+    "score": 0.4702567160129547,
+    "seconds": 0.08704579999903217,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9831563887814118,
+      "translation_xy": [
+        0.578877866268158,
+        2.3929972648620605
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0518.JPG": {
+    "score": 0.4860488474369049,
+    "seconds": 0.09214839999913238,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9783998542239247,
+      "translation_xy": [
+        1.2464998960494995,
+        5.532449245452881
+      ],
+      "valid_fraction": 0.9426384839650146
+    }
+  },
+  "good/0520.JPG": {
+    "score": 0.49017786979675293,
+    "seconds": 0.09641929999634158,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9706130657497444,
+      "translation_xy": [
+        1.2570513486862183,
+        9.065983772277832
+      ],
+      "valid_fraction": 0.9360923833819242
+    }
+  },
+  "good/0525.JPG": {
+    "score": 0.4894207715988159,
+    "seconds": 0.10459170000103768,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9665778986650349,
+      "translation_xy": [
+        0.04990961402654648,
+        1.2750641107559204
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "good/0545.JPG": {
+    "score": 0.4921959638595581,
+    "seconds": 0.1002674999908777,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9480042335830822,
+      "translation_xy": [
+        0.975368857383728,
+        -2.183025360107422
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0552.JPG": {
+    "score": 0.4937533438205719,
+    "seconds": 0.09114239999325946,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.948621513070285,
+      "translation_xy": [
+        -1.649667501449585,
+        2.0452280044555664
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0569.JPG": {
+    "score": 0.5017197728157043,
+    "seconds": 0.10060579999117181,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9045332113172636,
+      "translation_xy": [
+        -0.26527464389801025,
+        1.7682406902313232
+      ],
+      "valid_fraction": 0.9533527696793003
+    }
+  },
+  "good/0615.JPG": {
+    "score": 0.4951171875,
+    "seconds": 0.10096930000872817,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9428809984912174,
+      "translation_xy": [
+        4.006994724273682,
+        -1.3682739734649658
+      ],
+      "valid_fraction": 0.9475765306122449
+    }
+  },
+  "good/0617.JPG": {
+    "score": 0.48472490906715393,
+    "seconds": 0.09035520000907127,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9750641822864683,
+      "translation_xy": [
+        -0.6709723472595215,
+        1.34995698928833
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0619.JPG": {
+    "score": 0.4977897107601166,
+    "seconds": 0.0888857999962056,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9479288617329057,
+      "translation_xy": [
+        1.3351479768753052,
+        -1.7325493097305298
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0621.JPG": {
+    "score": 0.49757176637649536,
+    "seconds": 0.1332890000048792,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9460709021415294,
+      "translation_xy": [
+        0.492477685213089,
+        2.4411630630493164
+      ],
+      "valid_fraction": 0.9533527696793003
+    }
+  },
+  "good/0629.JPG": {
+    "score": 0.4979372024536133,
+    "seconds": 0.09355340000183787,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9020458005480575,
+      "translation_xy": [
+        1.5329995155334473,
+        -0.25150367617607117
+      ],
+      "valid_fraction": 0.9537354227405248
+    }
+  },
+  "good/0631.JPG": {
+    "score": 0.501513659954071,
+    "seconds": 0.12357599999813829,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9232009961732112,
+      "translation_xy": [
+        0.9107621908187866,
+        0.2315639704465866
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0648.JPG": {
+    "score": 0.4917683005332947,
+    "seconds": 0.10245589999249205,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9639090333142284,
+      "translation_xy": [
+        3.517772912979126,
+        -0.43949469923973083
+      ],
+      "valid_fraction": 0.9497448979591837
+    }
+  },
+  "good/0654.JPG": {
+    "score": 0.5009281635284424,
+    "seconds": 0.09336540001095273,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.892791067572829,
+      "translation_xy": [
+        1.6589847803115845,
+        -0.30155718326568604
+      ],
+      "valid_fraction": 0.9537354227405248
+    }
+  },
+  "good/0657.JPG": {
+    "score": 0.496904581785202,
+    "seconds": 0.10734550000051968,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9415878301043428,
+      "translation_xy": [
+        2.743638038635254,
+        2.0887835025787354
+      ],
+      "valid_fraction": 0.9473943148688047
+    }
+  },
+  "good/0659.JPG": {
+    "score": 0.49899473786354065,
+    "seconds": 0.0854574999975739,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9235428887001141,
+      "translation_xy": [
+        2.005274534225464,
+        0.7926514148712158
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0674.JPG": {
+    "score": 0.4969906210899353,
+    "seconds": 0.08900089999951888,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9392254537150566,
+      "translation_xy": [
+        1.2922766208648682,
+        -0.013815819285809994
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0684.JPG": {
+    "score": 0.49726274609565735,
+    "seconds": 0.09007790000759996,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.927264141895676,
+      "translation_xy": [
+        3.5124080181121826,
+        -0.6326625347137451
+      ],
+      "valid_fraction": 0.9475765306122449
+    }
+  },
+  "good/0685.JPG": {
+    "score": 0.5004972219467163,
+    "seconds": 0.13922890000685584,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9202865843932526,
+      "translation_xy": [
+        4.392519950866699,
+        3.6724414825439453
+      ],
+      "valid_fraction": 0.9410714285714286
+    }
+  },
+  "good/0688.JPG": {
+    "score": 0.4983934462070465,
+    "seconds": 0.0962433999957284,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9402376199742479,
+      "translation_xy": [
+        1.1516103744506836,
+        0.22532106935977936
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0690.JPG": {
+    "score": 0.49817895889282227,
+    "seconds": 0.08303980001073796,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9388895903009349,
+      "translation_xy": [
+        1.0558496713638306,
+        0.8135379552841187
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0694.JPG": {
+    "score": 0.4973093867301941,
+    "seconds": 0.09781190000649076,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9356284256720567,
+      "translation_xy": [
+        2.4309592247009277,
+        -0.4509490728378296
+      ],
+      "valid_fraction": 0.9537354227405248
+    }
+  },
+  "good/0705.JPG": {
+    "score": 0.495673805475235,
+    "seconds": 0.14894459999050014,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.947466558220772,
+      "translation_xy": [
+        2.752336263656616,
+        2.1553263664245605
+      ],
+      "valid_fraction": 0.9473943148688047
+    }
+  },
+  "good/0725.JPG": {
+    "score": 0.5008084177970886,
+    "seconds": 0.1273980000114534,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9070846313334433,
+      "translation_xy": [
+        1.8969920873641968,
+        2.6189374923706055
+      ],
+      "valid_fraction": 0.9472029883381924
+    }
+  },
+  "good/0730.JPG": {
+    "score": 0.49349772930145264,
+    "seconds": 0.11022289999527857,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9451232354450715,
+      "translation_xy": [
+        1.5828847885131836,
+        3.4004967212677
+      ],
+      "valid_fraction": 0.9472029883381924
+    }
+  },
+  "good/0735.JPG": {
+    "score": 0.4979247450828552,
+    "seconds": 0.10621919999539386,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9371754344237259,
+      "translation_xy": [
+        1.1477952003479004,
+        -0.2644842565059662
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0739.JPG": {
+    "score": 0.49685096740722656,
+    "seconds": 0.12053590000141412,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9496263069713182,
+      "translation_xy": [
+        1.9136643409729004,
+        1.9087176322937012
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0751.JPG": {
+    "score": 0.5020045042037964,
+    "seconds": 0.10979390000284184,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9095133639513175,
+      "translation_xy": [
+        1.0921597480773926,
+        -2.7202789783477783
+      ],
+      "valid_fraction": 0.949184584548105
+    }
+  },
+  "good/0755.JPG": {
+    "score": 0.49291446805000305,
+    "seconds": 0.10073510000074748,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9513112550886446,
+      "translation_xy": [
+        2.2518625259399414,
+        -0.4094049036502838
+      ],
+      "valid_fraction": 0.9537354227405248
+    }
+  },
+  "good/0764.JPG": {
+    "score": 0.49951428174972534,
+    "seconds": 0.11428860000160057,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9241583915977968,
+      "translation_xy": [
+        2.3852789402008057,
+        2.101250410079956
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0768.JPG": {
+    "score": 0.5010682940483093,
+    "seconds": 0.10487100000318605,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9050009229889047,
+      "translation_xy": [
+        1.0438586473464966,
+        -1.9128555059432983
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0779.JPG": {
+    "score": 0.4950978457927704,
+    "seconds": 0.10374459999729879,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9592390136721379,
+      "translation_xy": [
+        1.4843534231185913,
+        4.02658748626709
+      ],
+      "valid_fraction": 0.9470025510204082
+    }
+  },
+  "good/0784.JPG": {
+    "score": 0.46498459577560425,
+    "seconds": 0.09072419999574777,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9800674641058075,
+      "translation_xy": [
+        2.4592831134796143,
+        0.9639585614204407
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0790.JPG": {
+    "score": 0.49408066272735596,
+    "seconds": 0.10257139999885112,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9450990643746332,
+      "translation_xy": [
+        0.7763050198554993,
+        -2.858896255493164
+      ],
+      "valid_fraction": 0.949184584548105
+    }
+  },
+  "good/0796.JPG": {
+    "score": 0.4946204423904419,
+    "seconds": 0.11320010000781622,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9419811204308949,
+      "translation_xy": [
+        1.6653482913970947,
+        4.405374526977539
+      ],
+      "valid_fraction": 0.9450255102040817
+    }
+  },
+  "good/0797.JPG": {
+    "score": 0.49971091747283936,
+    "seconds": 0.08756599998741876,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9198807255041945,
+      "translation_xy": [
+        -2.3466548919677734,
+        -0.9903881549835205
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0800.JPG": {
+    "score": 0.49055615067481995,
+    "seconds": 0.08951499999966472,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9689688537350573,
+      "translation_xy": [
+        -0.5470758080482483,
+        1.6276733875274658
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0804.JPG": {
+    "score": 0.49564751982688904,
+    "seconds": 0.08154169999761507,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9523673474372505,
+      "translation_xy": [
+        0.27436354756355286,
+        -0.0589718222618103
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0811.JPG": {
+    "score": 0.4978722035884857,
+    "seconds": 0.10216300000320189,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9305285834116831,
+      "translation_xy": [
+        1.8904414176940918,
+        1.5392411947250366
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0844.JPG": {
+    "score": 0.501773476600647,
+    "seconds": 0.13225760000932496,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9175842811470042,
+      "translation_xy": [
+        4.078266143798828,
+        0.6709408164024353
+      ],
+      "valid_fraction": 0.9475765306122449
+    }
+  },
+  "good/0869.JPG": {
+    "score": 0.4994892477989197,
+    "seconds": 0.09862550000252668,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9191877712890009,
+      "translation_xy": [
+        1.620998501777649,
+        -1.7162275314331055
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0871.JPG": {
+    "score": 0.5006977915763855,
+    "seconds": 0.08063890000630636,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9109630601947692,
+      "translation_xy": [
+        1.0521278381347656,
+        -0.28037136793136597
+      ],
+      "valid_fraction": 0.9557306851311953
+    }
+  },
+  "good/0892.JPG": {
+    "score": 0.4992438852787018,
+    "seconds": 0.10494489999837242,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9357001898528386,
+      "translation_xy": [
+        1.3696379661560059,
+        5.609471797943115
+      ],
+      "valid_fraction": 0.9426384839650146
+    }
+  },
+  "good/0900.JPG": {
+    "score": 0.4789648652076721,
+    "seconds": 0.0793887000036193,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9783134699254963,
+      "translation_xy": [
+        1.2740464210510254,
+        1.5853722095489502
+      ],
+      "valid_fraction": 0.9513666180758017
+    }
+  },
+  "good/0920.JPG": {
+    "score": 0.4939473271369934,
+    "seconds": 0.09009310000692494,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9529876346862363,
+      "translation_xy": [
+        1.5993354320526123,
+        0.8338680863380432
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0923.JPG": {
+    "score": 0.4783008396625519,
+    "seconds": 0.08589930000016466,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9771956129098676,
+      "translation_xy": [
+        0.17692410945892334,
+        -3.043903112411499
+      ],
+      "valid_fraction": 0.9511661807580175
+    }
+  },
+  "good/0935.JPG": {
+    "score": 0.49441584944725037,
+    "seconds": 0.10190969999530353,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9483236952041716,
+      "translation_xy": [
+        -0.11384658515453339,
+        1.272351861000061
+      ],
+      "valid_fraction": 0.9555393586005831
+    }
+  },
+  "good/0952.JPG": {
+    "score": 0.48013240098953247,
+    "seconds": 0.08843479999632109,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.977387066091333,
+      "translation_xy": [
+        0.8114950656890869,
+        0.9736540913581848
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0953.JPG": {
+    "score": 0.48852404952049255,
+    "seconds": 0.08378110000921879,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9778559671984308,
+      "translation_xy": [
+        1.986550211906433,
+        -2.165567398071289
+      ],
+      "valid_fraction": 0.9493804664723032
+    }
+  },
+  "good/0964.JPG": {
+    "score": 0.49329596757888794,
+    "seconds": 0.09274910000385717,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9597325842393915,
+      "translation_xy": [
+        1.3572371006011963,
+        -1.2213637828826904
+      ],
+      "valid_fraction": 0.9535486516034986
+    }
+  },
+  "good/0967.JPG": {
+    "score": 0.4833637475967407,
+    "seconds": 0.08354229999531526,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9739957773043563,
+      "translation_xy": [
+        -0.4903663396835327,
+        -0.3420521318912506
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0974.JPG": {
+    "score": 0.4883486032485962,
+    "seconds": 0.07631839999521617,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9791227674587714,
+      "translation_xy": [
+        0.4304961860179901,
+        -0.06812659651041031
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0985.JPG": {
+    "score": 0.4946727156639099,
+    "seconds": 0.0866803999961121,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9608486007926333,
+      "translation_xy": [
+        -0.16155043244361877,
+        0.25866007804870605
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  },
+  "good/0994.JPG": {
+    "score": 0.4890964925289154,
+    "seconds": 0.09951909999654163,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9661073763406255,
+      "translation_xy": [
+        1.5282154083251953,
+        1.1501473188400269
+      ],
+      "valid_fraction": 0.951557944606414
+    }
+  },
+  "good/0996.JPG": {
+    "score": 0.4980800151824951,
+    "seconds": 0.08389270000043325,
+    "alignment": {
+      "status": "aligned",
+      "correlation": 0.9528919238633539,
+      "translation_xy": [
+        0.040165744721889496,
+        -0.15435637533664703
+      ],
+      "valid_fraction": 0.9577259475218659
+    }
+  }
+}

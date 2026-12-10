@@ -1,0 +1,60 @@
+{
+  "complete": true,
+  "expected_records": 216,
+  "unique_records": 216,
+  "clean_control_records": 72,
+  "perturbed_records": 144,
+  "failure_count": 0,
+  "failed_attempts": [],
+  "failure_count_definition": "recorded experiment exceptions; external infrastructure interruptions reported separately",
+  "infrastructure_interruption_count": 1,
+  "interrupted_attempts": [
+    {
+      "started_utc": "2026-11-25T11:58:04.951153+00:00",
+      "available_ram_gib": 26.705448150634766,
+      "interrupted_utc": "2026-11-25T12:05:22.739269+00:00",
+      "interruption_reason": "Exec-server transport recovery terminated the process externally; no experiment exception observed"
+    }
+  ],
+  "plan_sha256": "8e38fba84ce4b0538e5ca24aca81191faa313a9060d00a0f7d28170a2f4dbc1b",
+  "source_checks_passed": true,
+  "source_checks": {
+    "extensions/template_mechanism.py": true,
+    "template.py": true,
+    "metrics.py": true,
+    "extensions/baselines.py": true,
+    "extensions/robustness.py": true
+  },
+  "input_checks_passed": true,
+  "input_checks": {
+    "candle": true,
+    "capsules": true,
+    "cashew": true,
+    "chewinggum": true,
+    "fryum": true,
+    "pipe_fryum": true
+  },
+  "exact_clean_parity_groups": 72,
+  "threshold_checks_passed": true,
+  "normal_test_images_unique": 360,
+  "normal_test_counts": {
+    "candle": 100,
+    "capsules": 60,
+    "cashew": 50,
+    "chewinggum": 50,
+    "fryum": 50,
+    "pipe_fryum": 50
+  },
+  "normal_query_scores": 12960,
+  "missing_records": [],
+  "issues": [],
+  "post_hoc_design": "post-hoc mechanism follow-up chosen after clean results; all perturbation settings fixed before this run",
+  "not_assessed": [
+    "false negatives",
+    "defect localization",
+    "AUROC/AP",
+    "real production-domain transfer"
+  ],
+  "audit_source_sha256": "1e975a19ddb6e08a26aef81b5fe0a859226d469f0bba6d76dafdd3c4036c89ed",
+  "audited_utc": "2026-11-25T12:38:37.324846+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "configuration": {
+    "version": 1,
+    "method": "cutpaste_logistic_head",
+    "seed": 1,
+    "reference_paths": [
+      {
+        "name": "capsules/train/good/034.JPG",
+        "sha256": "46e7e293445ac174a50a7d3469eeef8f698ac890eb74f6f5c0dfb0553d1f96ca"
+      },
+      {
+        "name": "capsules/train/good/035.JPG",
+        "sha256": "9e220fcbf77c112459a63d72aab554a329d75f382c1268a88a903fec99144797"
+      },
+      {
+        "name": "capsules/train/good/036.JPG",
+        "sha256": "22c90b378b38b892369b68b106e141bb71348b5ea4d6b50c8bc5c308461f4ec1"
+      },
+      {
+        "name": "capsules/train/good/037.JPG",
+        "sha256": "d36b37c31e58b9a7eb0587f4ff59a121179cd5ad43aeb4441ea83201ebbdb86f"
+      },
+      {
+        "name": "capsules/train/good/038.JPG",
+        "sha256": "6f9622bf0e1a89d275374355c1ab3122636f1036b0e105cfe08826f4366de4e6"
+      },
+      {
+        "name": "capsules/train/good/039.JPG",
+        "sha256": "09307d430dc87fd3ba4c1f9c03ac68e0b09c4e73d9a887ad0d35e1bd7ff5da0b"
+      },
+      {
+        "name": "capsules/train/good/040.JPG",
+        "sha256": "9463371dfc47bf02a4dd9aae3266d42713a9069b9a3554b313cdfa2e8c3a8512"
+      },
+      {
+        "name": "capsules/train/good/041.JPG",
+        "sha256": "2efb53b49e516ecd8a949bca09b2f2c5c067fcc2f9c5129173570e7806978c90"
+      }
+    ],
+    "reference_count": 8,
+    "extra_normal_images": 0,
+    "synthetic_per_reference": 16,
+    "patches_per_class_per_image": 128,
+    "feature_signature": "aae61741d0b6f363f46247314f8df80f2ffbb82218fe8861c82017f0560266ed",
+    "resolution_short_edge": 448,
+    "generator": "CutPaste-inspired area[.02,.12], aspect[.5,2], gain[.75,1.25], RGBoffset[-25,25]",
+    "positive_patch_rule": "synthetic mask occupancy >=0.5",
+    "negative_patch_rule": "synthetic mask occupancy ==0",
+    "classifier": "L2-normalize; StandardScaler; balanced LogisticRegression C=1 max_iter=300",
+    "backbone_training": false,
+    "test_label_use": false,
+    "score": "top1percent synthetic-class probabilities; not real-defect calibration"
+  },
+  "resources": {
+    "training_seconds_including_frozen_features": 6.196610399987549,
+    "reference_count": 8,
+    "extra_normal_images": 0,
+    "synthetic_images": 128,
+    "positive_training_patches": 12648,
+    "negative_training_patches": 17408,
+    "synthetic_images_without_positive_patches": 0,
+    "classifier_iterations": [
+      208
+    ],
+    "classifier_converged": true,
+    "head_parameter_count": 385,
+    "backbone_frozen": true,
+    "score_is_real_defect_probability": false
+  }
+}

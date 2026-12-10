@@ -1,0 +1,6 @@
+# Expanded measured runtime is documented in requirements-expanded-lock.txt.
+-r requirements-expanded-lock.txt
+# Added for process-memory accounting and safe workload guards.
+psutil==7.0.0
+# Used for report page-count/content validation.
+pypdf==6.8.0

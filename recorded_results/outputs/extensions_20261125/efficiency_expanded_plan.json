@@ -1,0 +1,51 @@
+{
+  "categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "pipe_fryum"
+  ],
+  "shots": [
+    8
+  ],
+  "seed": 0,
+  "methods": [
+    "anomalydino",
+    "balanced_r10",
+    "balanced_memory",
+    "balanced_r50",
+    "dino_multilayer",
+    "dino_foreground",
+    "dino_multilayer_balanced25"
+  ],
+  "rounds": 3,
+  "discarded_warmup_rounds": 1,
+  "query_images": "20 held-out normal training files per category",
+  "method_order": "seeded interleaving with seed20261125",
+  "inference_includes": "image read,preprocess,fresh frozen feature extraction,PCA mask,exact CPU FAISS,score aggregation",
+  "inference_excludes": "model initialization,bank construction,native raster rendering,metric evaluation,file writes",
+  "fresh_bank_construction": true,
+  "cpu_threads": 4,
+  "opencv_threads": 4,
+  "single_backbone_shared": true,
+  "single_layer_extracts_only_block11": true,
+  "multi_layer_extracts_blocks": [
+    5,
+    11
+  ],
+  "source_hashes": {
+    "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "memory_selection.py": "71375a537161757cbe7944db840b5f7a7d768dbac15ee727ac11eeddc9977b52",
+    "third_party/AnomalyDINO/src/backbones.py": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+    "third_party/AnomalyDINO/src/utils.py": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+    "extensions/benchmark_expanded.py": "44b9c88522381f57b0205e55f6f6932ac1bc5b1f3d2ef6de9f334f5d378fcf39"
+  },
+  "cpu_rss_note": "Diagnostic process RSS includes simultaneously resident comparison banks; not isolated per-method peak RAM",
+  "interrupted_attempt_policy": "Archive an interrupted partial within the checked output directory; restart all builds, warmup and measured rounds; never mix sessions",
+  "gpu_peak_scope": "Maximum allocated CUDA memory in measured query rounds only; warmup and build peaks retained separately",
+  "quiet_guard": "Reject other Project2 Python processes before initialization and each category; exclude own launcher ancestor chain",
+  "manifest_sha256": "993ace29a5fc852ab963d38e41df51bd2583b653d1c3cd82a67249b507e72a3b",
+  "selection": "all method settings fixed; no accuracy selection from this timing experiment"
+}

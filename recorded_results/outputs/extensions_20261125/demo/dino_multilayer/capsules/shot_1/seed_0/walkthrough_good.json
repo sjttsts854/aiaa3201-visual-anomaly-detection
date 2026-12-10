@@ -1,0 +1,34 @@
+{
+  "score": 0.21541417439778646,
+  "threshold": 0.22014136652151745,
+  "binary_decision": "OK",
+  "normalized_margin": 0.5384695396298226,
+  "margin_band": 0.25,
+  "score_is_probability": false,
+  "confidence_is_probability": false,
+  "selective_decision": "OK",
+  "decision": "OK",
+  "category": "capsules",
+  "method": "dino_multilayer",
+  "shot": 1,
+  "seed": 0,
+  "references": [
+    "023.JPG"
+  ],
+  "training_regime": "1 normal reference images",
+  "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+  "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "feature_cache_enabled": false,
+  "heatmap_limits": [
+    0.0,
+    0.35968685150146484
+  ],
+  "inference_seconds": 0.10780650000378955,
+  "source_image_sha256": "f5bbabfeef8e263ea8bbb99fef0c3cd9837558022b493f8b7eb4bd28c455123f",
+  "formal_batch_threshold": 0.22014136652151745,
+  "formal_batch_metrics_are_distinct_from_interactive_policy": true,
+  "ground_truth": "good",
+  "source_image": "data/VisA_extended/1cls/capsules/test/good/011.JPG",
+  "case_selection": "first sorted test image of this label; fixed before viewing its outcome",
+  "source": "fresh interactive-policy prediction with separately recomputed normal calibration"
+}

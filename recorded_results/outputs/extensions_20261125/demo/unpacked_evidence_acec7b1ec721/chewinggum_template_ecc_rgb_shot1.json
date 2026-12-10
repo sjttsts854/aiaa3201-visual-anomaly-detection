@@ -1,0 +1,60 @@
+{
+  "category": "chewinggum",
+  "method": "template_ecc_rgb",
+  "shot": 1,
+  "seed": 0,
+  "device": "cpu",
+  "source_image": "examples/chewinggum/bad.JPG",
+  "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+  "result": {
+    "score": 0.30808261036872864,
+    "threshold": 0.4215370774269107,
+    "binary_decision": "OK",
+    "normalized_margin": 1.6356451963988483,
+    "margin_band": 0.25,
+    "score_is_probability": false,
+    "confidence_is_probability": false,
+    "selective_decision": "OK",
+    "decision": "OK",
+    "category": "chewinggum",
+    "method": "template_ecc_rgb",
+    "shot": 1,
+    "seed": 0,
+    "references": [
+      "023.JPG"
+    ],
+    "training_regime": "1 normal reference images",
+    "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+    "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "feature_cache_enabled": false,
+    "heatmap_limits": [
+      0.0,
+      0.9307942986488342
+    ],
+    "inference_seconds": 0.0861321999982465,
+    "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+    "formal_batch_threshold": 0.4215370774269107,
+    "formal_batch_metrics_are_distinct_from_interactive_policy": true
+  },
+  "native_image_shape": [
+    1118,
+    1342,
+    3
+  ],
+  "raw_map_shape": [
+    448,
+    532
+  ],
+  "native_map_shape": [
+    1118,
+    1342
+  ],
+  "arrays_path": "validation_actual_outputs/chewinggum_template_ecc_rgb_shot1.npz",
+  "arrays_sha256": "20c0c5cd0252e346a976a99fb7593fd26b2de56ee7d58e812bffc9e364c1f556",
+  "feature_cache_enabled": false,
+  "bundled_reference_paths": [
+    "data/VisA_extended/1cls/chewinggum/train/good/023.JPG"
+  ],
+  "bundled_checkpoint_dir": null,
+  "calibration_sha256": "98c7965f8eb4c71d58f52de332e9bcc50a63d25f8748247db47b2c9ec99844b3"
+}

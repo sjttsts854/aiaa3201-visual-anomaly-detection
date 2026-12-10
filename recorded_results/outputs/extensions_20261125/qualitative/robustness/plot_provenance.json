@@ -1,0 +1,298 @@
+{
+  "source_summary": "outputs\\extensions_20261125\\runs_robustness\\summary.json",
+  "source_summary_sha256": "c7abea936db95af03cdbcaa820b1710e155c36c18b359f921c2f5562d997c8ec",
+  "plot_code_sha256": "9955748cb3c1421796531809e27da20bdd69fc71bfd602d35f69ab7d14f05af7",
+  "paired_changes": [
+    {
+      "condition": "brightness_s1",
+      "method": "anomalydino",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        0.007777777777762118,
+        -0.02333333333331966,
+        -0.11111111111112848
+      ],
+      "mean_change_percentage_points": -0.04222222222222868,
+      "std_ddof0_percentage_points": 0.050340405030167075
+    },
+    {
+      "condition": "noise_s1",
+      "method": "anomalydino",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        0.21444444444442823,
+        0.06222222222221907,
+        0.1972222222222153
+      ],
+      "mean_change_percentage_points": 0.1579629629629542,
+      "std_ddof0_percentage_points": 0.06806305073364606
+    },
+    {
+      "condition": "blur_s1",
+      "method": "anomalydino",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        0.21222222222221365,
+        0.16277777777777835,
+        0.03333333333331856
+      ],
+      "mean_change_percentage_points": 0.13611111111110352,
+      "std_ddof0_percentage_points": 0.07542608733194603
+    },
+    {
+      "condition": "rotation_s1",
+      "method": "anomalydino",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        -2.7972222222222287,
+        -2.606666666666657,
+        -2.4705555555555647
+      ],
+      "mean_change_percentage_points": -2.624814814814817,
+      "std_ddof0_percentage_points": 0.13397709813915462
+    },
+    {
+      "condition": "brightness_s1",
+      "method": "balanced_memory",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        0.04444444444443585,
+        -0.11388888888888005,
+        -0.0983333333333336
+      ],
+      "mean_change_percentage_points": -0.055925925925925934,
+      "std_ddof0_percentage_points": 0.07125612143702988
+    },
+    {
+      "condition": "noise_s1",
+      "method": "balanced_memory",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        0.12166666666666437,
+        -0.02888888888890051,
+        0.24166666666667336
+      ],
+      "mean_change_percentage_points": 0.11148148148147907,
+      "std_ddof0_percentage_points": 0.11068839342478111
+    },
+    {
+      "condition": "blur_s1",
+      "method": "balanced_memory",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        0.08444444444443144,
+        0.1383333333333403,
+        0.06277777777776716
+      ],
+      "mean_change_percentage_points": 0.09518518518517964,
+      "std_ddof0_percentage_points": 0.031766681996213166
+    },
+    {
+      "condition": "rotation_s1",
+      "method": "balanced_memory",
+      "metric": "image_auroc",
+      "seed_paired_changes_percentage_points": [
+        -3.3666666666666845,
+        -3.3849999999999825,
+        -2.74388888888889
+      ],
+      "mean_change_percentage_points": -3.1651851851851855,
+      "std_ddof0_percentage_points": 0.2979954750579383
+    },
+    {
+      "condition": "brightness_s1",
+      "method": "anomalydino",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        -1.2777777777777777,
+        0.4999999999999949,
+        0.6666666666666682
+      ],
+      "mean_change_percentage_points": -0.0370370370370382,
+      "std_ddof0_percentage_points": 0.8799706941123492
+    },
+    {
+      "condition": "noise_s1",
+      "method": "anomalydino",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        -3.5555555555555562,
+        -1.2777777777777777,
+        -1.8888888888888886
+      ],
+      "mean_change_percentage_points": -2.240740740740741,
+      "std_ddof0_percentage_points": 0.9626067717308913
+    },
+    {
+      "condition": "blur_s1",
+      "method": "anomalydino",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        0.05555555555555591,
+        -0.22222222222222365,
+        0.7222222222222241
+      ],
+      "mean_change_percentage_points": 0.18518518518518545,
+      "std_ddof0_percentage_points": 0.3963136029450512
+    },
+    {
+      "condition": "rotation_s1",
+      "method": "anomalydino",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        19.166666666666664,
+        30.166666666666664,
+        23.61111111111111
+      ],
+      "mean_change_percentage_points": 24.314814814814813,
+      "std_ddof0_percentage_points": 4.518214926048762
+    },
+    {
+      "condition": "brightness_s1",
+      "method": "balanced_memory",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        -0.33333333333333826,
+        1.1111111111111098,
+        0.6111111111111109
+      ],
+      "mean_change_percentage_points": 0.46296296296296086,
+      "std_ddof0_percentage_points": 0.5989245047702324
+    },
+    {
+      "condition": "noise_s1",
+      "method": "balanced_memory",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        -4.833333333333337,
+        -2.38888888888889,
+        -0.8333333333333346
+      ],
+      "mean_change_percentage_points": -2.685185185185187,
+      "std_ddof0_percentage_points": 1.6463785756216949
+    },
+    {
+      "condition": "blur_s1",
+      "method": "balanced_memory",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        -0.27777777777778234,
+        -0.7777777777777772,
+        1.611111111111109
+      ],
+      "mean_change_percentage_points": 0.18518518518518312,
+      "std_ddof0_percentage_points": 1.0287366231356403
+    },
+    {
+      "condition": "rotation_s1",
+      "method": "balanced_memory",
+      "metric": "fpr",
+      "seed_paired_changes_percentage_points": [
+        28.16666666666667,
+        38.722222222222214,
+        30.388888888888886
+      ],
+      "mean_change_percentage_points": 32.425925925925924,
+      "std_ddof0_percentage_points": 4.543645980142698
+    },
+    {
+      "condition": "brightness_s1",
+      "method": "anomalydino",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -0.49999999999999906,
+        0.8333333333333338,
+        0.5000000000000004
+      ],
+      "mean_change_percentage_points": 0.2777777777777784,
+      "std_ddof0_percentage_points": 0.5665577237325314
+    },
+    {
+      "condition": "noise_s1",
+      "method": "anomalydino",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -0.6666666666666667,
+        1.5000000000000007,
+        0.3333333333333327
+      ],
+      "mean_change_percentage_points": 0.38888888888888884,
+      "std_ddof0_percentage_points": 0.885409858361624
+    },
+    {
+      "condition": "blur_s1",
+      "method": "anomalydino",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -0.3333333333333313,
+        0.3333333333333348,
+        -0.16666666666666774
+      ],
+      "mean_change_percentage_points": -0.05555555555555475,
+      "std_ddof0_percentage_points": 0.283278861866266
+    },
+    {
+      "condition": "rotation_s1",
+      "method": "anomalydino",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -1.3333333333333308,
+        0.33333333333333337,
+        0.8333333333333317
+      ],
+      "mean_change_percentage_points": -0.05555555555555525,
+      "std_ddof0_percentage_points": 0.9262962222518353
+    },
+    {
+      "condition": "brightness_s1",
+      "method": "balanced_memory",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -0.33333333333332993,
+        0.3333333333333327,
+        -0.3333333333333327
+      ],
+      "mean_change_percentage_points": -0.11111111111110998,
+      "std_ddof0_percentage_points": 0.3142696805273532
+    },
+    {
+      "condition": "noise_s1",
+      "method": "balanced_memory",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        0.8333333333333331,
+        1.6666666666666663,
+        0.5000000000000004
+      ],
+      "mean_change_percentage_points": 1.0,
+      "std_ddof0_percentage_points": 0.4906533814626579
+    },
+    {
+      "condition": "blur_s1",
+      "method": "balanced_memory",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -0.8333333333333331,
+        0.16666666666666635,
+        1.3877787807814457e-15
+      ],
+      "mean_change_percentage_points": -0.2222222222222218,
+      "std_ddof0_percentage_points": 0.43744488188954517
+    },
+    {
+      "condition": "rotation_s1",
+      "method": "balanced_memory",
+      "metric": "fnr",
+      "seed_paired_changes_percentage_points": [
+        -1.9999999999999991,
+        -0.5000000000000004,
+        0.0
+      ],
+      "mean_change_percentage_points": -0.8333333333333331,
+      "std_ddof0_percentage_points": 0.849836585598797
+    }
+  ],
+  "thresholds": "Unchanged category/method/seed clean normal-calibration thresholds",
+  "aggregation": "Equal six-category macro per seed; primary mean and population SD across seeds 0/1/2; sensitivity uses seed 0 only",
+  "causal_limits": "Synthetic corruptions, observational method comparisons; no tuning or selection with these test outcomes"
+}

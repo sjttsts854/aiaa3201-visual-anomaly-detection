@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "all600required-category defectmasks, both prespecified rotations; no predictive model run",
+  "conditions": {
+    "rotation_s1": {
+      "defective_images_checked": 600,
+      "defects_fully_lost": [],
+      "minimum_area_ratio": 0.6145833333333334,
+      "maximum_area_ratio": 0.7777777777777778,
+      "mean_area_ratio": 0.6935798412924852
+    },
+    "rotation_s2": {
+      "defective_images_checked": 600,
+      "defects_fully_lost": [],
+      "minimum_area_ratio": 0.6095238095238096,
+      "maximum_area_ratio": 0.7727272727272727,
+      "mean_area_ratio": 0.6931350062219074
+    }
+  },
+  "seconds": 16.806447982788086
+}

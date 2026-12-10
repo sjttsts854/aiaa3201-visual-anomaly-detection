@@ -1,0 +1,25 @@
+{
+  "method": "template",
+  "categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "pipe_fryum"
+  ],
+  "shots": [
+    8
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "expected_runs": 18,
+  "purpose": "Fair native AP/AUPRO comparison against original RGB baseline",
+  "recovery": "Unchanged deterministic TemplateDifference; exact score checks plus every original map SHA256 verified",
+  "scratch": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\recovered_template_scratch",
+  "storage": "Only one configuration of temporary raw maps retained at a time; removed on successful evaluation",
+  "limits": "1/2/4-shot native AP/AUPRO not added by this scoped supplement"
+}

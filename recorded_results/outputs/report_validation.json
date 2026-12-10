@@ -1,0 +1,17 @@
+{
+  "status": "final",
+  "path": "<PROJECT_ROOT>\\output\\pdf\\project2_report.pdf",
+  "body_pages": 7,
+  "reference_pages": 1,
+  "total_pages": 8,
+  "sha256": "278a5d7a431b3c6549478d93951f8fdc5df85e7979df7113b18ab8158c01f272",
+  "source_sha256": "424b5a31fdb9b23d054652af9a3622f2f146a1fa3b5a5c330fc7392cc615aab9",
+  "scope": "360 full matched runs plus 192 interleaved timing blocks",
+  "visual_review": "All pages rendered and inspected; quantitative tables, pipeline, paired-difference figure and five-case diagnosis with native-region insets checked. No clipping or overlap. Final pipeline caption explicitly limits shared query scoring to DINO variants.",
+  "latex_checks": "No overfull boxes or undefined references",
+  "cited_sources": 14,
+  "required_papers_cited": 10,
+  "author_fields": "left blank per user request",
+  "public_repository_url": "left blank per user request",
+  "publication": "not published or submitted"
+}

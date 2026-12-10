@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "status": "premeasurement amendment; CPU preflight passed; timing not started",
+  "recorded_utc": "2026-11-25T12:52:08.485223+00:00",
+  "reason": "Align OpenCV CPU budget with DINO timing before any formal timing; retain all frozen model and formal evaluation settings.",
+  "opencv_threads_before": 1,
+  "opencv_threads_after": 4,
+  "blas_torch_threads": 4,
+  "feature_export_disclosure": {
+    "exported_layers": [
+      5,
+      11
+    ],
+    "consumed_layer": 11,
+    "identity_changed": false,
+    "note": "Block-5 export/copy overhead is included because actual frozen C/demo extraction exports both layers."
+  },
+  "memory_unit": "MiB = bytes / 2**20; legacy *_mb keys retained",
+  "parity": {
+    "formal_atol": 0.0001,
+    "formal_rtol": 0.00001,
+    "repeat_atol": 0.000001,
+    "repeat_rtol": 0.000001,
+    "unchanged": true,
+    "failure_handling": "Write unique durable parity-failure record and stop; do not loosen tolerances."
+  },
+  "source_before": {
+    "extensions/benchmark_baselines.py": "06d01de0ec5aeba3a2e3ae3f67f38674ebc24eaa77cafaa84a00242f54d0aa2c",
+    "extensions/baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+    "extensions/synthetic_logits.py": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847",
+    "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24",
+    "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8"
+  },
+  "source_after": {
+    "extensions/benchmark_baselines.py": "e777e5b56a54680f8f29ef8f68e130ec03b98388237036353bf9934dbe8df097",
+    "extensions/baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+    "extensions/synthetic_logits.py": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847",
+    "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24",
+    "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8"
+  },
+  "frozen_model_sources_preserved": true,
+  "formal_result_writes_performed": false,
+  "measurement_artifacts_absent_before_and_after": true,
+  "cpu_preflight": {
+    "status": "passed",
+    "opencv_setters_checked": 3,
+    "opencv_runtime_threads": 4,
+    "plan_fields": {
+      "opencv_threads": 4,
+      "blas_torch_threads": 4,
+      "cutpaste_exported_layers": [
+        5,
+        11
+      ],
+      "cutpaste_consumed_layer": 11,
+      "memory_unit": "MiB (bytes divided by2**20); legacy *_mb field names are retained"
+    },
+    "parity_tolerances_unchanged": true,
+    "timing_executed": false,
+    "gpu_executed": false
+  }
+}

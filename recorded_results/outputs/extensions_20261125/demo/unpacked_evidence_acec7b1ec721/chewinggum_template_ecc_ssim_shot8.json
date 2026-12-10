@@ -1,0 +1,74 @@
+{
+  "category": "chewinggum",
+  "method": "template_ecc_ssim",
+  "shot": 8,
+  "seed": 0,
+  "device": "cpu",
+  "source_image": "examples/chewinggum/bad.JPG",
+  "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+  "result": {
+    "score": 0.6745652556419373,
+    "threshold": 0.6862007021903992,
+    "binary_decision": "OK",
+    "normalized_margin": 1.546950047745277,
+    "margin_band": 0.25,
+    "score_is_probability": false,
+    "confidence_is_probability": false,
+    "selective_decision": "OK",
+    "decision": "OK",
+    "category": "chewinggum",
+    "method": "template_ecc_ssim",
+    "shot": 8,
+    "seed": 0,
+    "references": [
+      "023.JPG",
+      "024.JPG",
+      "025.JPG",
+      "026.JPG",
+      "027.JPG",
+      "028.JPG",
+      "029.JPG",
+      "030.JPG"
+    ],
+    "training_regime": "8 normal reference images",
+    "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+    "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "feature_cache_enabled": false,
+    "heatmap_limits": [
+      0.0,
+      0.8281229734420776
+    ],
+    "inference_seconds": 0.10081709999940358,
+    "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+    "formal_batch_threshold": 0.6862007021903992,
+    "formal_batch_metrics_are_distinct_from_interactive_policy": true
+  },
+  "native_image_shape": [
+    1118,
+    1342,
+    3
+  ],
+  "raw_map_shape": [
+    448,
+    532
+  ],
+  "native_map_shape": [
+    1118,
+    1342
+  ],
+  "arrays_path": "validation_actual_outputs/chewinggum_template_ecc_ssim_shot8.npz",
+  "arrays_sha256": "8035e7073079e18da820af49d506fe7855a7d56fca972b68f8c5d4028d94e642",
+  "feature_cache_enabled": false,
+  "bundled_reference_paths": [
+    "data/VisA_extended/1cls/chewinggum/train/good/023.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/024.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/025.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/026.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/027.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/028.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/029.JPG",
+    "data/VisA_extended/1cls/chewinggum/train/good/030.JPG"
+  ],
+  "bundled_checkpoint_dir": null,
+  "calibration_sha256": "69a4808506bd91f473d24e6c01b40a5b3b67a8e834e6fb1e8b25cc002cfcdd6f"
+}

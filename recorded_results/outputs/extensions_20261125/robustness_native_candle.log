@@ -1,0 +1,16 @@
+{"category": "candle", "condition": "blur_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9353999999999999, "pixel_auroc_native": 0.9787656811887274, "complete": true}
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 0, "image_auroc": 0.8945000000000002, "pixel_auroc_native": 0.9890157939512965, "complete": true}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 0, "image_auroc": 0.8916, "pixel_auroc_native": 0.9879774086030185, "complete": true}
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 1, "image_auroc": 0.9389000000000001, "pixel_auroc_native": 0.988675557068849, "complete": true}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 1, "image_auroc": 0.9378, "pixel_auroc_native": 0.9882028240874213, "complete": true}
+{"category": "candle", "condition": "rotation_s1", "method": "anomalydino", "seed": 2, "image_auroc": 0.9302, "pixel_auroc_native": 0.9880866550677568, "complete": true}
+{"category": "candle", "condition": "rotation_s1", "method": "balanced_memory", "seed": 2, "image_auroc": 0.9249999999999999, "pixel_auroc_native": 0.9877951141993, "complete": true}
+{"category": "candle", "condition": "brightness_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.8671, "pixel_auroc_native": 0.984022846958118, "complete": true}
+{"category": "candle", "condition": "brightness_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.8653, "pixel_auroc_native": 0.9823822231001781, "complete": true}
+{"category": "candle", "condition": "noise_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9286000000000001, "pixel_auroc_native": 0.9806081861395797, "complete": true}
+{"category": "candle", "condition": "noise_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.927, "pixel_auroc_native": 0.9789349963050438, "complete": true}
+{"category": "candle", "condition": "blur_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9455000000000001, "pixel_auroc_native": 0.9865650972722206, "complete": true}
+{"category": "candle", "condition": "blur_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9446, "pixel_auroc_native": 0.9849762621312192, "complete": true}
+{"category": "candle", "condition": "rotation_s2", "method": "anomalydino", "seed": 0, "image_auroc": 0.9123, "pixel_auroc_native": 0.9915490645727104, "complete": true}
+{"category": "candle", "condition": "rotation_s2", "method": "balanced_memory", "seed": 0, "image_auroc": 0.9121, "pixel_auroc_native": 0.9909773633101981, "complete": true}
+{"complete": false, "missing_or_incomplete_count": 190}

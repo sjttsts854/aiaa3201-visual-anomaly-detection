@@ -1,0 +1,41 @@
+{
+  "score": -3.13468337059021,
+  "threshold": 1.63662298321724,
+  "binary_decision": "OK",
+  "normalized_margin": 2.4836153835640777,
+  "margin_band": 0.25,
+  "score_is_probability": false,
+  "confidence_is_probability": false,
+  "selective_decision": "OK",
+  "decision": "OK",
+  "category": "pipe_fryum",
+  "method": "cutpaste_head",
+  "shot": 8,
+  "seed": 0,
+  "references": [
+    "024.JPG",
+    "025.JPG",
+    "026.JPG",
+    "027.JPG",
+    "028.JPG",
+    "029.JPG",
+    "030.JPG",
+    "031.JPG"
+  ],
+  "training_regime": "8 normal reference images",
+  "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+  "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "feature_cache_enabled": false,
+  "heatmap_limits": [
+    -34.585113525390625,
+    7.980199813842773
+  ],
+  "inference_seconds": 0.03163700000732206,
+  "source_image_sha256": "eae38f93ef89909bf1f7bb76838ad45826602ca6d19a537a19c7ff17e61e0aba",
+  "formal_batch_threshold": 1.63662298321724,
+  "formal_batch_metrics_are_distinct_from_interactive_policy": true,
+  "ground_truth": "good",
+  "source_image": "data/VisA_extended/1cls/pipe_fryum/test/good/006.JPG",
+  "case_selection": "first sorted test image of this label; fixed before viewing its outcome",
+  "source": "fresh interactive-policy prediction with separately recomputed normal calibration"
+}

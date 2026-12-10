@@ -1,0 +1,765 @@
+{
+  "stage": "template",
+  "status": "complete",
+  "runs": [
+    {
+      "method": "template_ssim",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ssim",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_rgb",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "outcome": "reused"
+    },
+    {
+      "method": "template_ecc_ssim",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "outcome": "reused"
+    }
+  ],
+  "expected_runs": 108,
+  "pixel_evaluation_requested": true,
+  "updated_at": "2026-11-25T11:38:33.308660+00:00"
+}

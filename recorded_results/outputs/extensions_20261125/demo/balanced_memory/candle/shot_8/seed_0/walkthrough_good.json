@@ -1,0 +1,41 @@
+{
+  "score": 0.13358549638227982,
+  "threshold": 0.15187901475212792,
+  "binary_decision": "OK",
+  "normalized_margin": 0.8512939239614067,
+  "margin_band": 0.25,
+  "score_is_probability": false,
+  "confidence_is_probability": false,
+  "selective_decision": "OK",
+  "decision": "OK",
+  "category": "candle",
+  "method": "balanced_memory",
+  "shot": 8,
+  "seed": 0,
+  "references": [
+    "0023.JPG",
+    "0025.JPG",
+    "0028.JPG",
+    "0029.JPG",
+    "0030.JPG",
+    "0031.JPG",
+    "0032.JPG",
+    "0033.JPG"
+  ],
+  "training_regime": "8 normal reference images",
+  "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+  "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "feature_cache_enabled": false,
+  "heatmap_limits": [
+    0.0,
+    0.22918909788131714
+  ],
+  "inference_seconds": 0.08008020000124816,
+  "source_image_sha256": "26da76bd9dbc5212bb4ae59a394aeb51a624ee42a67a318671fe02cdcb52443f",
+  "formal_batch_threshold": 0.15187901475212792,
+  "formal_batch_metrics_are_distinct_from_interactive_policy": true,
+  "ground_truth": "good",
+  "source_image": "data/VisA_pytorch/1cls/candle/test/good/0011.JPG",
+  "case_selection": "first sorted test image of this label; fixed before viewing its outcome",
+  "source": "fresh interactive-policy prediction with separately recomputed normal calibration"
+}

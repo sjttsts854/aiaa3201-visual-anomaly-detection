@@ -1,0 +1,17 @@
+{
+  "category": "pipe_fryum",
+  "test_count": 150,
+  "test_normal_count": 50,
+  "test_anomaly_count": 100,
+  "image_auroc": 0.8568,
+  "image_ap": 0.9210991588049429,
+  "demo_threshold": -0.9446850642561909,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "demo_false_positives": 13,
+  "demo_false_negatives": 28,
+  "mean_inference_seconds": 0.011251303332586152,
+  "pixel_auroc": null,
+  "pixel_ap": null,
+  "aupro_030": null,
+  "pixel_evaluation": "pending native-resolution evaluation"
+}

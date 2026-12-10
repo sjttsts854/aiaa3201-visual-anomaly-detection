@@ -1,0 +1,17 @@
+{
+  "event": "exec transport recovery terminated inference and native evaluator processes",
+  "observed_unix": 1795608255.3539393,
+  "lost_inference_pid": 4716,
+  "lost_native_queue_pid": 18484,
+  "verified_absent_pids": [
+    4716,
+    17868,
+    18484,
+    34352,
+    30144,
+    41468
+  ],
+  "complete_inference_markers": 50,
+  "resume_policy": "same frozen configuration and source hashes; complete marker-verified inference reused; partial condition rerun; old logs preserved",
+  "log_policy": "Original GPU and queue logs preserved in separate files. Candle category log restarted on resume; all completed native metric JSON records were preserved. Future category logs append attempt markers."
+}

@@ -1,0 +1,15 @@
+{
+  "category": "pipe_fryum",
+  "image_auroc": 0.5114,
+  "test_count": 150,
+  "test_normal_count": 50,
+  "test_anomaly_count": 100,
+  "mean_inference_seconds": 0.01796607666881755,
+  "demo_threshold": 0.6193005412817001,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "pixel_auroc": 0.9477385076773179,
+  "pixel_evaluation": "exact; native mask resolution; all test images including normal; no score normalization",
+  "demo_false_positives": 2,
+  "demo_false_negatives": 94,
+  "metric_device": "cuda"
+}

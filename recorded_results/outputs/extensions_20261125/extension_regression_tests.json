@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-25T12:40:53.109375+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest extensions/tests -q",
+  "exit_code": 0,
+  "passed": 37,
+  "elapsed_seconds": 3.95,
+  "source_sha256": {
+    "extensions/tests/test_conformal_supplement.py": "8f9d2fa3a4f56265b1d7683203c8bb466e290198a107b765df15a6171363c73a",
+    "extensions/tests/test_evaluate_retained_template.py": "e5620bf7cb0321014a52f88c2c9ccf027341a4d56470b62d63754b413d479df3",
+    "extensions/tests/test_ext_evaluate.py": "05984da366dd59abcfd98c17e4a808cc27f656818cf7a7999225ced9a1a080a1",
+    "extensions/tests/test_extra_metrics.py": "d04c8800ed3a3e89f61c522be0d65257fcc081b7ef65bf7362de5299c9f9c249",
+    "extensions/tests/test_robustness.py": "d419ec393cfd684dcfe955d834445e94a4e26b5647b8d9d1ffd5cdc936f9dbcc"
+  },
+  "scope": "CPU regression tests for native metrics, retained-template reproduction, conformal behavior, and synchronized corruption geometry; no GPU performance claim"
+}

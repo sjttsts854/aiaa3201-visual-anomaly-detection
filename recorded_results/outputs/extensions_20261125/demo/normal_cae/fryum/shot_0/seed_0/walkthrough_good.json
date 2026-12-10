@@ -1,0 +1,32 @@
+{
+  "score": 0.16866159439086914,
+  "threshold": 0.17631188482046128,
+  "binary_decision": "OK",
+  "normalized_margin": 1.181838125273361,
+  "margin_band": 0.25,
+  "score_is_probability": false,
+  "confidence_is_probability": false,
+  "selective_decision": "OK",
+  "decision": "OK",
+  "category": "fryum",
+  "method": "normal_cae",
+  "shot": 0,
+  "seed": 0,
+  "references": [],
+  "training_regime": "128 extra normal images; no k-shot claim",
+  "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+  "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "feature_cache_enabled": false,
+  "heatmap_limits": [
+    0.0,
+    0.47554969787597656
+  ],
+  "inference_seconds": 0.026757299987366423,
+  "source_image_sha256": "14645fde04e076f2362aaba6688710c8b29cffe94be14439e880f9cf039f0f83",
+  "formal_batch_threshold": 0.17631188482046128,
+  "formal_batch_metrics_are_distinct_from_interactive_policy": true,
+  "ground_truth": "good",
+  "source_image": "data/VisA_extended/1cls/fryum/test/good/006.JPG",
+  "case_selection": "first sorted test image of this label; fixed before viewing its outcome",
+  "source": "fresh interactive-policy prediction with separately recomputed normal calibration"
+}

@@ -1,0 +1,17 @@
+{
+  "category": "capsules",
+  "test_count": 160,
+  "test_normal_count": 60,
+  "test_anomaly_count": 100,
+  "image_auroc": 0.6765,
+  "image_ap": 0.7830315176670102,
+  "demo_threshold": 0.6312726885080338,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "demo_false_positives": 12,
+  "demo_false_negatives": 54,
+  "mean_inference_seconds": 0.2369976724996377,
+  "pixel_auroc": null,
+  "pixel_ap": null,
+  "aupro_030": null,
+  "pixel_evaluation": "pending native-resolution evaluation"
+}

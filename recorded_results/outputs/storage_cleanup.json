@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-14",
+  "authorized_permanent_cleanup": true,
+  "removed_files_including_archived_environment_and_cache": 52899,
+  "removed_logical_bytes_including_archive": 22974948484,
+  "removed_bytes_by_reason": {
+    "unused_calibration_map": 1498705920,
+    "reproducible_template_test_map": 11290045440,
+    "completed_download_or_probe": 2508431356,
+    "download_parts": 1929840640,
+    "unused_archived_environment_or_cache": 5747925128
+  },
+  "retained": [
+    "all experiment result JSON files",
+    "prepared and extracted dataset",
+    "all DINO test maps",
+    "200 representative template test maps plus one recovery check",
+    "active environment and model weights",
+    "report, PPT, narration and validated demo ZIP"
+  ],
+  "raw_template_maps_pruned": true,
+  "original_template_hash_manifest": "pruned_template_maps.json",
+  "full_audit_status": "Historical successful audit preserved; current metadata audit is separate",
+  "restoration": "python restore_template_maps.py --categories candle --shots 8 --seeds 0",
+  "verification": {
+    "protected_files_unchanged": 1672,
+    "metadata_configurations_verified": 360,
+    "project_tests_passed": 15,
+    "upstream_source_checks": "passed",
+    "retained_dino_test_maps": 46080,
+    "retained_template_test_maps": 201,
+    "representative_template_maps": 200,
+    "restoration_verification_examples": 1,
+    "restored_example_sha256_matches_original": true,
+    "remaining_pruned_template_test_maps": 11319,
+    "strict_audit_rejects_missing_maps": true,
+    "invalid_restoration_key_rejected": true,
+    "gpu_demo": {
+      "category": "candle",
+      "method": "balanced_memory",
+      "shot": 1,
+      "seed": 0,
+      "image": "good/0011.JPG",
+      "score": 0.19840416583147916,
+      "matches_pre_cleanup_score": true
+    }
+  },
+  "limitations": [
+    "Deleted archives, download parts, pip cache and duplicate environment are not backed up",
+    "Pruned template test maps can be regenerated from retained data; all-map restoration uses about 12 GiB",
+    "Metadata audit does not inspect deleted maps or recompute pixel AUROC"
+  ]
+}

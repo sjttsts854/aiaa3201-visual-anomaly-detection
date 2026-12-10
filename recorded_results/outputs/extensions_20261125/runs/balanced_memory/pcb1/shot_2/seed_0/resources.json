@@ -1,0 +1,65 @@
+{
+  "method": "balanced",
+  "seed": 0,
+  "ratio": 0.25,
+  "foreground_budget_fraction": 0.75,
+  "layers": [
+    11
+  ],
+  "fusion": "normalized concatenation; equal layer cosine weights",
+  "feature_dimension": 384,
+  "grouped": true,
+  "reference_foreground_suppression": false,
+  "query_mask": true,
+  "references": [
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\pcb1\\train\\good\\0023.JPG",
+    "<PROJECT_ROOT>\\data\\VisA_extended\\1cls\\pcb1\\train\\good\\0025.JPG"
+  ],
+  "reference_image_sha256": [
+    "3af2782755d532734604e4f9686d147a2debae73fc44f4a68d5fcfd0ef657d72",
+    "25c9bc9462d449af13185e803391b2786f9efa96b04d345d6c56eb93bb85ba9c"
+  ],
+  "original_patch_count": 20992,
+  "candidate_patch_count": 20992,
+  "retained_patch_count": 5248,
+  "retention_fraction_of_original": 0.25,
+  "full_bank_mib": 30.75,
+  "candidate_bank_mib": 30.75,
+  "retained_bank_mib": 7.6875,
+  "reference_rotation_strata": 16,
+  "selection_sha256": "0e8cf9245a02f7e6d93d122fde36db6dea27ad16e9c76bf06ee1839a14831680",
+  "selection_seconds": 0.1122555000038119,
+  "selected_foreground_fraction": 0.75,
+  "bank_build_seconds": 0.5794647000002442,
+  "bank_fresh_feature_seconds": 0.0,
+  "bank_cached_views": 16,
+  "bank_historical_feature_seconds": 0.5050893000006909,
+  "timing_note": "Build wall time uses cache when enabled; historical feature time is diagnostic, not a fresh end-to-end measurement",
+  "engine_identity": {
+    "cache_version": 1,
+    "model": "dinov2_vits14",
+    "checkpoint_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "dinov2_python_source_sha256": "929c0b25f4287511f065c8696667b39d2b9499c68f284bcab30b3e27099a488f",
+    "wrapper_sha256": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+    "augmentation_sha256": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+    "layers": [
+      5,
+      11
+    ],
+    "resolution_short_edge": 448,
+    "geometry": "official bicubic resize; top-left crop to multiple of 14",
+    "precision": "float32",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "device_type": "cuda"
+  },
+  "elapsed_seconds": 8.747647700001835,
+  "peak_gpu_allocated_mb": 93.26416015625,
+  "gpu_device": "NVIDIA GeForce RTX 5080",
+  "cpu_rss_sampled_peak_mib": 1706.6015625,
+  "cpu_rss_sample_interval_seconds": 0.05,
+  "cpu_memory_note": "sampled process RSS includes shared model/cache; not isolated malloc peak",
+  "mean_inference_seconds": 0.03445105049977428,
+  "test_cached_predictions": 200,
+  "timing_scope": "diagnostic cached mixed workload; not end-to-end efficiency claim"
+}

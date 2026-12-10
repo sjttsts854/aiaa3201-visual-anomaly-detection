@@ -1,0 +1,16 @@
+{
+ "plan": {
+  "test": "independent_preflight",
+  "rounds": 3
+ },
+ "runs": [
+  {
+   "warmup": true
+  }
+ ],
+ "builds": [
+  {
+   "seconds": 9
+  }
+ ]
+}

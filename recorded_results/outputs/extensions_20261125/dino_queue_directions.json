@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "completed": 1,
+  "total": 1,
+  "updated_at": "2026-11-25T10:04:53.163202+00:00",
+  "seconds": 31.919765600003302,
+  "engine_cache": {
+    "cache_hits": 0,
+    "cache_misses": 228,
+    "fresh_extraction_seconds": 17.387196499985293,
+    "cache_read_seconds": 0.0
+  },
+  "results": [
+    {
+      "stage": "directions",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "full",
+        "layers": [
+          5,
+          11
+        ]
+      },
+      "status": "completed",
+      "directory": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_1\\seed_0",
+      "seconds": 30.809343600005377
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "complete": true,
+  "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "identity": {
+    "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "category": "candle",
+    "method": "cutpaste_head",
+    "shot": 8,
+    "config_sha256": "22a45e21279b9ead3518f477658566a7551649d0adc3f228a39e931be0f876b8",
+    "reference_sha256": {
+      "0023.JPG": "8810d5bf8e6f952e31acbd688a851d19e7d94c5bc71ea4367fa1d388818310c9",
+      "0025.JPG": "52df530fade3fd123c0eccc92d7a39b99de338ac122e07b017285056c24bedc3",
+      "0028.JPG": "b16c0d7afd5ab0a87e58d95b06a04fe99f42297f07c5606230fa5acb42c5929d",
+      "0029.JPG": "d38967320e234216fa0c213f8f6f3114790a8cbb7a7930f7eb535fa1c28181ca",
+      "0030.JPG": "4ec61cb4d8c50a8c17acf18168a9a0591a71563ef260fe18dd23807798ee0319",
+      "0031.JPG": "84036a40b6387cbc055ef9440a4a456d8ddb553181666f8e328a99ded4bf506b",
+      "0032.JPG": "42f40722887e1b182ce08c27ead25583834e9244bf32ba44b5942492ef79c99d",
+      "0033.JPG": "1c7ddf55bac958bb41ef1a29f907490ef0c40012a107c654722712659576791d"
+    },
+    "source_sha256": {
+      "extensions/demo_expanded.py": "776090a10ca8b51bdd27ec708be02216a848da5bd4193bdb7b42b0630efd6d83",
+      "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+      "memory_selection.py": "71375a537161757cbe7944db840b5f7a7d768dbac15ee727ac11eeddc9977b52",
+      "extensions/baselines.py": "5458755849a732250a0c705c66ec65d113214300cfb796315fab05f23fa41940",
+      "extensions/synthetic_logits.py": "0fe711c90355380e121db03d88460af6e7c5e30143e7ba915f09f8b238a45847"
+    },
+    "device": "cuda",
+    "feature_identity": {
+      "cache_version": 1,
+      "model": "dinov2_vits14",
+      "checkpoint_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "dinov2_python_source_sha256": "929c0b25f4287511f065c8696667b39d2b9499c68f284bcab30b3e27099a488f",
+      "wrapper_sha256": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+      "augmentation_sha256": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+      "layers": [
+        5,
+        11
+      ],
+      "resolution_short_edge": 448,
+      "geometry": "official bicubic resize; top-left crop to multiple of 14",
+      "precision": "float32",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "device_type": "cuda"
+    },
+    "checkpoint_sha256": {
+      "synthetic_head.json": "e5d82147f73b368a111b61465952e2800aea57195471509eae85b1cbe1f11448",
+      "synthetic_head.npz": "e12308f2b4c9b20a559911ced82e65cfbdba9e7fe134b901d0bcfe35bc9fa52f",
+      "synthetic_logits.json": "6e58505fd407f2f10b34b7f0495ac1a221fd2381296d14c1022ddc30e7cecfae"
+    }
+  },
+  "identity_sha256": "7e04b5284b5305a1fe3ff48cc374520de209d10da43a7a612e46a9ea0079ab3d",
+  "category": "candle",
+  "method": "cutpaste_head",
+  "shot": 8,
+  "seed": 0,
+  "names": [
+    "0000.JPG",
+    "0001.JPG",
+    "0002.JPG",
+    "0003.JPG",
+    "0004.JPG",
+    "0005.JPG",
+    "0006.JPG",
+    "0007.JPG",
+    "0008.JPG",
+    "0009.JPG",
+    "0010.JPG",
+    "0012.JPG",
+    "0014.JPG",
+    "0015.JPG",
+    "0017.JPG",
+    "0018.JPG",
+    "0019.JPG",
+    "0020.JPG",
+    "0021.JPG",
+    "0022.JPG"
+  ],
+  "source_sha256": {
+    "0000.JPG": "223a16caac5a91232f7c52552dea5c7c7f096ef882e626c5908b4539a43dc131",
+    "0001.JPG": "a66f78603f51039dfbedcdf8c77aa6011851c7f5d13c56f198c3ca6852b41e79",
+    "0002.JPG": "121d75c652405a05c55ae78231655d9648a7fa61aa464c78cc66e3bfcf74b36c",
+    "0003.JPG": "a554c2488d79de720fb0f809aaf03c24a448041ecf0b4f8a402ba5af3aa20671",
+    "0004.JPG": "414999c9dee850f869bb12e67ae563097c81f876c73cfce038818234a975936a",
+    "0005.JPG": "748e16e5dad13580306d4369c3e40077c224c97a38e8ca12eccf43fe3fac6e0f",
+    "0006.JPG": "35b5dad76c75c44ae23c00f8357754cd0cae2fce26083d006224edd6ab9e4daf",
+    "0007.JPG": "0ca667ef58a880e337d4038860c2209e09598d2fb9f48061b9bc8d1dcd1d2354",
+    "0008.JPG": "ad62f9699972e66d485d84473838e1a6954d95ea031a93667258f8e17f9f4610",
+    "0009.JPG": "13b249855ca0f65e10c0b03ee80b09b92a1597bfbaa3399c921432fa36000787",
+    "0010.JPG": "aa0a9d8afda2ccdb43a42cb09436ed94a09282a187859089174cc9bdef92c6ba",
+    "0012.JPG": "522cb612842148fd315ed74172fbcb22c0e85a3008f17c80830fb2d67ac8ca23",
+    "0014.JPG": "28fb5cd437dfc00c03dcd43de4755248b7f571907f3217a383471871f05f8ae5",
+    "0015.JPG": "d197b3daaafe6a6b7f6cbf97c88fc5fd25f2b83e9385df593f44fe1d639b32dd",
+    "0017.JPG": "c82cd1f891875b9a5242bf0ea5db6d91f28a972fa5499d68824fef179d5e0676",
+    "0018.JPG": "f0cd7046469bbf86522fe27f44a1e927b40c474b71fb94561317e7c76fbd22ed",
+    "0019.JPG": "85c351c32112a7e0cef5193ca15994b682e9700558275ffe5a7f48b9887be881",
+    "0020.JPG": "40f367e5850fc50fc28acbbd0a4be456bd5ac09a98c80316f2abbe8bfd569078",
+    "0021.JPG": "19c0fdbd70b103fb792bd2db91b3280d40dfc9803eb8a6f2ddf6361b8ec7cc78",
+    "0022.JPG": "50d1b12621393f593a1c21534279bc20483268f0da96aff59477592a265fd486"
+  },
+  "scores": [
+    -3.5495476722717285,
+    -3.053382635116577,
+    -1.455712914466858,
+    -1.6980736255645752,
+    -3.1162543296813965,
+    1.068851113319397,
+    -1.7717242240905762,
+    -3.6880838871002197,
+    -3.331763505935669,
+    -0.6697791814804077,
+    -2.1824557781219482,
+    -3.053274631500244,
+    -1.7596877813339233,
+    -3.2968626022338867,
+    -2.684823989868164,
+    -3.3352441787719727,
+    -3.752303123474121,
+    -1.3855061531066895,
+    -0.9374622106552124,
+    1.2543412446975708
+  ],
+  "threshold": 1.0781256198883058,
+  "threshold_rule": "95th percentile of twenty held-out normal scores",
+  "calibration_used_to_fit_model": false,
+  "heatmap_limits": [
+    -31.68124008178711,
+    3.972553253173828
+  ],
+  "heatmap_limits_rule": "fixed global min/max across twenty normal raw maps; vmin includes zero; display only",
+  "formal_batch_threshold": 1.0781256198883058,
+  "calibration_score_max_abs_change_vs_batch": 0.0,
+  "formal_batch_metrics_unchanged": true,
+  "created_utc": "2026-11-25T13:15:11.882536+00:00",
+  "verification": {
+    "first_bad": {
+      "name": "000.JPG",
+      "image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+      "interactive_score": 0.3431859612464905,
+      "formal_batch_score": 0.3431859612464905,
+      "score_absolute_difference": 0.0,
+      "parity_expected": true,
+      "raw_map_max_absolute_difference": 0.0,
+      "map_shape": [
+        32,
+        35
+      ],
+      "parity_passed": true
+    },
+    "first_good": {
+      "name": "0011.JPG",
+      "image_sha256": "26da76bd9dbc5212bb4ae59a394aeb51a624ee42a67a318671fe02cdcb52443f",
+      "interactive_score": -3.476825475692749,
+      "formal_batch_score": -3.476825475692749,
+      "score_absolute_difference": 0.0,
+      "parity_expected": true,
+      "raw_map_max_absolute_difference": 0.0,
+      "map_shape": [
+        32,
+        35
+      ],
+      "parity_passed": true
+    }
+  }
+}

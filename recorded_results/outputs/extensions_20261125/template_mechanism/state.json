@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "completed_records": 216,
+  "total_records": 216,
+  "attempts": [
+    {
+      "started_utc": "2026-11-25T11:58:04.951153+00:00",
+      "available_ram_gib": 26.705448150634766,
+      "interrupted_utc": "2026-11-25T12:05:22.739269+00:00",
+      "interruption_reason": "Exec-server transport recovery terminated the process externally; no experiment exception observed"
+    },
+    {
+      "started_utc": "2026-11-25T12:05:33.593486+00:00",
+      "available_ram_gib": 27.510028839111328,
+      "finished_utc": "2026-11-25T12:38:13.372846+00:00"
+    }
+  ],
+  "updated_utc": "2026-11-25T12:38:13.372846+00:00"
+}

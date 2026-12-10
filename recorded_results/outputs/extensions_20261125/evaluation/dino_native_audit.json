@@ -1,0 +1,4725 @@
+{
+  "status": "passed",
+  "native_runs": 522,
+  "family_counts": {
+    "new_dino": 360,
+    "legacy_full_balanced": 144,
+    "legacy_rgb8": 18
+  },
+  "dino_stage_counts": {
+    "directions": 108,
+    "budgets": 36,
+    "foreground": 54,
+    "global": 18,
+    "twelve": 144
+  },
+  "recovered_rgb_original_map_hashes_verified": 2880,
+  "metric_implementation_sha256": {
+    "ext_evaluate.py": "50a5017490d9581aeb40f643bfd2a02e773a87cc831807d1ab2fbcdce527e247",
+    "extra_metrics.py": "bfede2c85e5de389b8c2b5116bea5cd9d256bfe243e5c697fdae93897caef777",
+    "reliability.py": "a39b3cc7ffd855f9a2c2661926caf65914d31e1b99c3ec3e8b2448cb7664daf5"
+  },
+  "extended_manifest_sha256": "993ace29a5fc852ab963d38e41df51bd2583b653d1c3cd82a67249b507e72a3b",
+  "scope": "360 new DINO +144 original full/balanced +18 original RGB8shot; excludes separately evaluated new baselines/robustness",
+  "audited_at": "2026-11-25T11:49:24.488155+00:00",
+  "records": [
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "4238ec143b4c80476e4888fcefe67092f2f815cc2e37f60fac9016029ca727a8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "cb2c284b785b2b79173cbdcc8130caa9d0c79d39ba9302fcefa09c24afd6f030"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "0c3eeee98b2ff85e7916a869f7fa100d2890074b505a3907bb22eeb925d66d18"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "4d92f0c88d9aa15a345a9ae53116bddc69ba8ebca3e99d677d1fbbfe07680539"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "3352238b3be13e588b6545a9fb09c223004c4dd001a0ced1ae44c418c2ce3996"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "aadb5a50f7d63be85fd3490373e41cfc2b9dc73a93c01540a6c5c3b1c74cc834"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "9426c0167757ee00bc7d892c5505740c8ba0434d04fd0b64912291aef4ef3366"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "7450133c406e45b37f93c292fab9819118632735c754b72440732537c99e8d5a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "4c99c61c60245717444a26ddb72ce6814af15eb07e3b45645d19cc4fb74a7ec8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "52f10998354895f47652109644a41df97a3a35078a96ec073ebd046526fb6523"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "4a668c7ec5fff04876de6d0c38d2adcfcf7cfe1334d730c3075c16d6556c7faa"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "cb397ab95079e124ae9e72de22ad212f7de18f5d233988e4c62e5d3a3353cb4a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "505fa33f244d224bfa5884ebc00f34b76550d9500aaf19680d7b793bc2330762"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "f3eedcba718a6ef4d9526bcebbeeb9326cabdf73354f95a6ffd5a7502a0bb11b"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "5a028c0dea6886cca30181d987fd18f3135a52b54650afeb7270f75df079b8e2"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "3a62148acfaec8611555e9b9474af6f35962fd73c918ed8b7111c02d4420ea72"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "df6f48601990a93be313e2cfc524a2edf3cd6c6b9f82d45945f890fbe1c073fc"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "8dcbd3beaa2885c5905e8a61bea6cba20f491f55f58dc2a5955760642868c0f5"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "402093a20e2621429c2cde0f97ef4f108d4b4480f2ecdf3c204859937e2c03c8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "305e7fb728df8ec80df2ec98fd4f1da96d5ea3239dc31cca7f160b0e03e37e98"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "6f6c12d8e090758e79c5df7a292667a8aadcad615444d87b1ae464d0cb6e297c"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "73d51cbc866cc7ca66e5cdc252119e8e06bed4362457fc0ca057735600c38066"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "c113d69fcb6ffec74264eb9a188a4efcfcaae7c01e915f298d52bc0769513e09"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "6b6a8e5652f81af324b66e5a7bf881395dd7a88552ad5ee48ec22c7df17084ae"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "c7c8ed41fcb143577133ba93b84eb493b8738842df1db8aab830b94a6d87cf44"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "d5336ce65285281d3695b7822ee82b72ef5cbe6b584af669142a9023b8053f7d"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "83b656893a167d458d2c5a33e193559df3d36343ae1bed16ad70c1c8a07f73aa"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "8f54445a5b58b80b0eb0d33fe8f8f9dfa8a6d37b31f0d593138ffc5e31ff8fc8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d504ff652900ef73004e0dcb8b1f3f99c348e2bc3145021cec3515ddbb9ac87a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "0fedb01d67e7e4b58fbfc8db7c650d9eb54f940c1d02654ef6838d38f9e37ae0"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "ab657b96827324d6f96e73316acca33925b314641d00e07621c8b4ba39532754"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "d95a711b473df3955bcb213532a75ef4001d29c8033ecc4660116ca2f09a164e"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "b83df9ca842bf384fc3185d2fb107995e442f2566b2e2604bdac73ea5c98be5b"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "eb2e0d670c25d510ea81be7da9fcaef183778559790bbb561495af5b8dcd7ccf"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "344218dba4f8fd0ffe9497a44aa6095b3d37fccac8cc359a56db67b2532f3193"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "a2cd06af1117691bca952b73ec2aeb2632c06ceb2443b657b6fc1cac20b2551e"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "5ddb4b04739da8bc9155b01898452f2032bd9548afb4a1b0827a04a4317dd9b2"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "d29c9bd686f404ac074bd815e789ed3c06a34630992525b76ca11050fa53df48"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "67ab74c711d754fb876475cf8f54a3c89785d085958463542105ebe73858e4f4"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "5d3c0d5e33cdfdc8053e2bc17a83100acbc1e9e91431b98dcfb2abb5ff5b4838"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "2fa28b10e6cd254bd744b9c62044d3c3a893bab10a1ae6c692fe272259d94211"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "19762a07459688d31fc8230e8a7c22b24f9082fa47e48e79de961af2d17ac3b7"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "c744e05c89ad24e53f3e37eac8e630aa7c5ca067cbdb1fc32e88c3cad7a60d67"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "f6374bb3cd9244f15c3c57acc3b6a1ce87e588e3a5e62ac2d8b14c1264ea5a61"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "d0f2794d94775dc1c443f91e9ca74fbb70a3d649381068329ca161a5d24ecaa8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "be618151ef9c5d5c514785e300868a1f6f10de73e2d8159b4f94ff702cdd18ec"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "2177e8338dc89ee46d1ec6b8384539d946b6004fde97766ead80c4b845b89307"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "64e78ca10ea04efc673d8c38afc7c1296259baafd547e5717c55b394fc605a19"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "aeaecc7b90751f70113e7b2dc99f860c4be90f78ed35a1d586a92ed338b31b5a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "2b446b1a1bb22b6da2155b999719dfdb4cfbd9a7230d57941594d8fdc37c6e47"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "f4b71d3bc2d524dda3a2be7c37eff8b50f3615a50c0112dc67626fc08691eaf8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "74fb6f11b7ce0d51cc8b23f54496000d33f0f6c3ef51f279e199c0930bfb3f8f"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "eca5cd6c1c2499146d332e2b27b1b548a8568042ea7287a3a6ef39c72229de6a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "32f9452357e5da8fef3c9bf876262bbd9abd7b492490f815a93386642379a70c"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "ab908c6dc0602e4e77f9542414f43cfc49e6602e559160bb45ba724b1c192210"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "760fd28a6999d5efd2c04f32a7f6e33e7ddbe9e09abfb063ac2fbcb0b587d574"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "afc70d080311fc14e7a37a07eb0a02e58d2835a4654cac9d08afa4b91c4d4ea0"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "c526881d34307dc7e2e14d811a89c0d91063eab9bcf448c89a420207c48866c7"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "d4948dc0c3cc60a2f2fa5c4afd6a7408a9e78ec47c2bf9c3f3a93a4303624df6"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "0dbd44f0ed57842a924265ee00444fffd7fab6bbf3f4755f449124e362f686a8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "cf6cb67a8bb859b1fca07f9df7aedc9659477c5886361fa716b480c21c5c46c9"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "faa15224603eba90ccf5f0f135bdf982bb52b6f8a8b5f3d50d42269a3ca52ae7"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "769bbe06fd61b0180b42c02d0a828a67a0911f41376ce7881d3012eaed434fe2"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "24178305afdac156fd8621761012382845e4a2b71dc8297baf962c7ed70c6cd9"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "43b6c46efbbe0326883dab04fae1f6812164eaa71f984e36bdcbcab2443e11e8"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "b3fe49a7206fc4ea2565a0d969c9ecfaf92fb08cb14e80176d8d86a43a582d14"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "9b4ad09cd2be2bb1b9ef44079663a52c0a639abe472f5a0c0e99a3cbdeb10758"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "d3163e0fa452e79f7513bf73edbb92bb754ba2ebcaf223f8ea2c6522f53d4bd6"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "d11c60e7c620c51edd9b193de9753a82b99b412143dec8a888dc54b456f95ab5"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "1a31f56067cce493a937da55dbce5a620c02def795e00ba9810c0b7a7249aab9"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "4f395683a6a628b6b564fad73df86d466cc4f7b0a21d081b3fc28e0c3b6eaac3"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "3d385de2fdc54d318793c57011eed435266c6fc6acc8e84b22c7fdbf4a99cd8f"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "89cd57fadc9098638566710db2ed0b4521d47f8d9fe0ae97baae942119655f4b"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "825f44fa0de319aaa344560b7a7b516096b3dd16c58bdfc82c54a63ed48e7618"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "f4aa380baca2975be4cf63a8e124274edd093de43b789204b7a57b84cfe87594"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "9b1187906160c1f4a9240146e2318a24373ee15c7d85528c0cd1d29daab4b559"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "ab2348039aff3041446171844d4654174e8ba104ce348f9cd2f994c504ba394a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "52ac5a5c13974d761d3e08dac6ffa93a197024f8d0ed74144cdef5c273de2f52"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "04507b9cb4ee04ff6b7490b5f94ad9e6ea2b8c7a0dcae56825b0233a7121d0a9"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "c421d84a82c7f6047a62c7d81d3af5004135acdff90f8f80f131245050ee5d06"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "453f85e9168ae6be9f6b349889388a664c71be2a37226bf93cdd6dba40329864"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "0a6f042d3241019bdeedb685bf626cb431778167d94dbaaa3a748f0816cf3b95"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "c4ee91c443e87bdfd50398977c8e25d56c120708654d08121b39fed8d0c047d4"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "17e0da811ed0c52e8f61ff6b2a49d6ed54b0664ea9c3bdb28d1ae810cf8b261f"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "f09bdec2d1e7159d9f4303b048a19e35a7ead6a15599ee434dfc087e1ba7bf88"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "a4a9402063831c2d502bfc1448714dc64e50202280e1257d08bd4d54b9dbe913"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "1b171f04a20bda4828a29005a1e66a512206f9aeee4b633fc2d08e48134e7807"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "c4a9451b8d2415c7399c0cc8f5cb862380dea7cb1d71c703c5b72b520ee8018a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "c6ec19a3256548d8f1002079553cb2a305cb8a3cc88d384ac77f1bb6bee7d2b1"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "c7477f10739964de7bb116bdcf0cac7b97d787280bbea6e6c1c86f5bc08a94ae"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "cf54d2eb9963bf38918b2f17677656170384ad930da9d87377c84faaa83b390b"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "559a79341fedf9f07303f3fe384559c3e85bceba93c06aa080975e5ccde3ed54"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "cd7cb59ec1ed0942b99af1d8b7617955ee7c51e62767ca7c115581b87283b53e"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "e7034119f5b8f8a3a91e6c29196d4afb8c05e3acd7d8ae234606710de1f8b87e"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "c0e3d75d01108b055db379835eec8e20a2295ddfe812587be6e8bcf58385d3a9"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "7395d3617c1cae4d44c63af9e40f1a383f5a701ea922d5325ec83b3d8a443483"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "ecef6a8db5bf7b8d9962e95b2ef7ad7c5a3a2b304a497fc3f96b6244632bd7aa"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "9a2393f4a2c4a214320bb8d6933d29e49419d5940b9c408c9478a4af348ee9a0"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "d2baccd0d2861bc437fa42150d577bad3b038b57d03053ca7f686cf429de12dd"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "751ec4f0ab26d57b0c464fdc05d7ca55003d827c8b26ff8b128d540e0cb7db9c"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "eff4107ba104c757030637225358354050d82776859516587a9a723da16b666c"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "8c10f7efa4bcd0cc2e1a4f488eb4f73097c780971409720fe7d928228c3bf634"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "185e8ccc0b039d9c38323ac67ed9b8d40f4e6a503044f0bb5d3e0985147f73d0"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "c7fc174e42aad529d19cc656e852816ba5a37e8a7064af85b175286dfd64303f"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "e3425189713cfa24b2bc7d685630296a4710f558bcaf65a1858e32912f97a050"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "099e1f46c7ae37794690415fb0ccd8cbbd5029542e49e86768978c68eb3f7b2c"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_foreground\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "63efe8ebfa45f0f5c0647d92da2b4ca6afb0346d0854285db4028d3e4e62b35a"
+    },
+    {
+      "family": "new_dino",
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\dino_multilayer_balanced25\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "318350c8e171ba19463c172f3618075e474d216ef5bbb94ac222342cd7f0d831"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "7e9520145d774425577af630f776c3c70cb02618011621949974d86abe697224"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "8cf60dfe10c90dd78f735d9561086c15caf6bb0de3cb3d5e3c59ebe207f79f33"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "56c7676321672d2d804567441c670e1114696970438464adba3caa9ad3d504e0"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "35b7c15a5aaddd356583476c3aa652d565f37d836079c4b2666c582b2a9c012c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "73f49a527fc7661296c4734a3b7fe30eea733a83f8658223e75f63530b8f1b91"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "9aa5b814375d523915c9fcd7339eb3e6cb870c86024b57e08a0b4ac908ae821a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "183a6f390a42335adf70e4c41d11f645ae55ab907714a943a545fc3bb55ad2c1"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "33c7ee8193b8af4c1309c8b510a864558e1a34e7dd82b13d6cfbc890b90b860b"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "659950df93d0e0db4c29d07394c98c4b9680c2a56e5d26158d7951aa6c55b84c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "ed4073c1c6c40c08690172403183962b313e2517c09882dc14bfd0e3e1f8f984"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "878352531fb6afa255b03ab73b4e2ec2b8e3d37bebb81e972bcc68010b677260"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "de55e1eccb6e02e4798c5c38024e922d197d899d1ad72665544b45febe21133b"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "27c623934fd33f578afac510012c82dfb64b154f1ffa8c675db0bd3f621face3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "5d5da739bf9a12e4cd82b5624d7db6a314c4c6e3c0e195049c0aa65379c071eb"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "a73d506de7a2ea5aaa0dd78fdb54cff1054b2191b4be4fad7ca3bcb9993b2cf1"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "82700d565d47a525c94ae5923fb93a359d7b3357d876b2424d7d1c67f1405d1a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "2fc00ad61c15226b48b0e398e043684f502afef9b115d60363cced1ef2e3c220"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "c0607882c06e102440bece6cb8d590e41db2364ced5b8558773f0536bba12bb1"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "2ef63b72987b421535a1cf817062b6907c69dc367c4b0bccd04b847c1fd77431"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "b2e4dcf041298e6341af03a20e416bc0120f11863ff86435a266f2c486505bbf"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "4f07487202f673b65988dc68c2b548d4aa87a8fe7bf45a5ce7a798826d41fef9"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "d402fc8dc18e93094f3f8fdb1714f56cb38c3fef3633429a1409cfdcb1a48652"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "d6009f3933026eee3d4b3c71a5ec34b3adf81cca48b2aa12985b0b02fe0c892e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "7f21b62db8bcd5382dddf3b0607dba78d334c13cf8f0894b7028933851243d2e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "7ff2c3a43e4144d3e13ed8b7ad3af066648d1d93d0aafc4dec28e3896037f2c6"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "58efd11b48ec6fc7223ea9a735753224ae0239c54c619751d5fc4c8174deb982"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "6acc15d26a3021005d81225a3f5274a2b77ed8d6cdaab0c95625cad415422770"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "f5a1b1bfae7cd1d8295bed334c2638a67e1023627658c3fdc8726e5429152c8b"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "4a96d5be56f7a3d0b3fc9d421f86b2de7b9248898c4861e9698fcb557680f45d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "77c248f165d1fbfe6e756a602658e1baa3bb9ee97a5d13217f3675ed57e36b32"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "5c8d68cb94575ba86c4a2d184d29ac16a791d37cc1b87680eb08670d434a9226"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "db2ef13a6ff1821a7ef89af496b05e9d4f095432709492d469adfe8ad5bd644f"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "6237c9a860100f3ae92ccb49c8cef16e5d86563ea63f0e0b76d1465490af401e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "bb8c5283ac8e6ad3781e41b10824cbf9225afdba248a9c5f1c2567a993733cee"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r10\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "5c11ff6d81642539d4ba2acc4ca8e4c0672ae3385aacde1479b7eefa1ed06ab6"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_r50\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "3a63d81373c6ac195f7cfcdd3fab1028952287cc9aa0e0e13e4d4340cd5a94ae"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d42c401ad1687df40d78cfc0377466224e602b3ae7ca6b0767207b76b0a26f91"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "ec6a36096cd1b3b672039660f015e1dbf3fe6a590893cd5ab3264f0eaf487517"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "f1e76a0d3f9e8e5fad024d4c904e729a6f138f13e167a5dbccc44473038942d8"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "9901e4f3b121f0cfc193674d7f3a65c59609408e89803d0ac97baa220de7b364"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "95bdf945977b1358884fdac94900acb9e48671b8eca821f4c4bc196308f6d043"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "6e0947e0a0aa36bff69e9c26dbb064fbcc151bd7198c87a555384247e622fa1d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "0f75ad92045696ce4cee4df886409681fa8e920c9a74eeed33e9170a8f56d730"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "c705f87f8c733382bf173dd0b08aece58cca81f48c9f30f8d002acfefed99557"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "94d90d8ea05a9ee27104c9442248dee5cce128496237e005e12a769371b18850"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "474dd0e1fb78a8e0f88df57afefbb2a6b17012e9284ceb5d449a47d652b186f6"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "ad651596fc7947d50d888ad8c1bbe9393d2d59577e3219391699b9a31a5ae7a8"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "9825e37e6924f1b9f0d8acf23c3d078c323427308188a5239325ccf13f4556c7"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "4c969515c5a6eb963b34c22de2c6c578f684c0aa6f07fe1c1ba03f10dd81ffa9"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "efaf1eabedb5dec653646a1e9624cdc678837b2e45596e2c58893871fff9f416"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "cc562007847ad6a6d6ec2f24e10b816c68a426973708bf83148032da4183c9c5"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "906d02675c9bf9cf044dbadfa317889532f479fd3450c6a1e108256e20788a13"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "e4466014450116b8590acc4f1c6e8fac1eaa143afca6acdeac85f48c7cb89ebf"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "4a2f09819c72c0e412984684cc3f6c3cfee469ffa599e02ffb9c93e995807502"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "bb7ae0a9f387bc37736f8e03eb1601d2a007724078db2f9685354595f24d6364"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "ad075972da4e7e48ecd3b501dd199a42425e70de78f6db35ed2622a9703b07f4"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "6f0e86e901138bab68d232108a6e15e49a9ed04b8952789e8a04447a0728a095"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "1b09270293e532be40dcd0e526fb212a7342a3da10e02bdbb8ceeedf808e66bc"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "941116171e2458aad983068931b285a9bcd3e4e781d0918fa964def3493de905"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "96d37eccfd279db176d397a368f1d65a0e0a69557450c3082eae3efe326057fb"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "bb73736818226824c495f952f96c07d0a12cd4f8eff5cd45dcbe03173799c63c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "87c7120192f56381630445861f3ec51692327bedc809c54063202874bd74c32d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "643457b397725a9792de297edf7604414e6487fdbc040a6ef78bd49c5f48eea1"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "8f40cd59e2c9665585b1eb9d44a991a8148f14bee201561bcb1d21c47b78dce3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "2f3210231e31ba728712d9ce2d9df2d85e00beed36a133d5856208f97e6691e6"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d02d1c3a1d9f8c75d30f53f4f082f3bd8ec6a8bfae67df88353c0af2e108197d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "574f40393a1cbe4e2880b88c823e63f97be511e0bb865af1af5458743ea305f4"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "ab6b34bc33259d01779765d35f525ab1a03fefbb4ee8b9b53bee24758d4f268c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "14946fe7504be892e3de809db4cbea26e84b66681f30c7ee98fdba399c6a0336"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "70a2baf6f4aa56ef3ea1623c8fe27a71248c4bc84355cf34edf32c899b8c6737"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "06128d540bcbc6933e4b6056ca63ece691fa1a8d5289d3e4ee0530ae85d7de04"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "a7160cd1ecd4c4d891f3c386d01950d4f30d5e687ebbfe865020f06913c71147"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "12a4549813c90a9753bd7c8e481b6b00d499941dbab011c0f5311799f76a9c57"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "038cb6b9e43a69f5f0f7b0cb453c5b9cfd8a1cb1a4ff8ab1cac629b67fbd0eec"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "1e96cd44b5ead5347034f30f53e9ba293c2a10e4bc2955cd8b5fe32e70998002"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "ac83c5487a8e4f5a4d5f08acbd2fc2c0cd7b30b03679470b3ee6a1e5328f7df9"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "43e88923eae0a80e2c075da7ad07d26a385c8af47e2c8d78b5a79232a426bdac"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "fab04ef893f695423358afa68b865be37640aedcb49ce847bcf784847c0f8eb2"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "dbd4b2c732acfe473abe684a9f526dc2e9166670d64b1248eb9b3878fa5631a2"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "9d18006f3eed5d5543cc90cfad2a05eae636bb3b44f26da44585612d4a6a6d7c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "9eb4e07051e09e4eda60fc6ee2a1f2297329c3f57f59f5108e11a805630b3e1a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "06137270e54bc52a076b544a32127deca6f8f9ea23d45eee40e0bc565a79a4da"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "ecfd2d13b88933fe0ecf7746e4f34fce5cb2e5b60653a979ecf3d3019fb794ef"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "4376d714e47fc991303c052033650d7cf09639f825015ffa61066aa0943082d1"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "534a37a83483545ce094179b19db22b48e8f31e769e65a5b7f5225f26ae0556d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "09846387140872997d3cda574565f81be90591e548e6a799fd3b6d1e891abd71"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "26981b500302e2837fed5e9c86d18062e71d824964e468877a06c09249f46da2"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg25",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg25\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "886883743312026425161288433d944650b02145f3747008d6e1d0154909c96c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg50",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg50\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "a9a25acd1050641d320411aa00d518ec6defda1ec4e83e401b1306826166b8ef"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_fg100",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_fg100\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "9c00d3f64c3dc14c74fb1721fb6bab9a6cb161e1adbfe5a41e1cd93e1810dcc3"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\candle\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "68ba50ae68366277f73c4cd560a6ff15959a43a4257627e36d1267607f21687c"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\candle\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "217fb6e44cde3c790fb08623b731fb7cf3bc7d947ef5813ae34bfb00a38c82a2"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\candle\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "617f4915faacb98a24cfb372e777e57bb39e2cddafccde409ce063f205f1efc5"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\capsules\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "582e2bceb514c38cab0c9756c4d8b7c737c6c8283ddaa9038718d1dd769295d6"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\capsules\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "b0560004fe9986aef1f321cf3b9ed0cb175d35a601108888dc752164c9a9dae7"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\capsules\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "4c5919277047e78c477c89c9f5c8dacaa4150dfe88cabc7cda8ace8ab2955066"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\cashew\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "b7ba2521e9a775ecc23ae52504d750edff3439656e9848ac4bbd6272e393b492"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\cashew\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "c11a4c7633b9577d56efc907f2ebfd1b61d9fa9b6f25b2662d22029b5ab04787"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\cashew\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "c980be2d62d1b5245b06e2ba375725176ddaa3416d6680102dd93276555faae6"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\chewinggum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "cd170b38b4b4030b68bc0a13b022da65095217fa59cd96338d79a2d4e83c68bc"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\chewinggum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "e7cc9da91f02890dee527275102c3ed028461cb1e3fe5d2b88c9de4877f36517"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\chewinggum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "53011309c7251eb7da7f230fd7f67dded6a95aad5fc153f27a3c48b70ff88f93"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "a020d1ec1c7f43f7c9548c4baf35489e269e451b5eabfe264c307dd1905739b7"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "98ac9068946074b7f7f09d64017d820bfcf629a3003ffd93808d09b0d550b8a0"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "cc182cb98fe17eb4163f983616218c69ee3c3e8049aefea70cd665eeb9d5793c"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\pipe_fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "ebb9ef5a7a49bdd1db80ce13aaa58757ab5151b45e1b29b7766726bd6af23640"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\pipe_fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "cbb625e26f027cd684e3cdc7844931dab58beb193bc1251d81eb560a065f96cd"
+    },
+    {
+      "family": "new_dino",
+      "method": "coverage_global25",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\coverage_global25\\pipe_fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "46b02aabf08ae1fc6f445c7b33c5f983e8926f5fa251ff7d0356189782ac2500"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "b15acdd9331c11a4601f7a4c4e83c9cc789fb0bc9504d8c1d3f6a1ec4b2f8f45"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "ee5d3985a2e1a50cb38485554debae4bfa8d43a7a82fcb22c8c5577b5704614f"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "260253a407efd97e8fd5bcc9424e3829b70dc6a66b63e46528973b21ac610595"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "e2c4f3cc7e75e26ab0dcedd13fff9bc792a63fd44ba5671a3df6e0b9e06abb2b"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "dd01e0f980312a41b5c20a1e8242728e204f22900d7b9f2976e71c6ff1c95248"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "b29e960ad39be8572c9a4f38232531b84a205364bf4f9596faa1dbd4a1664e7f"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "2b86aece7a1279f06e318bc5c9d139ed780f73faeae2fd6bf57fe47ac271abbe"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "45155e28cbac39ba1cad92844d758be33ea29a53605cde0480ddcc48b568dd7f"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "1d2e98ce68d4d9270df3d1b57df4e11db413d8b8e4d7ad5ec1d0e18ceca62b37"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "276de363a8483d0717da07120ff6a986be0b9675fe5b190949a61ca7f691fa00"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "ea59a834d5071291057a31aaaabf55179a6503a073fdc62cf5eed4d5ec5a59a3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "f52be954fe000389a61d158980b356433e9da6e1728b3854bc9f003694f701bd"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "7bce99a80d8b777165e361d8c27ea3dd00e9afa064b7b247582d7b6dd56c5ae5"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "a02597c4400ab2363dd97c8e034451d5fe02dad76dc71ae96daddcee9a79d3db"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "4d6fd03befe934d6cdeb8d1374dd209c137d12180a4df429c622db2f8831277b"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "dfd0cbf685e118dfac046ac35ebc423ca7c3ff407e39ae354abb51008d83c02f"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "40a3940e923543bc2c654d5e10542855d89843f4ae5838c643993044a12dc5f8"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "212c312951bcdd0062eda424eaa2c99effe5df940c7fb1543a28339a590b77b3"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "bafa147b2a1f40faabce5da155c8ff8676b327e702cc5f2eeee87873798c1ffb"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "a1132d9ef93bcbff5d5edddd32f554602ca59d9ad37cbab451f73ee957448af0"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "24e89f6eff34cd5781c02cbd265c1a5b3c4dbd0291d1e74baa0bc21279a15871"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "cb4d57d9ca0a018b6c20068ba12024a122cdbec89427dfb01c9ea2d0dd40c554"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni1\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "b51d7a76bfa695aaac9ecfeaa15a67dccc8e991d89b8eec5be5d075746966b1c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni1",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni1\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "14b2b528135e8e0c6c3b26bee3a836f6a6ce243b0f9a3b878d2339d99375413a"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "c39b043d782d2b4cd3fb2595af5c45a74935980233297df8d4c77e2104b4adc7"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "0ea3fdaee060ba7913385aa895894a97b60b49b6b7d48308c590a6a73d1b3903"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "23976ec992ab882622890b448f78e47799a3d3509a3c57c197fbb3d1a00a2cab"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "03057559a0247ffc1dbde847e03519e18b8259b5a0f8f1aa784a4e0c62b555fc"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "fe1aaf97826b711cac2111aa54d0b35f8da6a03e9ffe4e57d60419e2a7376677"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "3f1f07e1a293b4880cde9e40f320c1db6510a51171a553d4b29410215d4edade"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "f61d1bb1747057eff2b9c87da19be43b624f761c0b448a5507f96bdec1001b32"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "53e36b98dd1c73d7623100991e28c2d0f8419451b1ac495595cc3ed891dda92a"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "a7304bdd1ada6ddfd9356d7464879fa0aa902b90e53d242d7c957ff7cb5b0c19"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "848e77469c49431471360f386d8b77e71612d924202a9b38c64436472c962ff4"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "c97c9fc5d89f7be4632c0ccc6a4b1d42475703b3402b10d2ea1608a52df0f03a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "4e55e829d63c2150a8baa98b795f9fc2106894fcf954ad4f49dc6dadbd072286"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "02c922947075521805e9c55b04f26cb2dda71c8362714cf8ed3d13015949e88e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "a3a45cd290e1a4de14c9c57da7c4562be21fb1267f1c3272366423bea836f599"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "33dc123fe2646dfe854ade2d0e9750e2711bbbe121ec8f9b9cf0aa1511bf434c"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "4ad4b573633bc013dfef8ea00f4e94bfbbfd362d271107fb90a18c659a141671"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "b27a3c0a225dd71141e0ea918d3bbd2c68ae5c39e5049ca9676466bdb59eec41"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "61c8d169236ac41c6c828cb0898ba7287d3c89e6dd0ad19f4de34cb766e55a5d"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "631169544b53896343dfc2ac16fa7f39a0904b675c87ebf0915f2fd95323dd0a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "f45864bef63a3376fc875b9dd8d303a417f4774cf047442ff0213ac27900315d"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "d30f3ac19bd0bbb7b1460a26b2c54bbe13f795d776e0fd1afffd528a2953ed4d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "33d894f80e4ff9f88be1c7a79c07e4d8b62456e89bcbfcd5cb16de6e529b60d1"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\macaroni2\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "10607007a8bfbae7ff77fff70530e44dddd46e00d3b77376ed5624c92b79c9fc"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "macaroni2",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\macaroni2\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "fecde5275aaef1db398c8047f9aca1b2481d90dac001a29055c39c597f4c3119"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "a026d2d8a48bc6dd2645223b87664671c481809848c0079562813575d5991c5a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "6c0c39f4709533f0f0767c65daf578e925f268f4d0be72a1f5bbc74c4ce40509"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "0bad5e4723ec920452524b6e1be5c50747e8a7b2f1a17df505a3245a3266e94f"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "59bbfe3455385a3cdee8eba44d7ed04927af5f2b7a34b91e28390a4f6f6ba5d6"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "606884e6ae97c5eb5b631e518896ef9245b046cce5ed413fce090656e33702dd"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "3a1644eafc797a2a40299f83a82f3ce1281b171d8d7e2671df8b2aef9921711c"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "1386676a9a1ab37fcdf906ff87dd9f50108fa26a2b113b7ec414d5b71e038b26"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "7d35747a0d7920609fd9969cbe7346a93ded42165e427be385e4912e5997a7ea"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "f2f00870d21b8dc84ac3295f8511d07d30f84b8344ae10033ef779dd95d0c717"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "b18ee2f296e780b5848c8a7c6b1185d67e1ed68859e2ef5fa11aef2dc13f0db3"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "d6732eada2c9e0bb682907a76d518eadce2283e15f90907c0da9aa71942c0797"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "d53bce7098020319c5435206664885f61c6577b8779955d7d8252a69c8323e38"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "bce0c66304f3f02fb59bcc73188eedb3c0e9b0471d7f810c918dcd7a4dadb6e2"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "3622cb9bdc120b1d8de2fef96310be5e976dfb018b453cdf5975895516d761cb"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "447674af14a9b4ebbe1878d44b4b44344b499c0ec3bf81585fc4283502ad4fc3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "7711ceaf2bc6cd5787a3d7eb13379ae1af177868bfbd89ce8e397805779d6ea9"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "6e91d012260bcd397d0b8e6dc21ca7690c216c372a9a0d94442292f17206850d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "3680c2ea67658cc5ebda825ba21d43e0417d6d4b6d1459679e6128c5cf657d39"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "a78007c7ed41be2218645cf936beb451a0e5918af3b2dbd345bfe838a16a20a3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "868f5e93d111977158bfeac432574c6eef7081164b0bf86ca1fd9a8210ea5275"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "753aac5aa15126b46020d01133492c79314a1b1d8c661675c9fc4f0f68ea756e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "2d2d3690467eb5ae71243073a531b1b4f552b60cdd1d7a3adce56950c1f8a22b"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb1\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "6d279261c1290e511853c98d0230fe67a82ef92cd430a85d5f83ad014d869ee3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb1",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb1\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "312b43a9cd14e1518e5dda235c926924df3d52ad9ee7a1f57dbc756891934b4a"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "15606eb645a318357620c41e9cf29a99fc56640a0dfd0107b6a2a766175699a2"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "dd04ad2634f842fcebba75da0a4acb46736ccca09730643d721d7f5e76707d73"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "6b67673f403a1a3a1abf4d909a280d488555d43c9a5dd8f494db0191e7cebff3"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "a7635d5eff24848da49a7603b3f2a0a19ecbf05621bb340efb0afb146895970f"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "575ef8f6e279d0723560a93ddb168ed5c238debb9034432d7a12f3ed78706122"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "0e5347890188bdd4e9cf4671d241ccd244d2bc888ad0598f6f8600a1c5ea9a60"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "55a3fd9f905a42a6e8789b0d2df21daacb3c64d6ad8176cd4943ec175ab4da5d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "a3c20bc3917b5bdebdca6f7730a132b17767a2abf290baf613277f7631016c00"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "4bb6354462acfc55c634f15486d9d2cf132c43d34dbecdf89c0d08b0a3743bb6"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "912bde3a9116d8977a1b34f89c9b7bffbeb203ca35dd586d60c5c38646c5c4a4"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "537492f007d54675245d4297ab3a5269be2e74405bee9f82ab3766b8897edcf8"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "3738779490e87b6ec36aca06e605d6caf26a6639b86ae2faab5a81947d77497b"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "a4addfd9208588a1f09b30fab580dac0e1703a4eb6669f7fc05d625b6d1ce8e7"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "0c161fcdb3fc30c21f6904e5d4d7a5f79a810e2b11c0c176f6fedcbe1ad7501c"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "bdba045b0423fc2e880fcf34017839aacb21d343886603bf7d5414f212b6afed"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "45dfbc549eac8041491008bfb299513d684567313c56b66e15effa5777ccdedf"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "b49b796e22039f65be7925cba816dd4431ce411a60b75091815ac8fc4941a45e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "27838636b5becbc5e78e1a3a985b022aaf0aee146bb0ef6ac0c9783b7612faa6"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "a628b0a0b6e8ff578dbc88eaa4bd8ae54e04b8f4254be34bf522935ae2eeb95d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "ec1df6c590c66e0a430ad09a28166f7a27298a15ca6de87d9a4d1ddecc1a135f"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "8faffe04649223fd8f8c5406d406af510b71ba75ca4bdc91a526f68edf46f66e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "0e8ef3a9e6b8a48c32e8c9537f29f92e766aaa18f72799857ce99556bce898d1"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb2\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "8ac6309df2599a7b976b2bbc76dfb16437fafe15f1e3765f90b79dcccabea9b5"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb2",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb2\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "ee6dfc176879005ab4528543d75dd5a7a3c72b99b82cfe82f5ca05e4f8744605"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "941ca101df3f755f6e9cf17c45565f3e69657c0007f9c9a1b186f11ed875ebf5"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "447fa0a3ff8682b3ed6478ba0053a09cab4995f5708274b72674da909c50e327"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "ff8449eca8b6d0d1737062b8312a4e39e2d5ac1901b70d91ad0839f4c1ef6b0d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "2403bbc519770cbde7c33890f7244f014d7383e255dc7f2f17293c4c77fd4651"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "23d5692a3370e2ded76c8cf23f99ad857ea00d35410565fb38a1ec5c4f3d5b33"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "87d2acc9fd05f1440a64b4749d91e0e90e96a128d2859eb3e4ae36df7bb86cc4"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "bae7368a9c9c97b16930773350be6386586541b53bc82a85e40e2a73340ff5c2"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "fa9ad8be3d08f506093bc43806d826df3bb523d42db690dd3175f1cd98acbda0"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "0e299cd02a348e226f6caa6b1ff63810ae1a5fa178a483db71e11819116d463b"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "5df65ebc6df1d35497f250203064d079935df8859f466e050517ec87b49e3c63"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "c4b22853fac523800fb2ccfdee1add49dbb2bf50dcb33620363cf57e0998038d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "c81d948eca01bcc0ea8bc0b31312de3c4d875c35c1fcf6e3e9a6dbbc8e3fb36c"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "dcd472b2a7ced4005f35e332be2a23c02fb6cf1e1569dad2941854eb2723937b"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "9ef3a10e443ed2490c8835c5b9454f333a742beaf03fcfe995de481b3424a35c"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "4e7657aba743ea1e508221fe5aa3bc6f1725736864cd59d5e22d09f326fc9756"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "36cda2af55550ac576c36217db5ee9c65c47cb0651cf7eafd9b10a763ba1e28e"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "e99a8a0256e654155bcb497467f7af96b73ab8b201448a14152bf6fde21323fb"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "47f7e8d9849174ebdbd5a42600f692b3cde970004ee6059a2a70fc80ea41fb4e"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d14975abd5cea499c1db76f9ae467784f61734761a52a9e47369a375a3b706ba"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "6b23139eb812b4831f9875696b2863f4a0d8a5fe27dc62d3cfb2d58776da84ea"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "d0373c18c0f2e05433fb3a75cbd8ae343ddd6a80b6a4cea962e4b67b81eb265a"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "671a5169b2a37ae17cc3af6e76aa966bd0296c4968cabd9dce2be5c64a64e385"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb3\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "3516bbc4b6d178738e584b7b31aec365bf731109c9c03c29eddc690a0482644e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb3",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb3\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "ba13626e169774b03b35f6b861ca7535c190d3dc3f5240521b30c0622cd70b5e"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "29795ee783b4848c93dc34c3118eb28ad8ae67a171dd7a28ead9c685b528fb61"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "99bd136c3aaeb8f9c325cce9b6901a4804ec128a826926f617e7008eb27ae13e"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "ae615337b0c7cfcafb8efec000ea340f7e1860924ade77bc8533b4515a4afb96"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "082673d204dcf1f283f681d4b5132db84ee72ce180ad429ef7aefd415508bb8c"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "9aa22b3a7d0ae40510247d01fd2890eb047b894ccb70dc4f16e60cde33c54469"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "56869ebc54ffad0d2aa6de02bd2ab927e5ce241057bd89715af85eb2b58c2517"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "3e60681df3e68b2aa794aef459f70461462be1695cb4eadf29eae05228275297"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "4f6e9042dfb0b373e8005b08c1f33763298acbbe4ac38e9f11eb10b6cc76fdaf"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "1dfcd32c088a7d27a4df8a8e2c2067513928764e85e52462bed21392061cb45e"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "1b12f0d8612daa990d16cba56cde10a3517b6c79992ced6a0dc7e9fd9cc8c453"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "eb6cf1a9566f1c66e373b7ab6b942147a745338ee18571fc42a2759585d1cdc1"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "eec2ca4183517105cd4411d530e15ca2435c7169b417b5ca6bfa4db2000c717c"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "77e7901ad111dab245621c3e02ea72abd5924221683fda433b996ff9e64f94ea"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "821426c5ce7e14a3093b64c1adff8af6c5c67b08559a6d15d2a02ffb76d9129a"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "82b9a326d81b8e43420a3586bab9d4764672c8ad7a0f456585d5a5224cc0754d"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "cc5ff8f1314c538f36f0ff7838c21ad903f19abfa0921e5e6a6b7dc337784634"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "bd36d5f9ba412be89c7a462b676ba2ebcf42c368a60e2f225fd99be6529f36b7"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "9a62395d4be43d1676823e4c160657b9ff4a0e8de2b4f5d498a638c32f5eddd1"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "70f953e3823d477e54b9ef5a6b34c7ca5ad111b1074b353a2e40f5f8dab71074"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "8454ffb357d7261336bd54d123ca8991dbea630500fb2e8c7eed850d3f3437c9"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "a1ae5ee82df567403199262b8b0d9737ae1e5b70c01179b267009d425714d9d4"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "af64b6ff1a6958dcf188111bfcb052f677768940a4b6b19b5302ddcd64f9fadb"
+    },
+    {
+      "family": "new_dino",
+      "method": "anomalydino",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\anomalydino\\pcb4\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "e3e3fb195c42e372503d755e9e5359580c9d15042fd3726bfd38ceb12a486f31"
+    },
+    {
+      "family": "new_dino",
+      "method": "balanced_memory",
+      "category": "pcb4",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\runs\\balanced_memory\\pcb4\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "4f95eb297e9b916f5216593135819e2f9b1706adc76e5f097f66beab0edaef73"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "dbfb20b4c32ba28af94b3875b424c1c1212d468894f0540f7082d27fe0a32331"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "57188e256b66bdc70f94262318bbf79f271c00013f064b2fea3df0d36ff7c543"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "f97f679d42d0ab22cac0a9230f613261360a04b9978c7a18facfb35c3aaba294"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "ed66be425441b8d47c790a196ecc46b0da032ab61ab8f860de4242adf491c8eb"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "21c6eb4916e19d2994f1cd57c75c511ebe65ef143a3b8df69551bddf23cd1ca9"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "64591cc64fc8bd2240a0d8d867b857f5e16a52d88aa41f19b35228d13c262143"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "35d3b11577a6a4425f9085736b5240547bbb6c9f075e7d9d1f82c35f25fd4c13"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "9ece779bfcba8c694a2e7364cc4d30785f69ebd4e3d00b4a8292c5e114796727"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "17e98bf7050e2a34dd1848fbb654bf12bfc0a60513e7e8c456fae540a3cad218"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d4d6e99fdae22b429f1154f6cca1e43c84a7001f9f6b0562986fd59bf7eda4bb"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "5d2c16924673144a77f80937944a52ed74f37cd9863edd14e7a09f22076a1780"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "aeaf7eb5ed167171f1599286bca38245b7b86ef35a05fc8b55eb0b358f2a1ec9"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "4639f02827e5f666cbf5e91d26593a2815b2e8daf22131c5cf2b8f7c23d757b1"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "a5d746c939230bb0beeb14347161c770b35143897cdbd661bc3e706ef3ead293"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "9ca909024a09845db29e6f9fd87300ff664c6f001219f89e32dd79421661bc88"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "4b7155f2df16012b39dec93845f3228ecdd222686b943fed661aefe441b30329"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "61d802ff3ff18a194202d35c1ad42e2ae3dedd8811eefa3b526c53fdbc97ca8a"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "676bcac4be154536534dab86eee8878143edfdec180b028d1ef1bc3444aa9e31"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "7bf13215a9311fb52fe779dcd36152c2b6d2a912a61560f6016aa3712542dee4"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "5dd17588938e37c9213f1fde8ce51c346127835636a1e4fab1169a88cb2297d3"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "ea51abff450decaf69c55f936949a9f7c3aff1c3a4b2ce0388f6e698808f6fe0"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "7f89dbdf6ba9cf8aa9c615ae056cd32476a9f95ae8b4edf6d44ae81e1f9d5b91"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "eaf8774d1b267da90030193a12791b6c92f2398917f7b94a91707f3315eaa066"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "531c73444af4fd837657ac94f4c9428f7c00f995e8d879bcad4030a54c2a51b5"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "063e20ec5f31d1fda216639ccc7e17123a1c427801101287147b3d09aa278714"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "4fea62970f1ef72e81b8afa3f9fe10494e60b1eb2ef5766972309c4b6d76e6af"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "6c7f2b2b1c698bd7ce06b2f9da387a6a5e89c87585eab94078c827aa9b51c7db"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "3bf7a2a607d5563d4b1fe810fc2df91489cb30513ce5c4ecc5b9e1e4879e4946"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "3d255d06fe364c52d5cd71bc165e168533d33a129bf6c8b7ab3c1ad4fb27309b"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "d059b97f9b34cbcb527dbb8e4940f326a37b18de67181773445cc7d87bce1156"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "34eefd0be0b05811c06338fe5ba9dfeae99b67dcc9497f2429465fe9e82bfed0"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "d9b8f2a46d02edc3acf460a94f874db49cd7a6d00d048c539717a25839480e9f"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "c002d0f3df4c832941dc359c0b5e5b9d2c7223032f7482bc84b0cfb0a6cedbab"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "bab941811e96a4a4c809041d05d11fda88e8e61b0d3064cfb4c101bafc52e037"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "9df863fd866cac7bbf1614dbec808bf9fe4172e4a995e97c9c6c6b4e5d621aa1"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "5f72dbf7430abaac7c3572e2630dafc3706ac96f3f20aca8687fbc243e710c83"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "5c321993193555c69cdac135ef49a75548e8d7a1ac59c9a43639422b2336c28d"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "a2ea09e286f87cf5233dbb14ccf3ffdb4dfa43d0bbb5c532907d2e59bc6d3126"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "0d8e8bcd95c2833214bc38b0d250bfb80717777955b13b0aad00c06db07f9380"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "4fc11bc2481784d2fb73bd8402f087ac24bf33181ac8ec6be5091f9d24894086"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "4bcc100cfa15a20bb5f6d198387e7b68a3597d07575043d8f450d634d0604a9f"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "4e7318201821e35d5187c6f4ce92ec83f79e5dfab0603d4b8e090d940066c086"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "aa6e7760a6d99d528dfd5c85621a12cbcd13ff8f7d63401dd889acf69fad1ec3"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "837afe87e285aa23d4791f3887dce27c520a9b6724d418752ae57fe1ea564b47"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "e240ba6c31fc7b078cbea2ed77310b5f84586056c517ec1469a4d4f8a1b35d7a"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "46a5657b6197c5bf489310438ab695efcdfcdfbac183d753c36005cec7f7b542"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "068fcae3f2994d514e955a529499d17eadf2e3300e5f0a0717ab22c592f3f3a1"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "a8b7759d3a2d20603404c12a7babadb275c4cf9ee38e1c18a781c324e024587f"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "38a4bd730db41efe5a23745b6cbf26cb9bc3293369dc70c679d28aaefcba73e7"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "82bbf37c35be08253eae09abc92733278b73bb72afe3c009d74e495d1774d63d"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "032f0476675079536518fa1558b8a8d7f98a956b601f0d727249f4b2c30a91c9"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "4944aba258f28782712a1a096087d3a941d17769ad5dafaea771bd77503d707e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "fe98224933d7ae2e7e91080f537dd4b65137a3dc99add3108dacd19e8d61b5f2"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "857f5ddc8bc464f1025ae4cb0b29306ae8720c602898a634246def7667003332"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "2d1598b4cc6f21c2b259e163437e1517294814c668844dbf1e9f75b4af97511e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "b1ee459791f97edffb1367f881b7d9de9165dfb897b375cab9c5f14eb29aa41f"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "927c5e5dfbc2a8ff1ce59f58dc0e350d70f8d4751416f8511486bc147366e1ec"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d6405cd3275893d9b98aa49fb67553d635794b9d8ce79098ff4a36a98eeb62a6"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "a761b6db893eb66a7b26ecc596c5cf5b43c2b0ab360c618b8cc62c491221adf4"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "797591d2c2575aecf4f57f79943db82db5ceb81d9a4f444f4c88836035f0178d"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "6af5d2adadd8c2f679a69e87a05da26f070a5b852152943de3382d705bcacbdc"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "a35335e85c3a6e0a35e9e74a8cdbb41609bf655148744fb38a5ca9630ff7e2e0"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "13eb6576195fb6eebaae5632905f94ac3f30a4cdcec57547d386d8069c73f03e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "53d28ca126e1e906946b4dccdb28d2b8587f88e9568fabdcd8aa3699c744d5f6"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "753a48fd3b0417699b077b0d2745a26246684c6153bc34766106c819304f74d4"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "d9f7c12b83a6a119683bbd44733489c5a042268f4262903c85fbd470b5f20c0e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "f1bd608a8adb7f80ef62aa4e0b1b55255e014fddc2ffdcbb939dab4aaa815e88"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "5de5a68bcb690c994bc3bd6d82a7fdb0f21d810288a4860f9211f4762de21c44"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "2864638b93817167b77ff2994cef243026616638f927e5da806252a59fbe6801"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "5384353c3c7065d78f8914d356cf5a6e6d4b9e5105310b2674ca151c78607f82"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "15c75a0cd928e20defa08792d13397dbb0027daa0b2cf55e9eb6495d252e58b4"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\anomalydino\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "fe2161c2f6aeeafda16a149c461e282a60b1847bf29f6ca5b8fd0a890f8f9474"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "0f198c29ea37167984456f6de768bfb1e89a68d36ba09ae5cf416f32fdf6da17"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "2e90e403d1a11269132508a054512267d426d376336e05ff0b669d2bba218b96"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "56e065c0b7adda515fe8fe71afb7a322d68baf760fdc6e466ff023daef617fc0"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "638103b79efbeef6025eeccd988b9a38659e6d323dc5fbbd3ee145730ed76553"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "f67675a822e2e0b4cba7f44f89afbe482758ab73479537641b06c8895c3c58c5"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "2618614b835a578a5632ae83ffb1656fb1ef365aeb82f9579ece8994905b3e3c"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "b90a41f3829a4cd41dcdd8823c43606ee4d324482fe61cfb0c6d77d6cb139c75"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "668fd7ea9a36fb995458e71d4e309f6e625313d23a11497fd6695ca15836c952"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "ae6524f0efc82c35501795c25509b8a7649f0a1b6666ff17f0cc001e0e40fc80"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "d563f5d4bba48972b693a21dbb13d5b8a7272c895d481892017730197675e870"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "ccea958ce7fa9c292562bc4115561d2b6aa30bb9735815fda4128f43855976bc"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "2f71d43bb945c0559beb02a5684cb18276947ac37f89f653536c3b78fe6081ab"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "28b3520c010560a4f32db9f4f665e6a1acec2caefd63be9b36379d807ef5a09c"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "79882c425098283072f88082865ea873d8c62ff113cbe644016c5ac0b559b533"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "8b36e3f7cef6c217dd2e5a4481e1dd3c92ea03bde9a4a7adc1b6f44509f8f22f"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "819a025878810ed9b16a9714329ad6fa869906137e0d63010fd3ad25173c2cc3"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "b485c60273d927feebb92524b55ecbe233279241c318e705197f04cb13000369"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "0e9056001fd448416ab2dec6afd5940a942ad4c5d7d36727d5c8ec4e41314611"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "b521f846f8f3a62565387c38a380b5986969b5851c37938fcaf3c32aec225e31"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "c3e6448326263c998f98c47cd11c166501c1a9f76348128890bcb4a4d6f12672"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "2da87ddc12ea3bd98e741a48dce68a9e1ca854732a8d33a082410a56a10ddd24"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "dd20e34832cc3fc9025bc638879d9877bdb459c3c337fb3dece49d9c7808b2a6"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "e9b4aeac53daf370d76394c0dda94557abc9313a54434e7b74a053da04cf16ac"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "ce7feb7771c2b9e94718a483e93978c1baa7ec6d2c437f421af8a03533b3a089"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "f6003b777b0f1dedaba45f4ee5c411a340c0b47234caa4024ca365a48dedead2"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "3654edf01182483a2db779f397661162a5961d97c27cbf0799d8b165339fd2eb"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "9847578b64e46dc4312677830819d9581e82349226b73953ddfe1023762e2490"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "bd3f51d3ef5bedd8eaf1b6ae42b9e32fc080a059722d5163aacd175c258fd337"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "7a7ac08ca7b0e6860b340c3892945d707bfabeaa6b05e36dbd943cb778976187"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "6852eb606d2d3d1fb45c9366e159eb6bb5ae467fe121c12d10e5eb0089b5752b"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "c20e91f258d6ae12fb53aecca1daa7773132295ca603ed2e6177ae615ed1ab55"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "c57c2fe5ed77458e9cc3d181fb566b8d14081f4a16e95bd6b7c18064d1d46580"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "774ab201cd69246659e4ddabf7bd4127fa8bad40064e4cafc3aca3e10ca13c67"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "3b96c69f7f72897ad3845759bff9fde0d802e7f284117d7249a77e00ae3532bf"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "f894b11b8f79a9df9fe5abc7253b563d3d0681a2fc11fda11a28adeb4079c9bb"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "6452314761ebabcd542ca8fa70a446f0f54fb61d059084adbf3715e3a9bd6666"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "45efceed2990dfef0231aec8731964e84323ab94016d5850969894ac71f52e6b"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "4593f9151f63b3340173042774eadbd9be1bb95b3799874517f6b42615a32298"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "8d786beb518a28222b9b38eae4b801d42051b2da54925036daa9614735cb4d82"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "626de79d2e6d1dfdf3f9b1b536d3986dfea2511e2bf790666e8608512eeba4a9"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "c303efae7557a9cc3fc5a933ca1f8bd02e463b406bba76e38cac6487f7e8817c"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "6e9d2962173bac6486c97714280f569914091c1a7ca7a819f58eb23870b28144"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "bcec775b97947c00b567fac547dcfe326aa262fb889fad76be2af70b732482f4"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "cf69f24ef1e31cb3c66b50dcaafc4d9b3763ce6845592af85e2deb1870de4d84"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "324e48ac2e8ab35522f73ed1bfb3189f060d5511d10d4b4b4d4b0dc90298cb6e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "c30e4b562d6dfd692a054cdf7cd5cb483b4ccbc5fa4460d5ee77fd57790f245f"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "b91b0975e36ac27b1fae4f41e9727d4529f1c65579255dee9766ff54391796d8"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "4cf4f9419b807064cb1c9e114fb43cd266bad28f90c7a03a4d7720f9c3369ac4"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "55b28fae7450adaf13d8ed02dfc4c6499aec39147fda9c8320caaaee377011b8"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "f71e72d4614cb9ed21bdfe0298208a353d29b6da27339162b2bbe40d7cd60c3a"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "b1f4bf15da31789f12ab7e32fc6b2bac89e518031ed2f44a4a2d2c04e1d8ec65"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "6c7c25915627fc0a6f4b546022cb157b49f58f675cd413cbd5f75b865a6674da"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "5c2de9d660f5737bdc39df88969b1858203068823226f1ffdd3f55fd3c26c8f1"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "b57884bda0ed8dac47449c74fd37a781ec7f68d93c77c3bb0d0cd141dd387dd8"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "4c36d063811dfe4d37497a3dabfe6d5624afbcc6740b236c785db453bb7c43ed"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "cafd16ea74ae604b6db88d482c8ce06a169573b7f1bad8a2df07e526f76a16a0"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "7586ba30efbe39ba8faeeae7a1fae01fbf7f3e82c44f51bbf718dbc2ee95611e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "72b426419d024268cd5445f9ef64cb5aedca38248610640c41330764d3750ab7"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "ad90c2325b7da1fd57ee9464bd0483af7762fc79ccbb0c8ef35b67d76c68d891"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "ba5d727c50e74c39ee036ef79fe2b22ffcefd461d4325fb55d819011628d53b9"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_1\\seed_0\\metrics.json",
+      "metrics_sha256": "0083f6e3d560f3b477226625de96fa0eca7b20d95dc6df5c6008115805fb409b"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_1\\seed_1\\metrics.json",
+      "metrics_sha256": "f801f718622c9040eabf1bab9dd8d0c8e93def35519626de1c82e2b2dab61d42"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_1\\seed_2\\metrics.json",
+      "metrics_sha256": "4d32c3bfca9ad0ec576bcb3797df6a66e779c98ebdbca4719612f942b7da3b47"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_2\\seed_0\\metrics.json",
+      "metrics_sha256": "2e14a72ff0da9dd205a64c4c1bfaa1f7edfe6af8f6dc96be47aba2290c76d23d"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_2\\seed_1\\metrics.json",
+      "metrics_sha256": "1fc120d404d34df3473e1fee8ae27ab5b71feac0450fb710b5cde6f81bef734c"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_2\\seed_2\\metrics.json",
+      "metrics_sha256": "3d058f7bf66d80b49e834d284a1f476f8d4e1b058e99bac62a793e3b5599e14c"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_4\\seed_0\\metrics.json",
+      "metrics_sha256": "bf6e6b885554f6f2eab189a17c214df31e1057544b3d834e0d94f86945945104"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_4\\seed_1\\metrics.json",
+      "metrics_sha256": "b0c1c05ad82865a71dd728510d405221c43db1d26b87bf45aa111d5f61306e88"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_4\\seed_2\\metrics.json",
+      "metrics_sha256": "ddcf5c8c148df57ffd90ee276cfbff6d6941f4b5a44ba4b097f783cfd61112aa"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "90553bfccfb6f60f30b5c7bb14431a1899cecebd9a2e92552099d5d472309cd9"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "fa6ef0371b5fd166a1e5d97a94bc87c65325c35ec532816cfbc7c6fe65b4cb8e"
+    },
+    {
+      "family": "legacy_full_balanced",
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\balanced_memory\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "33d2f8fc405452d68f706eae8eacf0539b9c75659fa4cc1796179e50defbaaee"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\candle\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "c4f1af198b8ae5f968f44b6dad6016d37be983dab80e660d8b0307e1523dca48"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\candle\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "c2ba04c5d190af6b15e82a08da6d152efbea33051e06bff9b06d277a272f29e1"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\candle\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "e90defcf4ab7887a251f848ab353ff4191d5dcc76d6a3b11d8c96504303446c5"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\capsules\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "e61e5ca756b0d735d486aade93974b910158dea49946cab308b19d47480ede73"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\capsules\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "0f17a4a1441ba441f915d89f4abc20168ecd7a8cf47e1c9fd78c25b23cb18f18"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\capsules\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "2b565462ed457402cab04713741546c6d16a3b5e03557a25751e0fc1038765b2"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\cashew\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "04aec3c2c9b1e1be82bdd5f1cdfe503e7a57d9fd3e1a51ef0b6c5d27fcd128b4"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\cashew\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "08ac4057eeaec08558285d57fdfb54ece062b1cf83e5a4caa8274132df2c5e35"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\cashew\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "990a635c11e444c41ea92800e46c19ff76730aaeb7697d8dce853854187129c4"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\chewinggum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "7eb0a8464e6fb6041d8c43227c6b379a5c924e503e4ca7e440f74279ba80d4e9"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\chewinggum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "fc9429a7d5d2971eb045b21810a94a13c78db637a32e5469a9de095ff5efe2c1"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\chewinggum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "926384cbfc025a095c1cddaef10b39fd1a635552527d0931aa47f8ea74a087e5"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "773acc0f68c0c5c0411ecaf2b022333b449d47fb30353bc163b59e4ce71dec11"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "63137d58d088719e573b31a0aaaad8cbc71d7bab95f60dd5e9adfb4bbc75e932"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "9b7356966aff8f18691a7da3b46052cc9dd1e4f43d29fd5fecdbdccfae3c5b52"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\pipe_fryum\\shot_8\\seed_0\\metrics.json",
+      "metrics_sha256": "5ccd22de3e7862778cc7d8c4be7220117a533fe196692815d835a5c3810c7a99"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\pipe_fryum\\shot_8\\seed_1\\metrics.json",
+      "metrics_sha256": "9a62eddfe3dbeca0dc57ec11a8abadd95a5de26fa6c27535431db7cc754ffb23"
+    },
+    {
+      "family": "legacy_rgb8",
+      "method": "template",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "metrics_path": "outputs\\extensions_20261125\\optional_legacy\\template\\pipe_fryum\\shot_8\\seed_2\\metrics.json",
+      "metrics_sha256": "15641b34d171853b8fe5d2515f2e415157206988785be39239b3ffdc5b25d2e5"
+    }
+  ]
+}

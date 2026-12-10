@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    "extensions\\build_report_assets.py": "c98754b21da5a9fe560ed809a574c8bd06f5e57a1126047126f0261d698be84a",
+    "outputs\\extensions_20261125\\analysis\\expanded_analysis.json": "b2e401db4cb6d01873c6decd9ff8e23c6e238a36fd53e069f4ded72c4c7edcaa",
+    "outputs\\extensions_20261125\\reliability\\summary.json": "cdf96c48d88c3f2611adbab67ffff71c547cd7c48da4d023f7c13624afd1292d",
+    "outputs\\extensions_20261125\\reliability\\conformal\\summary.json": "f2b33c43d6d8a74384ba882a3f32013c397ccf69c6fd2e8f6d128222f55b75be",
+    "outputs\\extensions_20261125\\optional_legacy\\summary.json": "083e113e67e248b71215e6e00580d97fc114395bfbf4e111cb864949513b753d",
+    "outputs\\extensions_20261125\\qualitative\\defect_geometry_analysis.json": "7a714e9ffeee0676ad03fd351e13e6ebb5da9c0d618385e8625d0b9496d12738",
+    "outputs\\extensions_20261125\\efficiency_expanded.json": "dee38306ca21f9ee5b4c2a39da2235fdfdb69d375849218cba9f2538c8b394b0",
+    "extensions\\dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+    "memory_selection.py": "71375a537161757cbe7944db840b5f7a7d768dbac15ee727ac11eeddc9977b52",
+    "third_party\\AnomalyDINO\\src\\backbones.py": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+    "third_party\\AnomalyDINO\\src\\utils.py": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+    "extensions\\benchmark_expanded.py": "44b9c88522381f57b0205e55f6f6932ac1bc5b1f3d2ef6de9f334f5d378fcf39",
+    "outputs\\extensions_20261125\\memory_profiles\\summary.json": "2e9ea44c6fbac2646d369f98cab1425ee8212de9a417d4252afa531048964d38",
+    "extensions\\profile_memory.py": "5ee94ef44ce777d90651bc2162dbd6ed66f187949b3503552f74abc04242e0da",
+    "outputs\\extensions_20261125\\benchmark_baselines.json": "7a68de1c2bc67c110aa060cf856bcd0f6bd8540cea611fad3c2c97507a6af74f",
+    "outputs\\extensions_20261125\\runs_robustness\\summary.json": "c7abea936db95af03cdbcaa820b1710e155c36c18b359f921c2f5562d997c8ec",
+    "outputs\\extensions_20261125\\qualitative\\cross_category_selections.json": "bcab0c3553da8416e7a16dd4bb83604fb2aed4adb87381dff5d22ad89763bb3d"
+  },
+  "missing_or_incomplete": [],
+  "status": "complete",
+  "rule": "Only complete category-by-seed grids become macro results; no imputation.",
+  "AnomalyCLIP_and_fusion": "blocked: official checkpoint and base model are unavailable; download permission denied"
+}

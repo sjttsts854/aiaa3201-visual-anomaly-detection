@@ -1,0 +1,17 @@
+{
+  "method": "template",
+  "category": "candle",
+  "shot": 2,
+  "seed": 0,
+  "resolution": 448,
+  "preprocess": "closest RGB template; same resize/crop",
+  "category_manifest_sha256": "2c8c7aad9bf806c494833b1718c5dea9478b13196e8e018eca8a5405bb34f6e9",
+  "references": [
+    "0023.JPG",
+    "0025.JPG"
+  ],
+  "feature_extraction_in_timing": true,
+  "precision": "float32",
+  "faiss_device": "cpu",
+  "backbone": null
+}

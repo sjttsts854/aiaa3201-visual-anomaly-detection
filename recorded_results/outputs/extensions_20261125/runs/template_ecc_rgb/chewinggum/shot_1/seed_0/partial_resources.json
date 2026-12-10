@@ -1,0 +1,17 @@
+{
+  "method": "ecc_rgb",
+  "reference_count": 1,
+  "resolution_short_edge": 448,
+  "reference_selection": "minimum unaligned mean RGB L1",
+  "alignment": "ECC translation",
+  "ecc_attempts": 160,
+  "ecc_successes": 145,
+  "ecc_fallbacks": 15,
+  "fallback_reasons": {
+    "translation_exceeds_fixed_limit": 15
+  },
+  "peak_gpu_allocated_mb": 0.0,
+  "ssim_window": 11,
+  "ssim_sigma": 1.5,
+  "max_translation_fraction": 0.1
+}

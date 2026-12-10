@@ -1,0 +1,28 @@
+Loading model: dinov2_vits14
+Device: cuda
+Smaller edge size: 448
+Using cache found in <PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<PROJECT_ROOT>\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Demo calibrated and verified: anomalydino/candle/shot1
+Demo calibrated and verified: anomalydino/candle/shot8
+Demo calibrated and verified: balanced_memory/candle/shot1
+Demo calibrated and verified: balanced_memory/candle/shot8
+Demo calibrated and verified: dino_multilayer/candle/shot1
+Demo calibrated and verified: dino_multilayer/candle/shot8
+Demo calibrated and verified: dino_foreground/candle/shot1
+Demo calibrated and verified: dino_foreground/candle/shot8
+Demo calibrated and verified: dino_multilayer_balanced25/candle/shot1
+Demo calibrated and verified: dino_multilayer_balanced25/candle/shot8
+Traceback (most recent call last):
+  File "<stdin>", line 15, in <module>
+  File "<PROJECT_ROOT>\extensions\demo_expanded.py", line 429, in main
+    calibrate_entries(entries, args.device, args.overwrite_calibration); return
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\extensions\demo_expanded.py", line 332, in calibrate_entries
+    raise RuntimeError(f"Checkpoint inference differs from the saved first-query experiment: {entry['method']}/{entry['category']}/{entry['shot']}")
+RuntimeError: Checkpoint inference differs from the saved first-query experiment: normal_cae/candle/0

@@ -1,0 +1,1235 @@
+{
+  "status": "complete",
+  "signature": {
+    "category": "capsules",
+    "shot": 8,
+    "seed": 2,
+    "original_predictions_sha256": "7166fef2894f37555c006b75fc17c918c1d1f143c3f6a3d23d504aeca1d03516",
+    "original_config_sha256": "f396312ae7ad906ce264875432d50eeca10ee9aa777359022ff75cd2774902fd",
+    "manifest_category_sha256": "1ab0d49b0c0d343cd1d5409b98e9f8b5ebd1ac9a5fef31ed5c0b8f9e17f2bdd0",
+    "implementation_sha256": {
+      "extensions\\recover_template_metrics.py": "64fdd7f66e2c3a27d559d24c560c822286dde80f2216d8b6059270c34e503636",
+      "template.py": "c0bb30447da40623d5d1ba9feee4b59c0eee7bd947f19f14075ee9c0887ecc24",
+      "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8",
+      "protocol.py": "eda33211b3eab84d7b8b044c096c72bd74d64c55918b794f269975f954c4e4d8",
+      "extensions\\ext_evaluate.py": "50a5017490d9581aeb40f643bfd2a02e773a87cc831807d1ab2fbcdce527e247",
+      "extensions\\extra_metrics.py": "bfede2c85e5de389b8c2b5116bea5cd9d256bfe243e5c697fdae93897caef777",
+      "extensions\\reliability.py": "a39b3cc7ffd855f9a2c2661926caf65914d31e1b99c3ec3e8b2448cb7664daf5",
+      "third_party\\AnomalyDINO\\src\\utils.py": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8"
+    },
+    "pruned_manifest_sha256": "461205ae81fdb809c2f1a272a8a85ad57323584602396c8838a6a1d7b8036512"
+  },
+  "scope": "8-shot only; all six required categories and seeds0/1/2",
+  "original_outputs_modified": false,
+  "new_fit": false,
+  "all_test_maps_hash_verified": true,
+  "all_test_and_calibration_scores_exact": true,
+  "temporary_map_bytes": 192696320,
+  "recovery_seconds": 12.447720100011793,
+  "images": [
+    {
+      "image": "calibration/000.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/001.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/002.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/003.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/004.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/005.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/006.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/007.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/008.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/009.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/010.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/012.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/014.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/015.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/017.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/018.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/019.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/020.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/021.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "calibration/022.JPG",
+      "score_exact": true
+    },
+    {
+      "image": "good/011.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "d56f7035f9630d0dace5c852ce7cb19e8b18c2671e8d3f2645cacd55b9e1ebbb",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/013.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "1a8efd018446fd954e2fa5d15a1409a180e02e036c882d80695f32137eb61a2d",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/016.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "99183142ebb0e236b28fc3c24c67891d1014be0a153e0490047f99796ca2f91a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/024.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "a829c5d9c85906c91c5f7217ca5e22217389f4cc76cc5ec2f09d30a30400a5ce",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/026.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c9d0b1b7d7cfb536fe7ba20a807a9953c01775659b15bc1e1c000600ed74c0b6",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/027.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "582b44326f57fb8e2b4de99091fab79cba7ae61cdcd3a64c3bd13ef50b856a46",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/046.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2bd2bb3f2d0db72c7ca8b749bad99cf93eb04685fef5b27ed77b2d4d13a5ea9f",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/062.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "701571b158d3d5a85798f9dafbed7f69a04ffcaac4c5e5e6cd92ac44cfa3f7a4",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/100.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "5db38f7ba344e8d2c87a5470eadff0b23f8ede89388a2a46e02943f15ab63285",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/107.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "26a27abcb928d077c52754b2a1534f6260e69009ee964116826b190402c2ab46",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/152.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "ab7a7a9d52244723b1756fb61fdc213e978be9140e2c11fa46599965fc3aa9d7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/159.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "041c4c8a48959802e7ff687577b51a5140eeb70789e2ec783dd21e95da2066b6",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/168.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9c03e64d72eb5346ec91c80832d76b878fedbacbb4744faf710b413bd2182127",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/170.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "80c75776999955625b0f5ba4da607527efca4f7155abf4b87581975e1e4e1e52",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/172.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2ec5a50164849b39a2700f4e1f79401ae346490b2ad296efcb6357d7e7904ddd",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/174.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9871a8659d993d5b9e634207ef62c93fc48b3ba0d6791e3963215c2c1f00c01b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/178.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "4f5294e971363274480f4e8b42a490cfa935b861765559e139cdab535011b3f1",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/179.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8d9f435d9d3eafa04869ffa4081a388e3bc8a3f74fdad3d0683aa51ed7fa0c08",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/187.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8365b07a4a05b7f57044792c5fc521e4d20dd96d374154b8439d6b94677ee9b9",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/196.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "b49b573cf79145c40db4719e7c30c11f6ec161250d8b3a2ddd8cf475bc3f227c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/208.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "584fc80f594a10ae208b6dfad5efcc134a3266cdac874442e8aabc13f73c4330",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/214.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "ef988429be96497f8b4d89ba565048194105bd1eb1f8fbce8e8ecd3d9405bdf7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/215.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c4efe41873a1fdc5f7ce11e55c0d57d3d5038c1c073602e4a7e4b6650f2463c8",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/237.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "1b1ce41b814c548d6031cc3acf8d83683bc1926902bcf11926ec3c7e8c9aca98",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/240.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "f0370b293c5f879582334e329fb8f27fefbc555afb757db4d000766677195202",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/261.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "d4e6689eb56ec1a12d0f47dc0b93b6aa0ca713a9882e1e97c7169b9531d0f381",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/286.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "89a5c9b710f64a603e05819e96be24714f5866ce67ea9a51e1834f878dce9748",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/288.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "874c337486d3fbd8f82564dd12af02ed87d7b9a21cd22e9cc744dc08002492a1",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/294.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "abbe1612c1af5f87c019478dd5cdf2c0c4f919fe5adba61424fdb1659fb02297",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/297.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c9405822cb07bdb885900098021ac78e1fba8a05f43655c3e20bbab02bc07f74",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/303.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "bd87d6abf3e8aaf86e5eaff97d0673af69e3db6e66ba791f31cc9915f90b2e7e",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/306.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8d807206ba9704ce07b9a7ee00f07e791623260d434e266b5daac6ae1b57e976",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/320.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "37047d1e1a26614b57fa7ff3d035a76a4ab7674fa4228698bc125695af6bd43a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/324.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "f629d781bfa66c6726d71f2070a999c62565c0b94c1ebbc566a03da050cdedba",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/333.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "cb5972eedc71cba6879a25569f53698b16471b4c8065b8073aec9d0e75d2051c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/363.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2032c2d21df3fed6269658081d2cc5b6a3c3f6b4ea4c3f3191a93f95db214de4",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/377.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "b20c36d1be5e6656389b333770a9044d44c778cc0342f2a86a3c8c331142a2c7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/394.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "d097ef2bf4c0c7b49630c9165a2ce9128e1dffff55b51284e693951ccb80244d",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/400.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2fbfd4efd56e7d7abf66eb0a80222847d68739821daf50a1673b1cf632062eb4",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/402.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "dabbe304e345faf799aece6de99d9b3bdc6a1e710c226400a61a73e1f9e0c459",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/417.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "88d159b820f94bad586940d6f29310cd207a54e7830e00b05ee290a2faed9862",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/423.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "fe7144c4d703ffe88883e0b128db1d453e0bab945b9f2f404485c6a339b01b37",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/427.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2b80271f9a7fb2e8be3a42687ab6eec40e6fed5a4d9c611e5d60d396253cec96",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/457.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "16039ad1957ea6104491e9db6b915e58487a447109964932f0f1127e4ae649c8",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/469.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "57eb7f19cba62020044a40fad4b589b9e17c6760230b164409f24d9cf884a34c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/479.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "6ddf26f535552f68fb5cdbec275ea9f3e21f8ed561697a307b36478b61452ae3",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/483.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "40b9043f90c70b7a80454c1eae58c2469101437ebbd1c086b574733cdb3006e4",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/484.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "7ccaa609f771eae0a9786dc4f1b59fe3e3de357d72075fd7616daed98cdc840b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/488.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "60826d6888f5c883dd9919bcf5778546654b200c92ba7b58d5dd7d68af77592a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/490.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2d4eee949d0d5337e0faedf65020370bfbc98dc6b747c339a40c58fdf3d8785f",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/514.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "a335de6d49d33f300b2f3039ffdfed8a0de8ec88a320efc230d0a49e67043c18",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/518.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "5dc194c1eccbd7284d743433ebc59e87d70d6dab0c1142f8b54c11c53c2060d6",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/520.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c07031d011bb7bb6dc35c00b9d564f04c3a062bc39830b34ac321afcdaf0aede",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/525.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "6d1740e309a581997e691b836ea84d7b77cd599626e7c4256dd151e662b7768b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/545.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "4ff6b9eb9af889abac6112f5d790c2aba60504019fc681b064d88a440c768bcb",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/552.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "4d66c492e2933c836ea5249bced47707320bb0a3ad4ae04fc95a98ac898aef43",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/569.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2e7dd17fbfa82d7b427e369a17fcca7d702dcd5522e88638ac69fd320b696b3a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/576.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "0189ed3e30c43643a1acb35253269fbc1ef2e94627daa047e86f5a37b5fe4c01",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/580.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "0bc50ad39192545d0766bcaa346d32714b12b51358a33a6980b7a4d9fff8052c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "good/594.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "eae6ffcb43d4d2b51d09890233aa422867d192d4982518907c704a99990bb1a3",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/000.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "06727007ba995920429c9bedd6c3db66dedfe74a26b65b111514bdf75979dd42",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/001.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "bee91e2f66dd0c20273e4e1cb8e192416db0b99a41b4b634f4e6b995a3a3cba4",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/002.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "32cb791248839d0f58d9150bfab27bc4de0896050c6802f04106b8337f16f6ad",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/003.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "a2f476910962498c397b896cbc1c1262721559925e90ca47e9648e97dd822500",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/004.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "df64612dc662791cc2e8f178cc29abae3520a7e7028973ceb32edbc9ad8447d7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/005.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8530927b77e5b30462d0224e1d4f5c9e1df998cff2ec9f5dea1122cf8f40192a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/006.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "68f153b160f12a40957864fa13b615d293e14467c5573afbedf00b715be1811b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/007.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "90b5ac3ea414d1d4db9620f47573d57e188768c747589964a67c9c854f576b19",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/008.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "327e4eb76f8a7bddc0c491b796af6a1a33aedc42861286cb44e960a06b92b99b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/009.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8b98b6225505cdb2e368475221431c976ba416763c4aace0e1dcc0000dda0d3b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/010.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "483596f86ece9cc53056696cf42a0a2473c8086b20f33f0ac6024025e7f34e77",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/011.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "304f52166e468c6ab8ed194a69fd75d30f5cdfcea0debe048f912b698b4893f7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/012.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2374237405c570227843c784eceb4011391e0f52d596f5512bf6e144a669a428",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/013.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "80c36379f3959a5df5aca08d5bac5b648ce14842a90304bf37d22bec2f2baf15",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/014.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9809b52425b8d9f2a202760435d9f25d1132ea5a9ccdedae31747ec2295af401",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/015.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "07635d85cf05abfc9cb458a41960564f6abe17f27cade26d5c6ed4a5af478f08",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/016.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "4d9df4e3c61054aa6a91a0419ad86801f7f63e6620816c7fea0107a52883b259",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/017.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "ed66ffe7641b392d3d2ab0deeb65fe739ae2ab2fc8b8506bda417817c9732a59",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/018.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "cda1ebe8126b0f2ec79985aa16e89529ae226462ed5da3b0b82c4050199a1d1a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/019.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "36259a37ddff7b904e257f2064b92c9c3bc7c3714091d9de2d7a24787b352c59",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/020.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "bbadceb136320509e2570fac92b222a7ef4d5aef727864f5c530adcc7a7526ad",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/021.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "728dc80162b2027b60d4fa71fd7ebbd4475bda8086f501c633e6810bb12f4dbd",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/022.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "003a5c3bf6293a7e8685ee628d58399af7363256e532d21d636978a078998286",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/023.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "cfacc695c83c7adf53efb361d4a69401cc41fad876c4e3e439a396aad3708348",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/024.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9e386090658be4ffc100caaf987b3148e431738a9ab98dc98dc624efbdcee83c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/025.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "d37b8895fb9eec6b6d2b70803b932aead9d35eef68e1167c31c47d35cdce6338",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/026.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8b317c104db351c50eab4c2d2cd87ee223ef715cd260820b3c2b8e89d5143c31",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/027.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "97995f954c0720abbf1ca2288a8566c859584771359e7eb92935e2ca9d0cbe26",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/028.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "cebce8850bb8af713031d32cec66f294581a7e601d73a7d55702eaaac46c1cf9",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/029.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "fd07c7148270c0dd6b11195c2e882f41d002e4688ff7dd71f2192f6516e541b2",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/030.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "fbbdbd27dba46742ed6ccbdaeb04939d894a69aa03c1aa8be3106cb8eda146ce",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/031.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "82e0e1008cdad1568ef7788c8e759f8321b614d1ca44608ce89b93f807f1469f",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/032.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "4d5b7409dd5908e1447218c11c02482b625d5e2172654a7952f4023146d54e8a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/033.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "eb3e73bb0d98dba98716171d932d73206bab1025d91696b68f55cba97ba168a9",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/034.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "4ef960b3e7de130cc6a324b629ce2bae49c99654115daf60ace56ba346a1de49",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/035.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "10c93b71d005c0ee47117d62d7f0d5e294284f3c8353938639c49be0117b50d9",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/036.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "da528c1708ae3bafe4a3549cf193ac93935399769e75e32820655f8821207cb0",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/037.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "782f9b12816f3a71466539b14e2368c44d3ceef5517e5e200ac4a01f970cce45",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/038.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "83c1a54fee7063b682a76a71bf25efccad06a163301acbb5b80a8b20e666c46c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/039.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "6182e1eda8dfafc313b263ac9d5c017ba31a92f449dfd6b5bce87ea6a129c883",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/040.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "7f2d4fd2351640db2e5aaa62c7252efe784aa0c4a16518cfc32e490a34c8bb7a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/041.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "5aabca488b8255685963d661ec309ac0f87c9b02fcb59a573112203c6454f0e6",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/042.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "5f74faabf57336cd2c9872684212368cfa461b5702ba4c1c3413fe6e6714cfb8",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/043.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "eff8335f99a0850aa7c75e2f145ab01fadde6693986990e2c71db5c134b920ce",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/044.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "141ae1d8ae1d60816d87525cd9114205a9095d0755e9e4ffd268779b794b2c02",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/045.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "130d560c0011614445436f809f0c22f25fa2913841d950f3334711db662f76a2",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/046.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "63d29d82ea825af38cbe421391e1bcaf7bb04fe3e930132fef4a21144acc71f5",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/047.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9529a55d624af568a5e836c0e2c9253e569bf400d7777c72f21df7f744d14bb8",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/048.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "40918e4c2bf0fcd1bfde7d7a1a78e2a4c7f82a0f3423a3256d57a3d1e4826063",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/049.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "979223b0a892a6e67fc6f86c1df6a1b909aca09e22c5e36e0e9cb9e39e1bd569",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/050.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c0b8b9bb9c6be3fbda467ab3d902f718d9f788263f13837f555eb9996319e58f",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/051.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "cb1f1a006073fdcbcffadcdc8700a4015405cc5dd0fdc11376a0cf72adfd1176",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/052.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "d212e7c76f646eb9a1b69a50eb0d4e8865c5b36079f2b7c1357092962e1cd5f7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/053.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9eee57d4286935a4054c275137edf0d778224f5bde5aebc5b1828d2567d8bedb",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/054.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "e67774b0dcd8b96acf920ec8c12236983ea0aab3395252ded4a3f5bf7acd1baa",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/055.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "d3855bc305c84a9848e5dda6c1198d274c36b5591cd72948d9d33d6b825aa1a7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/056.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "b87e5f29b9910ee02664be4a48c6e558aa9ff1604e66976101126c8bd5f21ffb",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/057.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "6f5adacc720db6b7ee6ad45b8e3cd012dec12f236d06c7fd592426e7317e189b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/058.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "7b2bb8e70d6f5aeb58474b787485892a047475575155c4800750dcd36d1ab961",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/059.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "01bceb60fef2c11a9a869a105dc64053f633c143c801ee662184404395fe663e",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/060.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "e25215ed85911ade15a4c929555554a8802c48e155c8364d152d8af64f61c73a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/061.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "13e85d75a2b8ba82500c1cd645215428f7430692e0f6d94707f407ff23492655",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/062.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "a641427dfcbffb96c7f10e109b74d74e2345127233d09795038396fd12a41799",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/063.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "a9c81d59406008122774267de13c68a474e0fcd011e7e85928bfd6170088a391",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/064.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9286c429d9f998fb0c9bf3c8f1d5168814c36114c9853b61aec32250b48386db",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/065.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c8df31105857126f1dff996cc9f22fb93800c3b31f95759a582fb943d585152e",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/066.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2d844290bad8324e271988ff38bc4937396d2021b60da27041d232732c478e5b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/067.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2f7810723d645aa37b9e3b49d4c55c77c50d5714d530a102e96be1c3750d085a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/068.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "14ed5c8e1096cd0e7e9e3a0a5da14daf6e2f9e10bfb381472c260c19fbce0fba",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/069.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "fe7b3cfb142da5e9f4069444bb317e2494106d35bc3ae15668c4caad2b72accc",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/070.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "42880c656b96f8c4ad34dfdf5f90e26f39efc96dc68015c866c52a1c37582701",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/071.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "9344b016b6c208dc4697aca5a8e302a41e2f8f7b2f5fe8eead16175f75097a64",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/072.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "ca90f95183bcbfbdb98d57841a8923e2aeee0559c29bff6cfdb4cd5c92e17e5d",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/073.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "011db8879cc4371adf00e72e5f668651a2979f862c68fd2f8062fb0aa0bf762f",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/074.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "8560ba4c32ddb6802dce67c9dfc47f14f2462eaab179560919f56cae8a04539e",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/075.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "fd8545d3163e16ff94b8e3a02f34d76671a258e1a430f81042a32005072c7ffb",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/076.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2c1c29a4c8c6308352f27a8f831f2c178f901e5a7b9510c6ed24f19e61dda0a6",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/077.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "b25667cd928374b9e88dfc8693952f46fc9026b0e77fbfcbc6f0c847fd918b03",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/078.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "edf3f0c9afaaf532c20f164a2136474a92333f16e1b1b22790144c9ea4a72c00",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/079.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c43cb4efe3550742b73e863b83b744a007b710c78ae30a0cead3208224f9eb3c",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/080.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "fcfd43d66266e77313f4525241579195702de8552420ab1dafd88f18bd9c45ff",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/081.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "2addc3d288faca21bd4706f5ad96dd22f7ca4c2c37427d4804357f3070f690a1",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/082.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c101266f48556e9add4d569ee80bbed0b355c69be45015167b5ce43ba554cffe",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/083.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "70cbfebacb469dead54e82d864b25facc33c6cd12dd895ac36141372076f33b8",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/084.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "bc7a98917f5bbd682ae0647d8351b1c423e912fc3e490a03e1c3adbedc921f02",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/085.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c51a41cc60ea985fc60728cbab2271765342c63d43e90c04449f67fbb8fed75a",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/086.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "10fab74af25ef8bf596ce6a7d954c420d80b46d4650ffeef86cced492e516574",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/087.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "070d2af9d07ef4228cbd8360c7c1a83b9f654e737610b2536bf8833b83adcd2d",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/088.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "552daa63045b08792e34d755377d699b002b9fe37021fc66a474d1c0401a94c4",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/089.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "6b1ce26ba60af214db438d423e01d63b0c6373f5d25bd092eca94a3b909bb603",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/090.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "68150adafd08230be318b67b0adec6c98c67261a451d3d26e2c3765a57becff7",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/091.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "729e23cb50549b297092ad3c2c4172fa9db8de5a30b07333b94f7d59928d719b",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/092.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "21e5885d3a8a830488dcf50c846be27793766943e026ac4dd3d9afc775151be2",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/093.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "3908a0ec465e8869bea7f4032c15910118608df94bd97daa6bab547e42764468",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/094.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "113ed8e6980bef4f91ef71458b09d67827a2c6c1f2ff3a416146ddedd6a82894",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/095.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "73cad140186912548cf4b475026a4d882cdb561bb78770ef3a555060f6458bcb",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/096.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "c9674b5fd9ec310428736c2c00f5ed2837f31af62ced9d59595e44a379f5aa85",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/097.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "cf3809fa5dcb20d8cb650e0b58e9393e7dc54c64a35060d8c1a233d1ffb10ad8",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/098.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "244651233722bd5bf3cab1e04aac1991c33b12dc6e881ed712a57d22d4681eed",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    },
+    {
+      "image": "bad/099.JPG",
+      "score_exact": true,
+      "raw_npy_sha256": "93ce95f6a6a552bf4396ac3772276d402bc9e2bdbbc68d019df514480bcc484d",
+      "bytes": 1204352,
+      "proof": "pruned original SHA256 and byte count"
+    }
+  ],
+  "inference_timing": "Preserved original measured seconds; recovery time is not a new latency benchmark",
+  "temporary_maps_removed_after_evaluation": true,
+  "metrics_sha256": "2b565462ed457402cab04713741546c6d16a3b5e03557a25751e0fc1038765b2",
+  "completed_at": "2026-11-25T11:12:27.306705+00:00"
+}

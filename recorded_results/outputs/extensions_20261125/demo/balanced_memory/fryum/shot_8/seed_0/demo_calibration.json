@@ -1,0 +1,158 @@
+{
+  "complete": true,
+  "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "identity": {
+    "policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "category": "fryum",
+    "method": "balanced_memory",
+    "shot": 8,
+    "config_sha256": "fa2440c24a81495ccfee5ce7ea53fe9e7435a241fc3b6dd13a67abff25aba196",
+    "reference_sha256": {
+      "024.JPG": "6a9cb903ba9c16d97fa70fbd5f5b01365d2ac259b30734cd8f16325cd8862568",
+      "025.JPG": "290d87a8e80bceececc15246474b3a9fdca9d8d62118368dde385c46ac9dc2ee",
+      "026.JPG": "9d6ed2247f4b32544bbed306d36d1c1675d986a10dfd438ff2724323159afaa8",
+      "027.JPG": "ac76e66ceb044363f299297a58c2b7e4fcf0bae64a033aa6434ad6fc7a790730",
+      "028.JPG": "e08cc76b66395028e56964e1f6e3b286c7dc3f3a76731151528935855413747c",
+      "029.JPG": "fd0de1f4549fa34612559059dcab63f16aaa8cde92eadbec559dd492fdcd730e",
+      "030.JPG": "4955136c369f428df1737e536387ccf98a77f7d02c8861eadc817d9ce86745f9",
+      "031.JPG": "21ea3ad0cfdd1f8092466bc87afc2f4cebee1fc5c4f2ac7f7393861651ba10a4"
+    },
+    "source_sha256": {
+      "extensions/demo_expanded.py": "776090a10ca8b51bdd27ec708be02216a848da5bd4193bdb7b42b0630efd6d83",
+      "extensions/dino_engine.py": "0587e3947e08e1e15fd253ea75d409f3416a5345d4df39a589cc6b881f3a2d9e",
+      "memory_selection.py": "71375a537161757cbe7944db840b5f7a7d768dbac15ee727ac11eeddc9977b52"
+    },
+    "device": "cuda",
+    "feature_identity": {
+      "cache_version": 1,
+      "model": "dinov2_vits14",
+      "checkpoint_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "dinov2_python_source_sha256": "929c0b25f4287511f065c8696667b39d2b9499c68f284bcab30b3e27099a488f",
+      "wrapper_sha256": "1b3045f5e170bc88a70ac53fdb0cc9f4a938788c84a80b5af01d1efbc6fa3fd0",
+      "augmentation_sha256": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8",
+      "layers": [
+        5,
+        11
+      ],
+      "resolution_short_edge": 448,
+      "geometry": "official bicubic resize; top-left crop to multiple of 14",
+      "precision": "float32",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "device_type": "cuda"
+    }
+  },
+  "identity_sha256": "bf5493a06f972aeacddfe486159e76f04aac5123509c9c608e631abe4849d81d",
+  "category": "fryum",
+  "method": "balanced_memory",
+  "shot": 8,
+  "seed": 0,
+  "names": [
+    "000.JPG",
+    "001.JPG",
+    "002.JPG",
+    "003.JPG",
+    "004.JPG",
+    "005.JPG",
+    "007.JPG",
+    "008.JPG",
+    "009.JPG",
+    "010.JPG",
+    "011.JPG",
+    "014.JPG",
+    "015.JPG",
+    "016.JPG",
+    "017.JPG",
+    "018.JPG",
+    "019.JPG",
+    "020.JPG",
+    "021.JPG",
+    "022.JPG"
+  ],
+  "source_sha256": {
+    "000.JPG": "e75b22f67206f2ec4951bc701def13e62fe58cbd768cdc6d9e335a7a7dc51c35",
+    "001.JPG": "db8c5161667fad672a900f9720ab101f91bbaf813e7bbe0a2d9e39806f98cb4e",
+    "002.JPG": "0ac8a8dafbd607c42130c0f2edc27d30b0bcd7e7674bb10f8003c30e52ef0eff",
+    "003.JPG": "1cb6417647c8830da9d18f469ddb37fb6f29ced9ed6c09a03f90780583731bff",
+    "004.JPG": "e39301c8d875d8e2f74dcd0cd3f3032656942640587260231917347f92d55566",
+    "005.JPG": "19294ded34b72293913a939244cc3cf3024cec3aa7489c5feddaa6e05037ef00",
+    "007.JPG": "a54e6da817931eb50e6200cdbeb81ddb41363ee9ff8681dff3e5925f3d4d4740",
+    "008.JPG": "3ad1f6d45cdde79f598f46420d608a19f2358ab97d6e18b07103257c20157dfa",
+    "009.JPG": "f021585e5e8a9f683af291fdf7d0395d7a68212a483306adaaaee7cbd846bcf7",
+    "010.JPG": "00772ea832178b01ed94b2af98e9b0e0423226d2c654e4ce57f9bb752f443ead",
+    "011.JPG": "94f3c2c9bb77fa5672fc9a7587d466f880ac9f4168858063fd4f37137c9fa137",
+    "014.JPG": "a26025f4c4befb0f10395ecf5b53dd2bdcc3a333b6e0d107ff7a9e52f62d8e41",
+    "015.JPG": "b85c01693454dbe1f7b5e39de68f93313f9b89a71ed617abf9a33d12c3bb335d",
+    "016.JPG": "b3c3892be523c1e7eec4816caff60f0dcedfc9c973a41745ebe12ba5503cbf77",
+    "017.JPG": "3ffd7a64ab15e87c4e39103296900aaf5baf8684a0641880271e1b7000877e05",
+    "018.JPG": "2443fe812646b8a5621eeafa3bb67a6ac2d6f6c0494d9cd56a77936c15b56c55",
+    "019.JPG": "d24a1fa945f61f6992ab7906fd04629f86110a9f6a47c837a7edf48f665b8411",
+    "020.JPG": "ca9ca86c29489c7fceba1fe9e11e181699da1fac3ec11319f367d92f3038a41c",
+    "021.JPG": "d7afcd20c1cb22e11c477b36b8bcc5f07ffdce79c866ea97d5642db3b680a7d8",
+    "022.JPG": "2a9466b4425786e848511ac4c57ed599dea971b5d9a95819605b168ad77d1fa8"
+  },
+  "scores": [
+    0.09942567745844523,
+    0.10667325258255005,
+    0.08194836775461832,
+    0.09778689543406169,
+    0.09563146829605103,
+    0.09767117500305175,
+    0.07723079522450765,
+    0.10829893350601197,
+    0.11421307325363159,
+    0.1042802890141805,
+    0.1258148948351542,
+    0.10551407734553019,
+    0.11025091807047525,
+    0.09659315745035807,
+    0.09275060097376506,
+    0.09363855918248494,
+    0.08676592111587525,
+    0.09624433120091756,
+    0.0996339758237203,
+    0.08232199748357137
+  ],
+  "threshold": 0.11479316433270773,
+  "threshold_rule": "95th percentile of twenty held-out normal scores",
+  "calibration_used_to_fit_model": false,
+  "heatmap_limits": [
+    0.0,
+    0.2430514097213745
+  ],
+  "heatmap_limits_rule": "fixed global min/max across twenty normal raw maps; vmin includes zero; display only",
+  "formal_batch_threshold": 0.11479316433270773,
+  "calibration_score_max_abs_change_vs_batch": 0.0,
+  "formal_batch_metrics_unchanged": true,
+  "created_utc": "2026-11-25T13:17:58.387150+00:00",
+  "verification": {
+    "first_bad": {
+      "name": "000.JPG",
+      "image_sha256": "44139ec9efb05d7106c45000d65f9310edf3bb47a9931b6a080b91ddd64222d5",
+      "interactive_score": 0.4732251008351644,
+      "formal_batch_score": 0.4732251008351644,
+      "score_absolute_difference": 0.0,
+      "parity_expected": true,
+      "raw_map_max_absolute_difference": 0.0,
+      "map_shape": [
+        32,
+        48
+      ],
+      "parity_passed": true
+    },
+    "first_good": {
+      "name": "006.JPG",
+      "image_sha256": "14645fde04e076f2362aaba6688710c8b29cffe94be14439e880f9cf039f0f83",
+      "interactive_score": 0.09420673449834188,
+      "formal_batch_score": 0.09420673449834188,
+      "score_absolute_difference": 0.0,
+      "parity_expected": false,
+      "raw_map_max_absolute_difference": 0.0,
+      "map_shape": [
+        32,
+        48
+      ],
+      "parity_note": "Batch PCA advances with query order; arbitrary-image PCA resets. No universal batch-score parity is claimed."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "category": "candle",
+  "image_auroc": 0.9366,
+  "test_count": 200,
+  "test_normal_count": 100,
+  "test_anomaly_count": 100,
+  "mean_inference_seconds": 0.08188062787055969,
+  "demo_threshold": 0.15960838388312945,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "pixel_auroc": 0.9836614015832671,
+  "pixel_evaluation": "exact; native mask resolution; all test images including normal; no score normalization",
+  "demo_false_positives": 21,
+  "demo_false_negatives": 6,
+  "metric_device": "cuda"
+}

@@ -1,0 +1,356 @@
+{
+  "status": "passed",
+  "process_exit_code": 0,
+  "at": "2026-11-25T14:06:07.362231+00:00",
+  "run_count": 42,
+  "unique_worker_pids": 42,
+  "all_worker_status_complete": true,
+  "all_plan_bindings_valid": true,
+  "all_source_hashes_unchanged": true,
+  "all_cache_hits_zero_and_misses84": true,
+  "all_bank_selections_match_quiet_timing": true,
+  "formal_calibration_checksum_matches": 42,
+  "formal_calibration_checksum_comparisons": 42,
+  "checksums_use_canonical_json": "sort_keys=True,separators=(comma,colon),matching frozen profiler",
+  "no_extra_inference": true,
+  "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+  "summary_sha256": "2e9ea44c6fbac2646d369f98cab1425ee8212de9a417d4252afa531048964d38",
+  "workers": [
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "worker_pid": 9752,
+      "worker_record_sha256": "c13a32641e616a15f517ffe5bf7bab688075e85428c43ae33a420867ba8cece5",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "candle",
+      "worker_pid": 23380,
+      "worker_record_sha256": "9b44e9aa394fea1eb70cfc8a8d92d0302be2f966bd95b22d31e10af74e602812",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "worker_pid": 22656,
+      "worker_record_sha256": "ead680f1ef8b2256d1260334bf3e2f55b3d034389662077efe0f53c6c2dafa2c",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "candle",
+      "worker_pid": 18344,
+      "worker_record_sha256": "ece327601adff9a66509132f852675008bbaa86fc35321cccfdabc463f6e3e61",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "candle",
+      "worker_pid": 13912,
+      "worker_record_sha256": "b862cdef9dd80157c8f9435c79df97daea74aa3af02fcd033190af950f1eac0e",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "candle",
+      "worker_pid": 40720,
+      "worker_record_sha256": "3d238ee58e17eeb54d8b9c3e3460466f5f70cfcfad5c644e1878eae6a5c8abf0",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "candle",
+      "worker_pid": 18504,
+      "worker_record_sha256": "9a0941184717f54a01fb3c1fcdbe03bf5fb638582f3332469a24453e654b8440",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "worker_pid": 34428,
+      "worker_record_sha256": "32ce114c14684e7e6856427079e4998ede66449ee26efab278369b51ccd15cee",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "capsules",
+      "worker_pid": 12952,
+      "worker_record_sha256": "866b434482b9559c6c969703282be50c6c197e86aadee43488c3808903c96319",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "worker_pid": 34392,
+      "worker_record_sha256": "056674ed339d331b76d4dfc4ce5ddc612f0a307ee5abc5def58cbfbd9c0da16d",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "capsules",
+      "worker_pid": 9256,
+      "worker_record_sha256": "e6f277de12e0d59cb3d75d926a49e32e35217447103a734c24ef898da8291c37",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "capsules",
+      "worker_pid": 41852,
+      "worker_record_sha256": "b2b71c63528592a78882d206d781c2954a3cb7f90a50df1dc0ce3dad90a051fa",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "capsules",
+      "worker_pid": 33696,
+      "worker_record_sha256": "4a70d17fd4f95121a2ea25cf95e19e4ee8a63cc05afdcf72138d81e2bbd2f9a0",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "capsules",
+      "worker_pid": 32960,
+      "worker_record_sha256": "3f174a133d00ce7b73ae1151f155105ac600eb0c11c09ebb27ccfb034cb332c0",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "worker_pid": 37916,
+      "worker_record_sha256": "6bb3b080c4be69bc2c3339419f0037e45842b62413cd69dcef0759cb67cfe100",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "cashew",
+      "worker_pid": 15936,
+      "worker_record_sha256": "a5434b27ca58a71540721c71a65a9b2abbb2cdade16532b54469995401105608",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "worker_pid": 33200,
+      "worker_record_sha256": "bea5ca8734bf4360cc513c27e8c9c3c67e713eb0aa293067be46fd9b374f2644",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "cashew",
+      "worker_pid": 44872,
+      "worker_record_sha256": "0c3612268731d28084365070d287a1cb9ccbcc9f62b527486b67b05a9189696e",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "cashew",
+      "worker_pid": 41776,
+      "worker_record_sha256": "eb668c617ec3ab7f182bb0e16e5c366079a8eb6d7a3e41a60b23b1825f87ff38",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "cashew",
+      "worker_pid": 28604,
+      "worker_record_sha256": "c16f53fec73c443e58eed77a78e9d936769ccd12107e42915436f54b1baeddf4",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "cashew",
+      "worker_pid": 43788,
+      "worker_record_sha256": "8fe6db79781ab24a06db5b2f8acbddeeda66a70d2faef3c89fdf46655fbec482",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "worker_pid": 31776,
+      "worker_record_sha256": "c468082aa43d8f6f1a9f7ba73b3cae551b4bf451535f9bb4bcaf4894d724fab5",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "chewinggum",
+      "worker_pid": 9660,
+      "worker_record_sha256": "dd9a09470f132786c1dadae8a8b752934732c9a60ea974c437a1bd103ffd343c",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "worker_pid": 44516,
+      "worker_record_sha256": "a2db0919abfd958e63ac88896815f5d09b896c2c6512d9adea2c851a3578d12c",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "chewinggum",
+      "worker_pid": 17344,
+      "worker_record_sha256": "8253685005d3afa46e6b3c63d8aeba094bee5f04a04bb73511b63f463ac690d3",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "chewinggum",
+      "worker_pid": 6292,
+      "worker_record_sha256": "53e9fa0c9d5c49ad77269a1e9a2661d924eeb8cc0581e9a5c32477c53301a027",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "chewinggum",
+      "worker_pid": 31456,
+      "worker_record_sha256": "1752f2b01352a2b22bad2cad49833087860120325fe7c2bad6bc321cb19f201b",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "chewinggum",
+      "worker_pid": 19768,
+      "worker_record_sha256": "d1762acb4b2d7eefad36bb98a60f97bec0b081c03987c306bfc684744dab8fe6",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "worker_pid": 38028,
+      "worker_record_sha256": "c856d142912e802277f138a19e103ba7f197962dc074b095a4b4fe8d95f360cc",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "fryum",
+      "worker_pid": 39024,
+      "worker_record_sha256": "61703953983e2ac0e23c6da18674ce5a1c5d3ae5c4dc0bd79faa63ec893aab53",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "worker_pid": 3044,
+      "worker_record_sha256": "7f9f0a0a78f8b83a3ba925118d3d03d329ceb75def2b49ab0168062d256124d4",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "fryum",
+      "worker_pid": 34960,
+      "worker_record_sha256": "8dc7a9fed4fdd5eb3b6cb6540ed8ea4a2748fdb1f3afdf2a3d16b58a7bd959e1",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "fryum",
+      "worker_pid": 42544,
+      "worker_record_sha256": "ca2f6184f618f45960fa6634fa2b4e4d72b7bfe86fed0e0619a7ac62fd3036e6",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "fryum",
+      "worker_pid": 32000,
+      "worker_record_sha256": "aa563bc6a78b58f247b9d175a49817c80302791f4d177077bb02a53d7b11b892",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "fryum",
+      "worker_pid": 26840,
+      "worker_record_sha256": "b9bd2d2d54375e3b4798da185e562b9266281cafd21026e0a6c781d2e1ba660a",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "worker_pid": 33728,
+      "worker_record_sha256": "daa9bd61d75f9c110f0f84e927b0ae80ed0f6d9e603eb5100e788dec37de46a8",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r10",
+      "category": "pipe_fryum",
+      "worker_pid": 25856,
+      "worker_record_sha256": "01fdf0a20be1923f28ec4e3ada8090fe1b8d51a1fab04cf1d77791ba35841aba",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "worker_pid": 26800,
+      "worker_record_sha256": "cf5d7c0e9c3fc87c4bcf14e9295648bfce38a8206b6e130500f01390a9ecf564",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "balanced_r50",
+      "category": "pipe_fryum",
+      "worker_pid": 10096,
+      "worker_record_sha256": "f228e09832a95d475ff0ab8c6c1ee892bdae33ad4adb089823f8c257baf846d4",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer",
+      "category": "pipe_fryum",
+      "worker_pid": 25164,
+      "worker_record_sha256": "b9f143f985d2725857ff8fc01e96e32c94c4656e8b078f97d5d1640a67ccdf00",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_foreground",
+      "category": "pipe_fryum",
+      "worker_pid": 15828,
+      "worker_record_sha256": "9c69464d193543c042415ad8630ec468b2ae2d4b22fe38234a01c70b2d4d25c6",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    },
+    {
+      "method": "dino_multilayer_balanced25",
+      "category": "pipe_fryum",
+      "worker_pid": 31416,
+      "worker_record_sha256": "0a10d135b300c0dac88e3eb13d8ecd949aadfdcbcb3cc0e8dcbc7a09199c4409",
+      "plan_sha256": "2b221afe1e2e35aee65c4f254d1d18cab02da14ec3c29218d0a3416bcdd5b5b3",
+      "formal_calibration_checksum_matches": true
+    }
+  ]
+}

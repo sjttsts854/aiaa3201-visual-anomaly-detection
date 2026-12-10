@@ -1,0 +1,17 @@
+{
+  "category": "fryum",
+  "test_count": 150,
+  "test_normal_count": 50,
+  "test_anomaly_count": 100,
+  "image_auroc": 0.9178,
+  "image_ap": 0.9599314333963023,
+  "demo_threshold": 2.8029518723487863,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "demo_false_positives": 3,
+  "demo_false_negatives": 29,
+  "mean_inference_seconds": 0.011444275999383535,
+  "pixel_auroc": null,
+  "pixel_ap": null,
+  "aupro_030": null,
+  "pixel_evaluation": "pending native-resolution evaluation"
+}

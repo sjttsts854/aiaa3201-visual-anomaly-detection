@@ -1,0 +1,12 @@
+{
+  "complete": false,
+  "archive_path": "<PROJECT_ROOT>\\submission\\anomaly_demo_expanded.zip",
+  "archive_sha256": "cb0350d48608f9cf06bd663db47547e1f4a060cfa5bcdca5d0c49cf8ef609b4a",
+  "assignment_filename_path": "<PROJECT_ROOT>\\submission\\expanded\\anomaly_demo.zip",
+  "assignment_filename_sha256": "cb0350d48608f9cf06bd663db47547e1f4a060cfa5bcdca5d0c49cf8ef609b4a",
+  "fresh_extraction_directory": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\demo\\unpacked_cb0350d48608_20261125T132619731203Z",
+  "started_utc": "2026-11-25T13:26:19.731203+00:00",
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '<PROJECT_ROOT>\\\\outputs\\\\extensions_20261125\\\\demo\\\\unpacked_cb0350d48608_20261125T132619731203Z\\\\anomaly_demo_expanded\\\\.cache\\\\torch\\\\hub\\\\facebookresearch_dinov2_main\\\\dinov2\\\\eval\\\\segmentation_m2f\\\\models\\\\plugins\\\\msdeformattn_pixel_decoder.py'",
+  "traceback": "Traceback (most recent call last):\n  File \"<PROJECT_ROOT>\\extensions\\demo_unpacked_validation.py\", line 203, in validate_archive\n    extracted_root = _safe_extract(archive, destination)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<PROJECT_ROOT>\\extensions\\demo_unpacked_validation.py\", line 84, in _safe_extract\n    bundle.extractall(destination)\n  File \"D:\\Anaconda\\envs\\UIE\\Lib\\zipfile\\__init__.py\", line 1744, in extractall\n    self._extract_member(zipinfo, path, pwd)\n  File \"D:\\Anaconda\\envs\\UIE\\Lib\\zipfile\\__init__.py\", line 1801, in _extract_member\n    open(targetpath, \"wb\") as target:\n    ^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '<PROJECT_ROOT>\\\\outputs\\\\extensions_20261125\\\\demo\\\\unpacked_cb0350d48608_20261125T132619731203Z\\\\anomaly_demo_expanded\\\\.cache\\\\torch\\\\hub\\\\facebookresearch_dinov2_main\\\\dinov2\\\\eval\\\\segmentation_m2f\\\\models\\\\plugins\\\\msdeformattn_pixel_decoder.py'\n",
+  "failed_utc": "2026-11-25T13:26:21.004405+00:00"
+}

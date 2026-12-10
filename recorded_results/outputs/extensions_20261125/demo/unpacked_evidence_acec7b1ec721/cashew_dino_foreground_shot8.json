@@ -1,0 +1,74 @@
+{
+  "category": "cashew",
+  "method": "dino_foreground",
+  "shot": 8,
+  "seed": 0,
+  "device": "cuda",
+  "source_image": "examples/cashew/bad.JPG",
+  "source_image_sha256": "f28c4dad19810bc27bd38389a430dcc77c4aace06a5350e74c66c9ccb38affbd",
+  "result": {
+    "score": 0.16863011866807937,
+    "threshold": 0.170795122012496,
+    "binary_decision": "OK",
+    "normalized_margin": 0.1197144964431024,
+    "margin_band": 0.25,
+    "score_is_probability": false,
+    "confidence_is_probability": false,
+    "selective_decision": "UNCERTAIN",
+    "decision": "OK",
+    "category": "cashew",
+    "method": "dino_foreground",
+    "shot": 8,
+    "seed": 0,
+    "references": [
+      "024.JPG",
+      "025.JPG",
+      "026.JPG",
+      "027.JPG",
+      "028.JPG",
+      "029.JPG",
+      "030.JPG",
+      "031.JPG"
+    ],
+    "training_regime": "8 normal reference images",
+    "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+    "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "feature_cache_enabled": false,
+    "heatmap_limits": [
+      0.0,
+      0.22858767211437225
+    ],
+    "inference_seconds": 0.10483969999768306,
+    "source_image_sha256": "f28c4dad19810bc27bd38389a430dcc77c4aace06a5350e74c66c9ccb38affbd",
+    "formal_batch_threshold": 0.170795122012496,
+    "formal_batch_metrics_are_distinct_from_interactive_policy": true
+  },
+  "native_image_shape": [
+    1176,
+    1274,
+    3
+  ],
+  "raw_map_shape": [
+    32,
+    34
+  ],
+  "native_map_shape": [
+    1176,
+    1274
+  ],
+  "arrays_path": "validation_actual_outputs/cashew_dino_foreground_shot8.npz",
+  "arrays_sha256": "6bb56e9bdbaa06efccf07c2de0a17905a287a70c25ed4502e4fc04fd8b8b96e4",
+  "feature_cache_enabled": false,
+  "bundled_reference_paths": [
+    "data/VisA_extended/1cls/cashew/train/good/024.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/025.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/026.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/027.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/028.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/029.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/030.JPG",
+    "data/VisA_extended/1cls/cashew/train/good/031.JPG"
+  ],
+  "bundled_checkpoint_dir": null,
+  "calibration_sha256": "aa5e62a34c830b41343098151697f73e589da7f7f3060173cba8215fb8acc4ff"
+}

@@ -1,0 +1,43 @@
+{
+  "released": true,
+  "cpu_and_gpu_tasks_finished": true,
+  "released_unix": 1795613869.6046414,
+  "workers": [
+    {
+      "record": "gpu_calibration_process.json",
+      "pid": 38860,
+      "same_process_still_running": false
+    },
+    {
+      "record": "gpu_calibration_cae_fix_process.json",
+      "pid": 2276,
+      "same_process_still_running": false
+    },
+    {
+      "record": "unpacked_validation_process.json",
+      "pid": 10456,
+      "same_process_still_running": false
+    },
+    {
+      "record": "unpacked_shortpath_process.json",
+      "pid": 38372,
+      "same_process_still_running": false
+    },
+    {
+      "record": "unpacked_projectpath_process.json",
+      "pid": 30172,
+      "same_process_still_running": false
+    }
+  ],
+  "final_coordinator_observed_exit_code": 0,
+  "isolated_model_subprocess_exit_code": 0,
+  "archive_sha256": "acec7b1ec7210f3acaac796ea61e7c18c27dcabcac3798883a3078a67f071211",
+  "calibrated_native_configurations": 114,
+  "missing_configurations": [],
+  "fresh_unpacked_cases": 10,
+  "all_score_map_agreement": true,
+  "max_score_absolute_difference": 0.0,
+  "max_raw_map_absolute_difference": 0.0,
+  "max_native_map_absolute_difference": 0.0,
+  "copied_evidence_directory": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\demo\\unpacked_evidence_acec7b1ec721"
+}

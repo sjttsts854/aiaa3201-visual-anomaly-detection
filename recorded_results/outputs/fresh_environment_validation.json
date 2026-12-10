@@ -1,0 +1,16 @@
+{
+  "independent_site_packages": true,
+  "torch": "2.11.0+cu130",
+  "numpy": "2.0.0",
+  "pip_check": "passed",
+  "packaged_cpu_demo": "passed; score matches benchmark",
+  "cuda_available": true,
+  "gpu_inference": "passed",
+  "project_tests": {
+    "passed": 15,
+    "failed": 0,
+    "warnings": "14 upstream matplotlib/pyparsing deprecations"
+  },
+  "packaged_configurations_verified": 30,
+  "packaged_module_origin": "extracted package"
+}

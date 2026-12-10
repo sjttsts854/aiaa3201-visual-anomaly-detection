@@ -1,0 +1,26 @@
+{
+  "status": "replaced_before_completion",
+  "reason": "Root requested three disjoint workers instead of two; completed signature-matched metrics are reusable",
+  "previous_state": {
+    "status": "running",
+    "complete": 1,
+    "failed": 0,
+    "total": 180,
+    "current": {
+      "stage": "directions",
+      "method": "dino_foreground",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "parameters": {
+        "method": "foreground",
+        "layers": [
+          11
+        ]
+      }
+    },
+    "updated_at": "2026-11-25T10:52:20.519846+00:00",
+    "elapsed_seconds": 23.896281599998474
+  },
+  "at": "2026-11-25T10:52:44.715683+00:00"
+}

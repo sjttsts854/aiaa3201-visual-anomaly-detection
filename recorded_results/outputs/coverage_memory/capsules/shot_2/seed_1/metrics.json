@@ -1,0 +1,15 @@
+{
+  "category": "capsules",
+  "image_auroc": 0.9741666666666666,
+  "test_count": 160,
+  "test_normal_count": 60,
+  "test_anomaly_count": 100,
+  "mean_inference_seconds": 0.05461199432611465,
+  "demo_threshold": 0.17287626902262374,
+  "threshold_rule": "95th percentile of 20 held-out normal training scores",
+  "pixel_auroc": 0.9477056510676523,
+  "pixel_evaluation": "exact; native mask resolution; all test images including normal; no score normalization",
+  "demo_false_positives": 3,
+  "demo_false_negatives": 15,
+  "metric_device": "cuda"
+}

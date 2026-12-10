@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "configurations": 36,
+  "methods": {
+    "template_ssim": 12,
+    "template_ecc_rgb": 12,
+    "template_ecc_ssim": 12
+  },
+  "device": "cpu",
+  "opencv_threads": 1,
+  "blas_openmp_threads": 1,
+  "gpu_model_execution": false,
+  "formal_batch_metrics_unchanged": true,
+  "calibration_score_max_absolute_difference_vs_batch": 0.0,
+  "score_and_map_first_good_bad_checks_passed": 72,
+  "code_sha256": "a4f29cebeb82bce62825359668bb01fe2ca554a9180e2845ec56e1b98b0a6f79",
+  "completion_evidence": "all36 complete records, all72 first-good/first-bad score/map checks, and final invocation manifest count36",
+  "execution_transport_note": "Tool output polling disconnected; final persisted completion records were independently inspected by a successful CPU audit. No process exit code is fabricated.",
+  "verified_utc": "2026-11-25T12:03:00.772472+00:00"
+}

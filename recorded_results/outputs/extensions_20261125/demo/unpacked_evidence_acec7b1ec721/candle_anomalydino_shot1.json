@@ -1,0 +1,60 @@
+{
+  "category": "candle",
+  "method": "anomalydino",
+  "shot": 1,
+  "seed": 0,
+  "device": "cuda",
+  "source_image": "examples/candle/bad.JPG",
+  "source_image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+  "result": {
+    "score": 0.2034901109608737,
+    "threshold": 0.2508114576339722,
+    "binary_decision": "OK",
+    "normalized_margin": 2.1321612189156594,
+    "margin_band": 0.25,
+    "score_is_probability": false,
+    "confidence_is_probability": false,
+    "selective_decision": "OK",
+    "decision": "OK",
+    "category": "candle",
+    "method": "anomalydino",
+    "shot": 1,
+    "seed": 0,
+    "references": [
+      "0023.JPG"
+    ],
+    "training_regime": "1 normal reference images",
+    "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+    "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "feature_cache_enabled": false,
+    "heatmap_limits": [
+      0.0,
+      0.3650100827217102
+    ],
+    "inference_seconds": 0.059242000002996065,
+    "source_image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+    "formal_batch_threshold": 0.2508114576339722,
+    "formal_batch_metrics_are_distinct_from_interactive_policy": true
+  },
+  "native_image_shape": [
+    1168,
+    1284,
+    3
+  ],
+  "raw_map_shape": [
+    32,
+    35
+  ],
+  "native_map_shape": [
+    1168,
+    1284
+  ],
+  "arrays_path": "validation_actual_outputs/candle_anomalydino_shot1.npz",
+  "arrays_sha256": "e43afe88bb86d001ceb41837b2b71e136473497cc91c43f89aa5a28a5632e02e",
+  "feature_cache_enabled": false,
+  "bundled_reference_paths": [
+    "data/VisA_pytorch/1cls/candle/train/good/0023.JPG"
+  ],
+  "bundled_checkpoint_dir": null,
+  "calibration_sha256": "b37a5abcc89309b5f04b33ab9f6f1f179beb5d406761c0013a739df047ce767a"
+}

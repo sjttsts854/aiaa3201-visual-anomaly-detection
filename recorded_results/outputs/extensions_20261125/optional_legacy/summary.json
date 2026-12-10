@@ -1,0 +1,2448 @@
+{
+  "protocol": {
+    "methods": [
+      "anomalydino",
+      "balanced_memory"
+    ],
+    "categories": [
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "pipe_fryum"
+    ],
+    "shots": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "metrics": "exact native pixel AUROC/AP/AUPRO0.30; image AP/AUROC; normal-calibrated reliability",
+    "source": "read-only original predictions/maps",
+    "destination": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\optional_legacy",
+    "cpu_threads": 2
+  },
+  "complete": true,
+  "run_count": 144,
+  "expected_runs": 144,
+  "failed": [],
+  "summary": [
+    {
+      "method": "anomalydino",
+      "shot": 1,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9461722222222222,
+          0.9357555555555556,
+          0.9562944444444444
+        ],
+        "mean": 0.9460740740740742,
+        "std": 0.008385253484213403
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9693376598089861,
+          0.959414477810243,
+          0.9742383399971811
+        ],
+        "mean": 0.9676634925388035,
+        "std": 0.0061665143893313845
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9769416696532215,
+          0.9775220979738942,
+          0.9784133681265015
+        ],
+        "mean": 0.9776257119178724,
+        "std": 0.0006052690785117526
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.4379608231847724,
+          0.44217715055734425,
+          0.4503702332446
+        ],
+        "mean": 0.4435027356622389,
+        "std": 0.005152102898233335
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9383618489517372,
+          0.936120459804017,
+          0.9463667389576339
+        ],
+        "mean": 0.9402830159044627,
+        "std": 0.004398084504921378
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.12666666666666668,
+          0.16833333333333333,
+          0.11166666666666668
+        ],
+        "mean": 0.13555555555555557,
+        "std": 0.023972721122657126
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.13833333333333334,
+          0.165,
+          0.17166666666666666
+        ],
+        "mean": 0.15833333333333333,
+        "std": 0.01440164599646191
+      }
+    },
+    {
+      "method": "anomalydino",
+      "shot": 2,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9470277777777777,
+          0.9581722222222222,
+          0.9545611111111111
+        ],
+        "mean": 0.9532537037037035,
+        "std": 0.004642674953841114
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9680507970247404,
+          0.9745923393022573,
+          0.9721468788244524
+        ],
+        "mean": 0.9715966717171499,
+        "std": 0.002698763882203579
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9792620326716813,
+          0.9800438771905243,
+          0.9784366491952694
+        ],
+        "mean": 0.979247519685825,
+        "std": 0.0006562283277699608
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.46447969547625956,
+          0.4672591033622718,
+          0.444193829027252
+        ],
+        "mean": 0.45864420928859445,
+        "std": 0.010280771511978173
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9403934237499808,
+          0.9484034748550948,
+          0.949043797969784
+        ],
+        "mean": 0.9459468988582865,
+        "std": 0.003935591252211862
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.19055555555555556,
+          0.12944444444444445,
+          0.10888888888888888
+        ],
+        "mean": 0.14296296296296296,
+        "std": 0.0346835587208383
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.1166666666666667,
+          0.11166666666666668,
+          0.155
+        ],
+        "mean": 0.1277777777777778,
+        "std": 0.019356945989093707
+      }
+    },
+    {
+      "method": "anomalydino",
+      "shot": 4,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.958361111111111,
+          0.9590166666666667,
+          0.9671777777777777
+        ],
+        "mean": 0.9615185185185186,
+        "std": 0.0040106399983243215
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9740242939156737,
+          0.9757494561461101,
+          0.9798434368558243
+        ],
+        "mean": 0.9765390623058693,
+        "std": 0.002440384471775374
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.981152084989522,
+          0.9805654282251165,
+          0.9810800249979955
+        ],
+        "mean": 0.9809325127375447,
+        "std": 0.00026122970740094037
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.48481152049810267,
+          0.476697397714499,
+          0.4764188896610532
+        ],
+        "mean": 0.47930926929121825,
+        "std": 0.003892340165136646
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9456882822956869,
+          0.9502196563564129,
+          0.9483515478769622
+        ],
+        "mean": 0.9480864955096874,
+        "std": 0.0018593954730151117
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.10611111111111111,
+          0.18055555555555558,
+          0.13555555555555554
+        ],
+        "mean": 0.14074074074074075,
+        "std": 0.030612180976576333
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.13833333333333334,
+          0.11500000000000003,
+          0.09833333333333334
+        ],
+        "mean": 0.11722222222222223,
+        "std": 0.016405358955814884
+      }
+    },
+    {
+      "method": "anomalydino",
+      "shot": 8,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9622055555555556,
+          0.9742166666666666,
+          0.9620500000000001
+        ],
+        "mean": 0.9661574074074074,
+        "std": 0.005699110704819486
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.976452839851873,
+          0.98326825401458,
+          0.9762887042438341
+        ],
+        "mean": 0.9786699327034291,
+        "std": 0.0032521945703268564
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9820790622176895,
+          0.9823184192392694,
+          0.9818395620042635
+        ],
+        "mean": 0.982079014487074,
+        "std": 0.00019549265048085846
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.49641773091905184,
+          0.4899242162099733,
+          0.4729632575949482
+        ],
+        "mean": 0.4864350682413245,
+        "std": 0.009887995917209132
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9500309236944492,
+          0.9525827492189399,
+          0.9514566839992374
+        ],
+        "mean": 0.9513567856375422,
+        "std": 0.0010441705284938382
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.18888888888888888,
+          0.17,
+          0.12
+        ],
+        "mean": 0.15962962962962965,
+        "std": 0.029064046395279187
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.12,
+          0.06166666666666667,
+          0.10000000000000002
+        ],
+        "mean": 0.0938888888888889,
+        "std": 0.024203356567546627
+      }
+    },
+    {
+      "method": "balanced_memory",
+      "shot": 1,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9462222222222222,
+          0.9370277777777778,
+          0.9550277777777777
+        ],
+        "mean": 0.9460925925925925,
+        "std": 0.007349040884390179
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9695375230443481,
+          0.960150266994015,
+          0.9736835306803336
+        ],
+        "mean": 0.9677904402395656,
+        "std": 0.005661362041413309
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9762677181473713,
+          0.9768198703191039,
+          0.9779833483645158
+        ],
+        "mean": 0.9770236456103304,
+        "std": 0.0007150711095085293
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.4383783411392605,
+          0.4402990099329727,
+          0.4525016958988018
+        ],
+        "mean": 0.44372634899034497,
+        "std": 0.0062544531962757865
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9383579622327329,
+          0.9345658838083454,
+          0.9442774578600931
+        ],
+        "mean": 0.9390671013003904,
+        "std": 0.003996317163222788
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.12111111111111111,
+          0.16666666666666666,
+          0.11055555555555557
+        ],
+        "mean": 0.1327777777777778,
+        "std": 0.024347450665510435
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.13833333333333334,
+          0.16,
+          0.17833333333333334
+        ],
+        "mean": 0.15888888888888889,
+        "std": 0.016348821077291294
+      }
+    },
+    {
+      "method": "balanced_memory",
+      "shot": 2,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9464277777777778,
+          0.9582166666666668,
+          0.95515
+        ],
+        "mean": 0.953264814814815,
+        "std": 0.004993990902105869
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9682419406440984,
+          0.97445098471183,
+          0.9724290806577276
+        ],
+        "mean": 0.9717073353378853,
+        "std": 0.0025856971063646624
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9786114455710102,
+          0.9792201607998673,
+          0.9776392741271086
+        ],
+        "mean": 0.9784902934993287,
+        "std": 0.0006510550598226685
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.4644207714834399,
+          0.46661423993046425,
+          0.44248416198993673
+        ],
+        "mean": 0.4578397244679469,
+        "std": 0.010894885657012946
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9410193719368262,
+          0.9478934701346157,
+          0.9471639096798209
+        ],
+        "mean": 0.945358917250421,
+        "std": 0.0030829428323012695
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.17500000000000002,
+          0.14388888888888887,
+          0.10666666666666667
+        ],
+        "mean": 0.14185185185185187,
+        "std": 0.027934127884827034
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.11500000000000003,
+          0.10333333333333333,
+          0.165
+        ],
+        "mean": 0.1277777777777778,
+        "std": 0.026747562482690494
+      }
+    },
+    {
+      "method": "balanced_memory",
+      "shot": 4,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9575833333333335,
+          0.95825,
+          0.9681277777777777
+        ],
+        "mean": 0.9613203703703704,
+        "std": 0.0048212521070035265
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9736410864747218,
+          0.975124929277674,
+          0.9803376452152412
+        ],
+        "mean": 0.9763678869892124,
+        "std": 0.0028716641685976327
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9806653093804001,
+          0.9800643421854262,
+          0.9807627694276863
+        ],
+        "mean": 0.9804974736645042,
+        "std": 0.0003088438373790065
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.4847747593297595,
+          0.4750373924005406,
+          0.477327617143269
+        ],
+        "mean": 0.479046589624523,
+        "std": 0.00415694025873542
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.9453912601889581,
+          0.949713441224282,
+          0.94752440728971
+        ],
+        "mean": 0.9475430362343168,
+        "std": 0.001764572186813043
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.11944444444444442,
+          0.19611111111111112,
+          0.1272222222222222
+        ],
+        "mean": 0.14759259259259258,
+        "std": 0.034454399198689596
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.13333333333333333,
+          0.12999999999999998,
+          0.10500000000000002
+        ],
+        "mean": 0.12277777777777778,
+        "std": 0.012644229640823363
+      }
+    },
+    {
+      "method": "balanced_memory",
+      "shot": 8,
+      "image_auroc": {
+        "seed_macro_values": [
+          0.9628222222222224,
+          0.9747166666666667,
+          0.9603333333333334
+        ],
+        "mean": 0.9659574074074074,
+        "std": 0.006276522872498615
+      },
+      "image_ap": {
+        "seed_macro_values": [
+          0.9765568785383424,
+          0.9835814994185698,
+          0.9753967320021962
+        ],
+        "mean": 0.9785117033197027,
+        "std": 0.003616039210646369
+      },
+      "pixel_auroc": {
+        "seed_macro_values": [
+          0.9818303717195381,
+          0.9822719086416084,
+          0.9814472955855216
+        ],
+        "mean": 0.9818498586488893,
+        "std": 0.0003369287544658575
+      },
+      "pixel_ap": {
+        "seed_macro_values": [
+          0.4957509013233152,
+          0.4902727519475052,
+          0.47203840770170286
+        ],
+        "mean": 0.48602068699084106,
+        "std": 0.0101367526271326
+      },
+      "aupro_030": {
+        "seed_macro_values": [
+          0.949249581525823,
+          0.9517898017124123,
+          0.9494255239070478
+        ],
+        "mean": 0.9501549690484277,
+        "std": 0.0011582306361576126
+      },
+      "demo_fpr": {
+        "seed_macro_values": [
+          0.19500000000000003,
+          0.17,
+          0.12055555555555557
+        ],
+        "mean": 0.16185185185185189,
+        "std": 0.03093313289278043
+      },
+      "demo_fnr": {
+        "seed_macro_values": [
+          0.11333333333333333,
+          0.06833333333333334,
+          0.10166666666666667
+        ],
+        "mean": 0.09444444444444444,
+        "std": 0.019067780335256117
+      }
+    }
+  ],
+  "runs": [
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9036000000000001,
+      "image_ap": 0.9222960266866496,
+      "pixel_auroc": 0.9819062562208644,
+      "pixel_ap": 0.28923458406284724,
+      "aupro_030": 0.9586264774949412,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.21
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.8672,
+      "image_ap": 0.8855924450252262,
+      "pixel_auroc": 0.9812232686458879,
+      "pixel_ap": 0.27487929299570096,
+      "aupro_030": 0.9566355033271309,
+      "demo_fpr": 0.33,
+      "demo_fnr": 0.14
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9295,
+      "image_ap": 0.9373276644527955,
+      "pixel_auroc": 0.9806232172540637,
+      "pixel_ap": 0.3018163774350495,
+      "aupro_030": 0.9596867016265089,
+      "demo_fpr": 0.25,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9063,
+      "image_ap": 0.9206702418581012,
+      "pixel_auroc": 0.9830519303245953,
+      "pixel_ap": 0.2986132545141123,
+      "aupro_030": 0.9594711547486372,
+      "demo_fpr": 0.17,
+      "demo_fnr": 0.18
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9296,
+      "image_ap": 0.9363235920466018,
+      "pixel_auroc": 0.982258955765482,
+      "pixel_ap": 0.30083108212412235,
+      "aupro_030": 0.9551658054071481,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.1
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9216,
+      "image_ap": 0.9268007107350243,
+      "pixel_auroc": 0.9826972718517276,
+      "pixel_ap": 0.2867900806278684,
+      "aupro_030": 0.9584252362358863,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.15
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9164,
+      "image_ap": 0.9287353393342863,
+      "pixel_auroc": 0.9837712521524725,
+      "pixel_ap": 0.3141654737648471,
+      "aupro_030": 0.9584896945237864,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.14
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9366,
+      "image_ap": 0.94340770979604,
+      "pixel_auroc": 0.9836614015832671,
+      "pixel_ap": 0.3074884832084409,
+      "aupro_030": 0.9591310430774852,
+      "demo_fpr": 0.21,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9309,
+      "image_ap": 0.9441349973665949,
+      "pixel_auroc": 0.9834655111834193,
+      "pixel_ap": 0.30922567972384607,
+      "aupro_030": 0.9617157205602543,
+      "demo_fpr": 0.15,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.931,
+      "image_ap": 0.9395641867922195,
+      "pixel_auroc": 0.9846646565691721,
+      "pixel_ap": 0.32805792384956106,
+      "aupro_030": 0.9605327316851933,
+      "demo_fpr": 0.13,
+      "demo_fnr": 0.11
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9379,
+      "image_ap": 0.9462491398260782,
+      "pixel_auroc": 0.9842181309721647,
+      "pixel_ap": 0.30977379689682955,
+      "aupro_030": 0.962863426789223,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "anomalydino",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9353,
+      "image_ap": 0.9425079190244573,
+      "pixel_auroc": 0.9826716269237048,
+      "pixel_ap": 0.2899887040693654,
+      "aupro_030": 0.963659237136878,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.13
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9878333333333333,
+      "image_ap": 0.993072731723725,
+      "pixel_auroc": 0.9448716835496795,
+      "pixel_ap": 0.3706699705223484,
+      "aupro_030": 0.9327336353305207,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.04
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9753333333333334,
+      "image_ap": 0.9858492761815351,
+      "pixel_auroc": 0.9479607620618671,
+      "pixel_ap": 0.3179942543453173,
+      "aupro_030": 0.9217333855869368,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.27
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9676666666666667,
+      "image_ap": 0.9825704776702309,
+      "pixel_auroc": 0.9506555631582931,
+      "pixel_ap": 0.37730965951463447,
+      "aupro_030": 0.9428224160761267,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.2
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9856666666666666,
+      "image_ap": 0.9915415448001974,
+      "pixel_auroc": 0.9495156296006739,
+      "pixel_ap": 0.3905285025274722,
+      "aupro_030": 0.9318067453812161,
+      "demo_fpr": 0.03333333333333333,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9738333333333333,
+      "image_ap": 0.9849320566820616,
+      "pixel_auroc": 0.9520826428706131,
+      "pixel_ap": 0.3763945836876844,
+      "aupro_030": 0.9497405610647669,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.2
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9731666666666667,
+      "image_ap": 0.984449900736904,
+      "pixel_auroc": 0.9482112423738325,
+      "pixel_ap": 0.35036119933623944,
+      "aupro_030": 0.9385112835365899,
+      "demo_fpr": 0.03333333333333333,
+      "demo_fnr": 0.23
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9781666666666666,
+      "image_ap": 0.9873627254631006,
+      "pixel_auroc": 0.9531590534366896,
+      "pixel_ap": 0.4085768018911321,
+      "aupro_030": 0.9419442805747902,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.17
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9744999999999999,
+      "image_ap": 0.9851330691044264,
+      "pixel_auroc": 0.95280688085147,
+      "pixel_ap": 0.40199286266229417,
+      "aupro_030": 0.950094038652833,
+      "demo_fpr": 0.03333333333333333,
+      "demo_fnr": 0.14
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9891666666666667,
+      "image_ap": 0.9935668761693799,
+      "pixel_auroc": 0.9550130698194053,
+      "pixel_ap": 0.4113070169847327,
+      "aupro_030": 0.953971181174569,
+      "demo_fpr": 0.08333333333333333,
+      "demo_fnr": 0.03
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9738333333333333,
+      "image_ap": 0.9843625748430025,
+      "pixel_auroc": 0.9547068912262833,
+      "pixel_ap": 0.4244638932827672,
+      "aupro_030": 0.9508897838407987,
+      "demo_fpr": 0.08333333333333333,
+      "demo_fnr": 0.17
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.991,
+      "image_ap": 0.9947480293422399,
+      "pixel_auroc": 0.9570520455691012,
+      "pixel_ap": 0.43736267936557305,
+      "aupro_030": 0.9586407604502197,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.03
+    },
+    {
+      "method": "anomalydino",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.979,
+      "image_ap": 0.9882432302592326,
+      "pixel_auroc": 0.9559383547608682,
+      "pixel_ap": 0.41974629633163457,
+      "aupro_030": 0.9592307865919721,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.1
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.929,
+      "image_ap": 0.9684671989236837,
+      "pixel_auroc": 0.9869356735991939,
+      "pixel_ap": 0.47607060636296855,
+      "aupro_030": 0.9449580983927346,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.28
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9398,
+      "image_ap": 0.9704544829422163,
+      "pixel_auroc": 0.9889019351681938,
+      "pixel_ap": 0.5122144195227469,
+      "aupro_030": 0.9496742102855057,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.35
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9384,
+      "image_ap": 0.9725080666357655,
+      "pixel_auroc": 0.9884070150049629,
+      "pixel_ap": 0.5024641741594357,
+      "aupro_030": 0.9516029921448779,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.46
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9352000000000001,
+      "image_ap": 0.9693012581196416,
+      "pixel_auroc": 0.9898833308098038,
+      "pixel_ap": 0.523017906879202,
+      "aupro_030": 0.951199216809005,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.31
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9319999999999999,
+      "image_ap": 0.9682624173727318,
+      "pixel_auroc": 0.9911721244293461,
+      "pixel_ap": 0.5579846174933926,
+      "aupro_030": 0.9561567371628799,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.23
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9354,
+      "image_ap": 0.9697751255203184,
+      "pixel_auroc": 0.9924094068473017,
+      "pixel_ap": 0.5671812652982379,
+      "aupro_030": 0.9676665841745029,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.36
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9486,
+      "image_ap": 0.9750676710457351,
+      "pixel_auroc": 0.9916869386978804,
+      "pixel_ap": 0.5645041493057831,
+      "aupro_030": 0.956021104546454,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.37
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9250000000000002,
+      "image_ap": 0.9651236773251417,
+      "pixel_auroc": 0.993156437810333,
+      "pixel_ap": 0.5886975995582006,
+      "aupro_030": 0.9570206827935694,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.4
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9256,
+      "image_ap": 0.961428325059821,
+      "pixel_auroc": 0.991988809389494,
+      "pixel_ap": 0.5781209302612407,
+      "aupro_030": 0.9469109816655077,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.42
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9498,
+      "image_ap": 0.9761836568759605,
+      "pixel_auroc": 0.9932299376840988,
+      "pixel_ap": 0.5951507640934266,
+      "aupro_030": 0.95556909022765,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.37
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9512,
+      "image_ap": 0.9748338654078779,
+      "pixel_auroc": 0.9930554403090781,
+      "pixel_ap": 0.599514716391755,
+      "aupro_030": 0.955956893205292,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.25
+    },
+    {
+      "method": "anomalydino",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9376,
+      "image_ap": 0.9694085334115168,
+      "pixel_auroc": 0.9934141161788124,
+      "pixel_ap": 0.6118928128419086,
+      "aupro_030": 0.958193655548318,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.27
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9825999999999999,
+      "image_ap": 0.991939004188743,
+      "pixel_auroc": 0.9954754658509882,
+      "pixel_ap": 0.6934332095588306,
+      "aupro_030": 0.9058009540947256,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9908,
+      "image_ap": 0.9954801738762261,
+      "pixel_auroc": 0.9952174047607281,
+      "pixel_ap": 0.748058240518137,
+      "aupro_030": 0.9113561480200754,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9815999999999999,
+      "image_ap": 0.9923254451974532,
+      "pixel_auroc": 0.9951662041495762,
+      "pixel_ap": 0.684704804337725,
+      "aupro_030": 0.9253518587050923,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9865999999999999,
+      "image_ap": 0.9938728256301979,
+      "pixel_auroc": 0.9955771806280329,
+      "pixel_ap": 0.7349265715933518,
+      "aupro_030": 0.9116211922915062,
+      "demo_fpr": 0.26,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.983,
+      "image_ap": 0.9925218594818433,
+      "pixel_auroc": 0.995423068792384,
+      "pixel_ap": 0.7189819164086897,
+      "aupro_030": 0.9261012425571615,
+      "demo_fpr": 0.22,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9876,
+      "image_ap": 0.9944704493782812,
+      "pixel_auroc": 0.9950748633415065,
+      "pixel_ap": 0.7014390314197408,
+      "aupro_030": 0.9194383304459258,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.04
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9884,
+      "image_ap": 0.9947319621519729,
+      "pixel_auroc": 0.9956733670827722,
+      "pixel_ap": 0.7342634401009235,
+      "aupro_030": 0.9200932528661742,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9882,
+      "image_ap": 0.9946309927663306,
+      "pixel_auroc": 0.995483621226056,
+      "pixel_ap": 0.7216155370654349,
+      "aupro_030": 0.9291900645155554,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.992,
+      "image_ap": 0.9965269526698722,
+      "pixel_auroc": 0.99545180885862,
+      "pixel_ap": 0.7026138153974831,
+      "aupro_030": 0.920541449721926,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9887999999999999,
+      "image_ap": 0.9948936130109953,
+      "pixel_auroc": 0.995731453572033,
+      "pixel_ap": 0.7326237045104294,
+      "aupro_030": 0.9267841395868159,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.992,
+      "image_ap": 0.9965273352398258,
+      "pixel_auroc": 0.995663932099065,
+      "pixel_ap": 0.7060978879726106,
+      "aupro_030": 0.928350147486997,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "anomalydino",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9854,
+      "image_ap": 0.9937896165932603,
+      "pixel_auroc": 0.9950530058741875,
+      "pixel_ap": 0.6052281318770221,
+      "aupro_030": 0.9244378033094947,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.03
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9451999999999999,
+      "image_ap": 0.9760476230672449,
+      "pixel_auroc": 0.9624706211553946,
+      "pixel_ap": 0.3739173385751248,
+      "aupro_030": 0.9261868348155469,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.13
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9508000000000001,
+      "image_ap": 0.9797283754646124,
+      "pixel_auroc": 0.9620550036686365,
+      "pixel_ap": 0.36300971818619304,
+      "aupro_030": 0.9187341387033429,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.1
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9758,
+      "image_ap": 0.9891464999219183,
+      "pixel_auroc": 0.9651324358277091,
+      "pixel_ap": 0.3830908760889025,
+      "aupro_030": 0.9355440981472785,
+      "demo_fpr": 0.06,
+      "demo_fnr": 0.1
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9609999999999999,
+      "image_ap": 0.9834497828432514,
+      "pixel_auroc": 0.9666066699436853,
+      "pixel_ap": 0.3946430526488175,
+      "aupro_030": 0.9257832695509703,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9796,
+      "image_ap": 0.9908665545630593,
+      "pixel_auroc": 0.9685477340672454,
+      "pixel_ap": 0.401243595063347,
+      "aupro_030": 0.9336205649668735,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.04
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9698,
+      "image_ap": 0.9870631109999232,
+      "pixel_auroc": 0.9642398255539317,
+      "pixel_ap": 0.37782788494541797,
+      "aupro_030": 0.9345453767499734,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.97,
+      "image_ap": 0.9870586477406439,
+      "pixel_auroc": 0.9709070816793982,
+      "pixel_ap": 0.4212544063317383,
+      "aupro_030": 0.9318507190664096,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9668,
+      "image_ap": 0.9853874437668171,
+      "pixel_auroc": 0.9670652538278418,
+      "pixel_ap": 0.39235079925026245,
+      "aupro_030": 0.9333938486436633,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9855999999999999,
+      "image_ap": 0.9933001615221134,
+      "pixel_auroc": 0.9697834932174618,
+      "pixel_ap": 0.4161793696816559,
+      "aupro_030": 0.9308269363479105,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.05
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9692,
+      "image_ap": 0.9866979590331579,
+      "pixel_auroc": 0.9720481041591837,
+      "pixel_ap": 0.4268156216858007,
+      "aupro_030": 0.9370528490563422,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9852000000000001,
+      "image_ap": 0.9933552814069193,
+      "pixel_auroc": 0.9722528616360909,
+      "pixel_ap": 0.43088113817787754,
+      "aupro_030": 0.9347474212473202,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "anomalydino",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9888,
+      "image_ap": 0.9944686212195737,
+      "pixel_auroc": 0.9720726360983225,
+      "pixel_ap": 0.4287432845431078,
+      "aupro_030": 0.9405691676093122,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9288,
+      "image_ap": 0.9642033742638706,
+      "pixel_auroc": 0.9899903175432087,
+      "pixel_ap": 0.4244392300265146,
+      "aupro_030": 0.9618650935819545,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.15
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.8906000000000001,
+      "image_ap": 0.9393821133716422,
+      "pixel_auroc": 0.989774213538052,
+      "pixel_ap": 0.4369069777759702,
+      "aupro_030": 0.9585893729011107,
+      "demo_fpr": 0.44,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9448,
+      "image_ap": 0.9715518861049238,
+      "pixel_auroc": 0.9904957733644033,
+      "pixel_ap": 0.45283550793185284,
+      "aupro_030": 0.9631923670459194,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.17
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9074,
+      "image_ap": 0.949469128897053,
+      "pixel_auroc": 0.9909374547232966,
+      "pixel_ap": 0.44514888469460107,
+      "aupro_030": 0.9624789637185499,
+      "demo_fpr": 0.46,
+      "demo_fnr": 0.05
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.951,
+      "image_ap": 0.9746475556672454,
+      "pixel_auroc": 0.9907787372180754,
+      "pixel_ap": 0.4481188253963949,
+      "aupro_030": 0.9696359379717397,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9398,
+      "image_ap": 0.9703219755762638,
+      "pixel_auroc": 0.9879872852033168,
+      "pixel_ap": 0.3815635125360072,
+      "aupro_030": 0.9756759766758265,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9486,
+      "image_ap": 0.9711894177583037,
+      "pixel_auroc": 0.9917148168879191,
+      "pixel_ap": 0.46610485159419157,
+      "aupro_030": 0.9657306421965077,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9630000000000001,
+      "image_ap": 0.9808138441179036,
+      "pixel_auroc": 0.9912189740517305,
+      "pixel_ap": 0.44803910454236046,
+      "aupro_030": 0.9724882604553716,
+      "demo_fpr": 0.52,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9798,
+      "image_ap": 0.9901033083471648,
+      "pixel_auroc": 0.9907774575195721,
+      "pixel_ap": 0.4410665259173603,
+      "aupro_030": 0.9761430177916057,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9606,
+      "image_ap": 0.9770150485559018,
+      "pixel_auroc": 0.9920933300953658,
+      "pixel_ap": 0.47139447809232626,
+      "aupro_030": 0.9693569477698948,
+      "demo_fpr": 0.46,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.988,
+      "image_ap": 0.993895872864539,
+      "pixel_auroc": 0.9916681048501171,
+      "pixel_ap": 0.45591507845519386,
+      "aupro_030": 0.9749378461345878,
+      "demo_fpr": 0.4,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "anomalydino",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9462,
+      "image_ap": 0.9693143049549634,
+      "pixel_auroc": 0.9918876321896856,
+      "pixel_ap": 0.4821803159066509,
+      "aupro_030": 0.9626494537994494,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.05
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9030000000000001,
+      "image_ap": 0.9224213676207589,
+      "pixel_auroc": 0.9801789843326701,
+      "pixel_ap": 0.29170386447693064,
+      "aupro_030": 0.9574522272867266,
+      "demo_fpr": 0.11,
+      "demo_fnr": 0.2
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.8741,
+      "image_ap": 0.8900971643892348,
+      "pixel_auroc": 0.9791964425796653,
+      "pixel_ap": 0.27318075533359065,
+      "aupro_030": 0.9522509567227024,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.14
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9264,
+      "image_ap": 0.9357823775161973,
+      "pixel_auroc": 0.9794312109558428,
+      "pixel_ap": 0.30819591379643835,
+      "aupro_030": 0.9586009521380645,
+      "demo_fpr": 0.27,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9067000000000001,
+      "image_ap": 0.9227257835449195,
+      "pixel_auroc": 0.9809990330841285,
+      "pixel_ap": 0.30145456325852515,
+      "aupro_030": 0.9574366336744555,
+      "demo_fpr": 0.18,
+      "demo_fnr": 0.17
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9287000000000001,
+      "image_ap": 0.9355321998005491,
+      "pixel_auroc": 0.9804029435725398,
+      "pixel_ap": 0.301453074779503,
+      "aupro_030": 0.9551841188123333,
+      "demo_fpr": 0.25,
+      "demo_fnr": 0.1
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9245,
+      "image_ap": 0.9279793503779115,
+      "pixel_auroc": 0.9809563790262354,
+      "pixel_ap": 0.28850845028755373,
+      "aupro_030": 0.9560161646503196,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.13
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9148999999999999,
+      "image_ap": 0.9281237617917489,
+      "pixel_auroc": 0.9818016202065877,
+      "pixel_ap": 0.3167102499861979,
+      "aupro_030": 0.9557186562689012,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.13
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9342999999999999,
+      "image_ap": 0.9408239670233566,
+      "pixel_auroc": 0.9816906852155672,
+      "pixel_ap": 0.3067933086791043,
+      "aupro_030": 0.9607177579780742,
+      "demo_fpr": 0.22,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9331,
+      "image_ap": 0.9451682550116136,
+      "pixel_auroc": 0.9823417505179403,
+      "pixel_ap": 0.30961988517998046,
+      "aupro_030": 0.9613968425127632,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9307,
+      "image_ap": 0.9379149284735123,
+      "pixel_auroc": 0.9834123977818776,
+      "pixel_ap": 0.3285674696173517,
+      "aupro_030": 0.9581933808303965,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9400000000000001,
+      "image_ap": 0.9477999238537633,
+      "pixel_auroc": 0.9835906383540813,
+      "pixel_ap": 0.3083580013646338,
+      "aupro_030": 0.9620824632919921,
+      "demo_fpr": 0.26,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "balanced_memory",
+      "category": "candle",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9350999999999999,
+      "image_ap": 0.9425326045154787,
+      "pixel_auroc": 0.9821184609063873,
+      "pixel_ap": 0.29027528256883917,
+      "aupro_030": 0.9596780002030318,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.12
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9913333333333334,
+      "image_ap": 0.9950128451327777,
+      "pixel_auroc": 0.942037553464437,
+      "pixel_ap": 0.36165113338325433,
+      "aupro_030": 0.9354504615775177,
+      "demo_fpr": 0.11666666666666667,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9766666666666667,
+      "image_ap": 0.9868224861268652,
+      "pixel_auroc": 0.9455347586437064,
+      "pixel_ap": 0.3138423436527636,
+      "aupro_030": 0.9181226011112591,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.22
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9671666666666666,
+      "image_ap": 0.9825588898969522,
+      "pixel_auroc": 0.949680684860702,
+      "pixel_ap": 0.3810191431676707,
+      "aupro_030": 0.9406077533186036,
+      "demo_fpr": 0.03333333333333333,
+      "demo_fnr": 0.18
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9846666666666667,
+      "image_ap": 0.9911661179756098,
+      "pixel_auroc": 0.9474385570821144,
+      "pixel_ap": 0.3835832900256534,
+      "aupro_030": 0.9357795344235191,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.976,
+      "image_ap": 0.986349740804756,
+      "pixel_auroc": 0.9489782725116844,
+      "pixel_ap": 0.37008656593260003,
+      "aupro_030": 0.9510632416501391,
+      "demo_fpr": 0.03333333333333333,
+      "demo_fnr": 0.16
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.969,
+      "image_ap": 0.9823120382822035,
+      "pixel_auroc": 0.9458444169985064,
+      "pixel_ap": 0.3390059592073728,
+      "aupro_030": 0.9339833679477122,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.33
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.978,
+      "image_ap": 0.9873788979899543,
+      "pixel_auroc": 0.9519823874043114,
+      "pixel_ap": 0.4041780210217605,
+      "aupro_030": 0.9426530881555125,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.16
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.972,
+      "image_ap": 0.9841919556043041,
+      "pixel_auroc": 0.9515169052576675,
+      "pixel_ap": 0.3913399487029457,
+      "aupro_030": 0.9464352480905105,
+      "demo_fpr": 0.016666666666666666,
+      "demo_fnr": 0.21
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9896666666666667,
+      "image_ap": 0.9939035562713624,
+      "pixel_auroc": 0.9542777441125871,
+      "pixel_ap": 0.41294995736296286,
+      "aupro_030": 0.951120461943232,
+      "demo_fpr": 0.08333333333333333,
+      "demo_fnr": 0.05
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9778333333333333,
+      "image_ap": 0.986844287326962,
+      "pixel_auroc": 0.9540630346688797,
+      "pixel_ap": 0.4169392021261501,
+      "aupro_030": 0.9486899001398119,
+      "demo_fpr": 0.05,
+      "demo_fnr": 0.18
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9915,
+      "image_ap": 0.9950744433017724,
+      "pixel_auroc": 0.9571875407043109,
+      "pixel_ap": 0.43555614152027716,
+      "aupro_030": 0.9587252094607679,
+      "demo_fpr": 0.1,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "capsules",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9785000000000001,
+      "image_ap": 0.9881374917076216,
+      "pixel_auroc": 0.9541487601274079,
+      "pixel_ap": 0.41362279155101356,
+      "aupro_030": 0.953469260432987,
+      "demo_fpr": 0.08333333333333333,
+      "demo_fnr": 0.09
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9279999999999999,
+      "image_ap": 0.9679965517108857,
+      "pixel_auroc": 0.9872756757922848,
+      "pixel_ap": 0.4825238868293608,
+      "aupro_030": 0.942437627248176,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.26
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9332,
+      "image_ap": 0.9672619939249305,
+      "pixel_auroc": 0.9886034046453054,
+      "pixel_ap": 0.5072225954111473,
+      "aupro_030": 0.9491252475830766,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.37
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9334,
+      "image_ap": 0.9706399927667713,
+      "pixel_auroc": 0.9884054995616791,
+      "pixel_ap": 0.5044834293969421,
+      "aupro_030": 0.9483114777247611,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.49
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9328000000000001,
+      "image_ap": 0.968893693629203,
+      "pixel_auroc": 0.9897843983630866,
+      "pixel_ap": 0.5232149442786536,
+      "aupro_030": 0.9499719398597417,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.3
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9344,
+      "image_ap": 0.9689104684622385,
+      "pixel_auroc": 0.9911704348389411,
+      "pixel_ap": 0.5554502413417809,
+      "aupro_030": 0.9546209944461667,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.21
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9366000000000001,
+      "image_ap": 0.9708794214664489,
+      "pixel_auroc": 0.9922958180030541,
+      "pixel_ap": 0.5675191473955052,
+      "aupro_030": 0.967266175378249,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.34
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9506,
+      "image_ap": 0.9759938985568921,
+      "pixel_auroc": 0.9917105247128617,
+      "pixel_ap": 0.5639708028755144,
+      "aupro_030": 0.954817412666284,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.35
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9262,
+      "image_ap": 0.9656003477524787,
+      "pixel_auroc": 0.99320062813855,
+      "pixel_ap": 0.5912048432810787,
+      "aupro_030": 0.9545476394181779,
+      "demo_fpr": 0.0,
+      "demo_fnr": 0.41
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9274,
+      "image_ap": 0.9625705118159691,
+      "pixel_auroc": 0.9919192706001176,
+      "pixel_ap": 0.5801131910219081,
+      "aupro_030": 0.9464656176960414,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.41
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9518,
+      "image_ap": 0.9770668370697217,
+      "pixel_auroc": 0.9932366639400649,
+      "pixel_ap": 0.5949895731701876,
+      "aupro_030": 0.9542029370653647,
+      "demo_fpr": 0.02,
+      "demo_fnr": 0.35
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9506000000000001,
+      "image_ap": 0.9745901962129924,
+      "pixel_auroc": 0.9930616432377872,
+      "pixel_ap": 0.6020491982869822,
+      "aupro_030": 0.9533127276969302,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.29
+    },
+    {
+      "method": "balanced_memory",
+      "category": "cashew",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9359999999999999,
+      "image_ap": 0.9685796071573153,
+      "pixel_auroc": 0.9934482729252496,
+      "pixel_ap": 0.6145383981658132,
+      "aupro_030": 0.9556914534842161,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.27
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9818,
+      "image_ap": 0.9916067334897657,
+      "pixel_auroc": 0.995244658040968,
+      "pixel_ap": 0.6948836375785848,
+      "aupro_030": 0.9069245910188616,
+      "demo_fpr": 0.28,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9902,
+      "image_ap": 0.9952070765243335,
+      "pixel_auroc": 0.9950648462209738,
+      "pixel_ap": 0.7472367082387535,
+      "aupro_030": 0.909690598369747,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9802000000000001,
+      "image_ap": 0.9917562523191099,
+      "pixel_auroc": 0.9948978430774092,
+      "pixel_ap": 0.68545133197332,
+      "aupro_030": 0.9221990212257442,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.03
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.986,
+      "image_ap": 0.9935760744737947,
+      "pixel_auroc": 0.9953395094876971,
+      "pixel_ap": 0.736184394069618,
+      "aupro_030": 0.91432562867928,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9833999999999999,
+      "image_ap": 0.9927260856539861,
+      "pixel_auroc": 0.9951992144374673,
+      "pixel_ap": 0.7225684812897932,
+      "aupro_030": 0.9225386472060845,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.03
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9884,
+      "image_ap": 0.9947459996927467,
+      "pixel_auroc": 0.994943287791114,
+      "pixel_ap": 0.7010780781329995,
+      "aupro_030": 0.9142004470522815,
+      "demo_fpr": 0.08,
+      "demo_fnr": 0.04
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9872,
+      "image_ap": 0.9941828258848634,
+      "pixel_auroc": 0.9954176177989497,
+      "pixel_ap": 0.7354523520517473,
+      "aupro_030": 0.9211248362120449,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9876,
+      "image_ap": 0.9944055854981602,
+      "pixel_auroc": 0.9954362655295922,
+      "pixel_ap": 0.7195653624595839,
+      "aupro_030": 0.9303224930017941,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9934,
+      "image_ap": 0.9970069092043596,
+      "pixel_auroc": 0.995280148740904,
+      "pixel_ap": 0.7038492044231132,
+      "aupro_030": 0.9203558307789217,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.989,
+      "image_ap": 0.9949655916266856,
+      "pixel_auroc": 0.9955930813610548,
+      "pixel_ap": 0.7331945352759273,
+      "aupro_030": 0.9273803526457052,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.01
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9928,
+      "image_ap": 0.9967577406095209,
+      "pixel_auroc": 0.995599684686149,
+      "pixel_ap": 0.7063343766160282,
+      "aupro_030": 0.9266670175534377,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "chewinggum",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9836,
+      "image_ap": 0.9931373866904123,
+      "pixel_auroc": 0.994825659296085,
+      "pixel_ap": 0.6011223825081942,
+      "aupro_030": 0.9244482296038389,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.03
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9444,
+      "image_ap": 0.9756887056734728,
+      "pixel_auroc": 0.9629170511212461,
+      "pixel_ap": 0.3747464004406566,
+      "aupro_030": 0.9269361289912894,
+      "demo_fpr": 0.06,
+      "demo_fnr": 0.14
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.9578,
+      "image_ap": 0.9822720031545915,
+      "pixel_auroc": 0.9628124226450303,
+      "pixel_ap": 0.3636297775061912,
+      "aupro_030": 0.9196589839963758,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.1
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9794,
+      "image_ap": 0.9906199278807848,
+      "pixel_auroc": 0.9650390341922915,
+      "pixel_ap": 0.3827000291426156,
+      "aupro_030": 0.9338705442153713,
+      "demo_fpr": 0.04,
+      "demo_fnr": 0.11
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9616,
+      "image_ap": 0.9834498138338083,
+      "pixel_auroc": 0.9671788132026495,
+      "pixel_ap": 0.3966031206181779,
+      "aupro_030": 0.9263061018808781,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.978,
+      "image_ap": 0.9899379257406588,
+      "pixel_auroc": 0.9687969559565565,
+      "pixel_ap": 0.4020313688387983,
+      "aupro_030": 0.9345044885065544,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.04
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9715999999999999,
+      "image_ap": 0.9879268989358294,
+      "pixel_auroc": 0.9638708866984307,
+      "pixel_ap": 0.37698091244340315,
+      "aupro_030": 0.9360425286562082,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9698,
+      "image_ap": 0.9868281489674664,
+      "pixel_auroc": 0.9714134928736848,
+      "pixel_ap": 0.4233091474419274,
+      "aupro_030": 0.9325720237152579,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9680000000000001,
+      "image_ap": 0.9857449430616636,
+      "pixel_auroc": 0.9673202954452034,
+      "pixel_ap": 0.3931572155781043,
+      "aupro_030": 0.9340000760840805,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9838,
+      "image_ap": 0.9925557510791033,
+      "pixel_auroc": 0.9700410728048598,
+      "pixel_ap": 0.4162546678462688,
+      "aupro_030": 0.9302413337449352,
+      "demo_fpr": 0.06,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9682,
+      "image_ap": 0.9861460369208239,
+      "pixel_auroc": 0.9725977588670729,
+      "pixel_ap": 0.4288796171111174,
+      "aupro_030": 0.93762809747047,
+      "demo_fpr": 0.16,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.986,
+      "image_ap": 0.9937038028755666,
+      "pixel_auroc": 0.9725306467545997,
+      "pixel_ap": 0.43196039638669964,
+      "aupro_030": 0.93542641771929,
+      "demo_fpr": 0.14,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "fryum",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9886,
+      "image_ap": 0.9943735717146233,
+      "pixel_auroc": 0.9723346760033316,
+      "pixel_ap": 0.4298619949537806,
+      "aupro_030": 0.9393492720308044,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 0,
+      "image_auroc": 0.9288000000000001,
+      "image_ap": 0.9644989346384276,
+      "pixel_auroc": 0.9899523861326226,
+      "pixel_ap": 0.4247611241267758,
+      "aupro_030": 0.9609467372738267,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.19
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 1,
+      "image_auroc": 0.8902,
+      "image_ap": 0.9392408778441338,
+      "pixel_auroc": 0.9897073471799424,
+      "pixel_ap": 0.43668187945539,
+      "aupro_030": 0.9585469150669113,
+      "demo_fpr": 0.44,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 1,
+      "seed": 2,
+      "image_auroc": 0.9436,
+      "image_ap": 0.9707437437021855,
+      "pixel_auroc": 0.9904458175391708,
+      "pixel_ap": 0.4531603279158236,
+      "aupro_030": 0.9620749985380139,
+      "demo_fpr": 0.12,
+      "demo_fnr": 0.18
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 0,
+      "image_auroc": 0.9068,
+      "image_ap": 0.9496401604072552,
+      "pixel_auroc": 0.9909283622063851,
+      "pixel_ap": 0.44548431665001154,
+      "aupro_030": 0.9622963931030825,
+      "demo_fpr": 0.4,
+      "demo_fnr": 0.06
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 1,
+      "image_auroc": 0.9488,
+      "image_ap": 0.9732494878087916,
+      "pixel_auroc": 0.990773143482015,
+      "pixel_ap": 0.44809570740031046,
+      "aupro_030": 0.9694493301864164,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 2,
+      "seed": 2,
+      "image_auroc": 0.9408000000000001,
+      "image_ap": 0.9707307751912254,
+      "pixel_auroc": 0.9879248562453112,
+      "pixel_ap": 0.38181242447278574,
+      "aupro_030": 0.9754747743941546,
+      "demo_fpr": 0.24,
+      "demo_fnr": 0.08
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 0,
+      "image_auroc": 0.9450000000000001,
+      "image_ap": 0.9693389856574057,
+      "pixel_auroc": 0.9916662132860051,
+      "pixel_ap": 0.4650279826014098,
+      "aupro_030": 0.9654615441157481,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.07
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 1,
+      "image_auroc": 0.9614,
+      "image_ap": 0.979982776726081,
+      "pixel_auroc": 0.9912212735259766,
+      "pixel_ap": 0.44816367570242677,
+      "aupro_030": 0.9722574327730543,
+      "demo_fpr": 0.56,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 4,
+      "seed": 2,
+      "image_auroc": 0.9813999999999999,
+      "image_ap": 0.9908208879090388,
+      "pixel_auroc": 0.9907166297897082,
+      "pixel_ap": 0.4411787970253806,
+      "aupro_030": 0.9755663570623659,
+      "demo_fpr": 0.3,
+      "demo_fnr": 0.02
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 0,
+      "image_auroc": 0.9594,
+      "image_ap": 0.9764035898123485,
+      "pixel_auroc": 0.9920792936982789,
+      "pixel_ap": 0.4719350106391563,
+      "aupro_030": 0.9694028210031884,
+      "demo_fpr": 0.44,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 1,
+      "image_auroc": 0.9874,
+      "image_ap": 0.9935628896578033,
+      "pixel_auroc": 0.9916612981127215,
+      "pixel_ap": 0.45737839751041015,
+      "aupro_030": 0.9745249745520567,
+      "demo_fpr": 0.34,
+      "demo_fnr": 0.0
+    },
+    {
+      "method": "balanced_memory",
+      "category": "pipe_fryum",
+      "shot": 8,
+      "seed": 2,
+      "image_auroc": 0.9402,
+      "image_ap": 0.9656197302277264,
+      "pixel_auroc": 0.9918079442546676,
+      "pixel_ap": 0.4828095964625765,
+      "aupro_030": 0.9639169276874088,
+      "demo_fpr": 0.2,
+      "demo_fnr": 0.08
+    }
+  ],
+  "elapsed_seconds": 3813.709359884262
+}

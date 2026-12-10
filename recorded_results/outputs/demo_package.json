@@ -1,0 +1,12 @@
+{
+  "path": "<PROJECT_ROOT>\\submission\\anomaly_demo.zip",
+  "bytes": 95558600,
+  "sha256": "5340ff9808e01c39a3c18f86be14d013fbe05860a7af6aaa53fb14f04e8b4b4f",
+  "members": 319,
+  "crc_check": "passed",
+  "video_frames": 300,
+  "video_seconds": 20,
+  "video_type": "saved measured results walkthrough, not live screen recording",
+  "scope": "1-shot seed 0 all six categories and five methods",
+  "fresh_environment_run": "passed: all 30 configurations; CPU and GPU paths; shared encoder"
+}

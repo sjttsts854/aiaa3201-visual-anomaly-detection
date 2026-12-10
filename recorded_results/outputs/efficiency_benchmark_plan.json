@@ -1,0 +1,30 @@
+{
+  "methods": [
+    "anomalydino",
+    "random_memory",
+    "coverage_memory",
+    "balanced_memory"
+  ],
+  "categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "pipe_fryum"
+  ],
+  "shots": [
+    1,
+    8
+  ],
+  "seed": 0,
+  "query_images": "all 20 held-out normal calibration images per category",
+  "rounds": 3,
+  "warmup": "discard round 0 for each category/shot",
+  "ordering": "seeded interleaving of four DINO methods each round; seed=20261113",
+  "includes": "read, preprocess, frozen features, PCA mask, CPU search, top-1% image aggregation",
+  "excludes": "model loading, bank construction, native-map rendering, map writing, metric evaluation",
+  "cpu_threads": 4,
+  "purpose": "measurement only; no threshold or method-parameter selection",
+  "manifest_sha256": "67de1dacaf39b1205267bcaebddee2ec9d9c58f164cb75101b19d5dc7e35ea88"
+}

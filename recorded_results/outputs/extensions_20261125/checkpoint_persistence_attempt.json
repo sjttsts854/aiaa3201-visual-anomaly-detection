@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-25T12:52:47.915978+00:00",
+  "artifact": "outputs/extensions_20261125/extension_checkpoint.zip",
+  "operation": "prepared helper replacement of existing checkpoint, expected version1",
+  "status": "failed_before_preparation",
+  "observed_error": "hosted apps tools/list request failed: network",
+  "exit_code": 1,
+  "last_confirmed_remote_version": 1,
+  "mutation_started": false,
+  "local_checkpoint_available": true,
+  "policy": "No switch to direct writes after starting the required helper route; final local artifacts remain in the requested Project2 workspace."
+}

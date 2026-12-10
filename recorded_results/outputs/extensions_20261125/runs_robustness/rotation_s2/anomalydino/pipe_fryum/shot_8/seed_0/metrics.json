@@ -1,0 +1,70 @@
+{
+  "image_auroc": 0.9554,
+  "image_ap": 0.975549703960186,
+  "image_ap_positive_class": "anomaly",
+  "image_count": 150,
+  "category": "pipe_fryum",
+  "method": "anomalydino",
+  "shot": 8,
+  "seed": 0,
+  "condition": "rotation_s2",
+  "threshold": 0.14808254810896793,
+  "false_positives": 22,
+  "false_negatives": 1,
+  "normal_test_count": 50,
+  "defect_test_count": 100,
+  "threshold_policy": "legacy clean-calibration threshold reused without refitting",
+  "pixel_mode": "native-all",
+  "metric_provenance": {
+    "sources": {
+      "extensions/run_robustness.py": "e2c69d27d1f5489d26931fafe9c3a9ff506ca8e260558f65d2c9b3e586f7f476",
+      "extensions/extra_metrics.py": "bfede2c85e5de389b8c2b5116bea5cd9d256bfe243e5c697fdae93897caef777",
+      "extensions/robustness.py": "cdc979e2517a7b2945c035b44eef889acac0b52970c2d7eb6ed00bb2aff1c1d2",
+      "metrics.py": "b0ddccf80a7bda13f96e6ad28c4e60dc069efde39bbc143362f8196e8b5f45d8",
+      "third_party/AnomalyDINO/src/utils.py": "2740eb2fa03bd78d714f3527e3217c0534e91957cc4c2ce41856373e657e0be8"
+    },
+    "map_rendering": "restore raw grid to float64, then official dists2map bilinear native resize and sigma-4 Gaussian smoothing",
+    "valid_support": "reconstructed independently from recorded corruption geometry; invalid pixels excluded",
+    "score_normalization": "none"
+  },
+  "inference_config_sha256": "40cf77f5ff34d7fee42b6bc03067cd94b249b67fe1f0bd276abb026eb89b4039",
+  "predictions_sha256": "a32931233511660de8223ed3ee0f33abfe0c7e95720708a922c9f520986a9f9c",
+  "native_pixel_metrics": {
+    "pixel_auroc": 0.99095215216418,
+    "pixel_ap": 0.4675331560508594,
+    "aupro_030": 0.9659108615047128,
+    "evaluation_protocol": {
+      "raster": "native supplied raster; unchanged",
+      "algorithm": "two-pass exact positive-threshold counting; one negative-image sort at a time",
+      "score_normalization": "none",
+      "score_precision": "input scores preserved through float64 conversion",
+      "thresholds": "all distinct positive scores with strict/inclusive negative counts; exact ties",
+      "ap": "non-interpolated average precision; anomaly pixel positive",
+      "aupro": "equal 8-connected GT region weights; global normal-pixel FPR",
+      "aupro_fpr_limit": 0.3,
+      "aupro_normalization": 0.3,
+      "image_count": 150,
+      "normal_image_count": 50,
+      "evaluated_pixel_count": 161240400,
+      "positive_pixel_count": 2016733,
+      "negative_pixel_count": 159223667,
+      "excluded_pixel_count": 63789600,
+      "valid_support": "all pixels unless caller supplies explicit valid support; components on GT intersect valid",
+      "evaluated_component_count": 445,
+      "distinct_positive_score_count": 2016733,
+      "evaluated_shapes": [
+        [
+          1154,
+          1300
+        ]
+      ],
+      "raster_resize": "none",
+      "histogram_approximation": false
+    }
+  },
+  "pixel_auroc_native": 0.99095215216418,
+  "complete": true,
+  "mandatory_native_auroc_complete": true,
+  "native_optional_metrics_complete": true,
+  "diagnostic": false
+}

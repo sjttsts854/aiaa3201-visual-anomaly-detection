@@ -1,0 +1,74 @@
+{
+  "category": "candle",
+  "method": "balanced_memory",
+  "shot": 8,
+  "seed": 0,
+  "device": "cuda",
+  "source_image": "examples/candle/bad.JPG",
+  "source_image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+  "result": {
+    "score": 0.14080605723641135,
+    "threshold": 0.15187901475212792,
+    "binary_decision": "OK",
+    "normalized_margin": 0.5152831326831626,
+    "margin_band": 0.25,
+    "score_is_probability": false,
+    "confidence_is_probability": false,
+    "selective_decision": "OK",
+    "decision": "OK",
+    "category": "candle",
+    "method": "balanced_memory",
+    "shot": 8,
+    "seed": 0,
+    "references": [
+      "0023.JPG",
+      "0025.JPG",
+      "0028.JPG",
+      "0029.JPG",
+      "0030.JPG",
+      "0031.JPG",
+      "0032.JPG",
+      "0033.JPG"
+    ],
+    "training_regime": "8 normal reference images",
+    "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+    "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+    "feature_cache_enabled": false,
+    "heatmap_limits": [
+      0.0,
+      0.22918909788131714
+    ],
+    "inference_seconds": 0.06570009999268223,
+    "source_image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+    "formal_batch_threshold": 0.15187901475212792,
+    "formal_batch_metrics_are_distinct_from_interactive_policy": true
+  },
+  "native_image_shape": [
+    1168,
+    1284,
+    3
+  ],
+  "raw_map_shape": [
+    32,
+    35
+  ],
+  "native_map_shape": [
+    1168,
+    1284
+  ],
+  "arrays_path": "validation_actual_outputs/candle_balanced_memory_shot8.npz",
+  "arrays_sha256": "feb8ccef9afe9ade53013164ca90b8501bc178a65d35e03417623258bcf927e8",
+  "feature_cache_enabled": false,
+  "bundled_reference_paths": [
+    "data/VisA_pytorch/1cls/candle/train/good/0023.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0025.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0028.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0029.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0030.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0031.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0032.JPG",
+    "data/VisA_pytorch/1cls/candle/train/good/0033.JPG"
+  ],
+  "bundled_checkpoint_dir": null,
+  "calibration_sha256": "3e519d3078f4155ea0fdfe1755ff8797ef07b0942212d049f715fc91dbc70903"
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+  File "<PROJECT_ROOT>\extensions\demo_unpacked_validation.py", line 203, in validate_archive
+    extracted_root = _safe_extract(archive, destination)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\extensions\demo_unpacked_validation.py", line 84, in _safe_extract
+    bundle.extractall(destination)
+  File "D:\Anaconda\envs\UIE\Lib\zipfile\__init__.py", line 1744, in extractall
+    self._extract_member(zipinfo, path, pwd)
+  File "D:\Anaconda\envs\UIE\Lib\zipfile\__init__.py", line 1801, in _extract_member
+    open(targetpath, "wb") as target:
+    ^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<PROJECT_ROOT>\\outputs\\extensions_20261125\\demo\\unpacked_cb0350d48608_20261125T132619731203Z\\anomaly_demo_expanded\\.cache\\torch\\hub\\facebookresearch_dinov2_main\\dinov2\\eval\\segmentation_m2f\\models\\plugins\\msdeformattn_pixel_decoder.py'

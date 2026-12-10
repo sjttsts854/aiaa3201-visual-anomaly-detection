@@ -1,0 +1,335 @@
+{
+  "complete": true,
+  "archive_path": "<PROJECT_ROOT>\\submission\\anomaly_demo_expanded.zip",
+  "archive_sha256": "acec7b1ec7210f3acaac796ea61e7c18c27dcabcac3798883a3078a67f071211",
+  "assignment_filename_path": "<PROJECT_ROOT>\\submission\\expanded\\anomaly_demo.zip",
+  "assignment_filename_sha256": "acec7b1ec7210f3acaac796ea61e7c18c27dcabcac3798883a3078a67f071211",
+  "fresh_extraction_directory": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4",
+  "started_utc": "2026-11-25T13:35:29.590896+00:00",
+  "gpu_process_exit_code": 0,
+  "extracted_root": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded",
+  "fresh_extraction": true,
+  "checked_cases": [
+    {
+      "category": "candle",
+      "method": "anomalydino",
+      "shot": 1,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+      "score": 0.2034901109608737,
+      "expected_score": 0.2034901109608737,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        32,
+        35
+      ],
+      "native_map_shape": [
+        1168,
+        1284
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "05c4abba61313d9f1031df3bf27d15d0c17016399e75b108d5286770e90781dc",
+      "actual_arrays_sha256": "e43afe88bb86d001ceb41837b2b71e136473497cc91c43f89aa5a28a5632e02e",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\candle_anomalydino_shot1.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "candle",
+      "method": "balanced_memory",
+      "shot": 8,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "c004dbc05698f01cf415e07d2a8cf8fef48aa19516eece6600e13f92f1f788b7",
+      "score": 0.14080605723641135,
+      "expected_score": 0.14080605723641135,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        32,
+        35
+      ],
+      "native_map_shape": [
+        1168,
+        1284
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "ab2fdb3146a1a10c2458cf87825796fc04e99ca26d9c4cf6db4dac8e3970a05b",
+      "actual_arrays_sha256": "feb8ccef9afe9ade53013164ca90b8501bc178a65d35e03417623258bcf927e8",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\candle_balanced_memory_shot8.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_multilayer",
+      "shot": 1,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "c7e81efefcdb31b22bf6087ad74575446013eb2f3925c0e3265d467a2caaad7c",
+      "score": 0.2238553007443746,
+      "expected_score": 0.2238553007443746,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        32,
+        48
+      ],
+      "native_map_shape": [
+        1000,
+        1500
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "d99fc2fab092785d2efc2a17af1d264d0332f0eac4feb79dd4ddfcad72e75ff1",
+      "actual_arrays_sha256": "8380d56cd6a3532fabcd0ce60295af243ec384c00390e54bbee30d13547cc95c",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\capsules_dino_multilayer_shot1.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "cashew",
+      "method": "dino_foreground",
+      "shot": 8,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "f28c4dad19810bc27bd38389a430dcc77c4aace06a5350e74c66c9ccb38affbd",
+      "score": 0.16863011866807937,
+      "expected_score": 0.16863011866807937,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        32,
+        34
+      ],
+      "native_map_shape": [
+        1176,
+        1274
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "2df8ff02ba429fd91e41f0d4bfa0aac758c63a42fb096869b92a874c6fbeec11",
+      "actual_arrays_sha256": "6bb56e9bdbaa06efccf07c2de0a17905a287a70c25ed4502e4fc04fd8b8b96e4",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\cashew_dino_foreground_shot8.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "capsules",
+      "method": "dino_multilayer_balanced25",
+      "shot": 1,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "c7e81efefcdb31b22bf6087ad74575446013eb2f3925c0e3265d467a2caaad7c",
+      "score": 0.2382698933283488,
+      "expected_score": 0.2382698933283488,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        32,
+        48
+      ],
+      "native_map_shape": [
+        1000,
+        1500
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "2e65f463eb465606b10ebea82d0e02541b5cae797c11d6e4de23cdb06b595b94",
+      "actual_arrays_sha256": "8b4e2a82d53e9aca1af79d14edcc6b085d244ab61ce19de168c754023a7bde98",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\capsules_dino_multilayer_balanced25_shot1.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ssim",
+      "shot": 8,
+      "seed": 0,
+      "device": "cpu",
+      "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+      "score": 0.6784194707870483,
+      "expected_score": 0.6784194707870483,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        448,
+        532
+      ],
+      "native_map_shape": [
+        1118,
+        1342
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "614769cd9321ea02611b8cd185656e0d1973f7437396c031dd92f8a7d1be4892",
+      "actual_arrays_sha256": "c77da58f7dc199cf88cdbb6b775025e7a76a303e5c8ca3a5461be6473cbbf20a",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\chewinggum_template_ssim_shot8.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_rgb",
+      "shot": 1,
+      "seed": 0,
+      "device": "cpu",
+      "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+      "score": 0.30808261036872864,
+      "expected_score": 0.30808261036872864,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        448,
+        532
+      ],
+      "native_map_shape": [
+        1118,
+        1342
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "ade7151f41c3e6782c8d03679e48525b836fa52a60974ce7dd3b26b64dd6a5ee",
+      "actual_arrays_sha256": "20c0c5cd0252e346a976a99fb7593fd26b2de56ee7d58e812bffc9e364c1f556",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\chewinggum_template_ecc_rgb_shot1.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "chewinggum",
+      "method": "template_ecc_ssim",
+      "shot": 8,
+      "seed": 0,
+      "device": "cpu",
+      "source_image_sha256": "cf54dc3b8aee8cc4c60b83553a5934d847e9f8fcf94406c359fe2fea17810dd9",
+      "score": 0.6745652556419373,
+      "expected_score": 0.6745652556419373,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        448,
+        532
+      ],
+      "native_map_shape": [
+        1118,
+        1342
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "8ca23ab4d6ee479328ef3ef34cc5c478b0a8fcd47a1f84a2c49e49c7ec8b7d70",
+      "actual_arrays_sha256": "8035e7073079e18da820af49d506fe7855a7d56fca972b68f8c5d4028d94e642",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\chewinggum_template_ecc_ssim_shot8.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "fryum",
+      "method": "normal_cae",
+      "shot": 0,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "44139ec9efb05d7106c45000d65f9310edf3bb47a9931b6a080b91ddd64222d5",
+      "score": 0.19271738827228546,
+      "expected_score": 0.19271738827228546,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        448,
+        672
+      ],
+      "native_map_shape": [
+        1000,
+        1500
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "f2023d1677567a80792aaefd62bc42a759da923fc36eb02f366e238b90e90802",
+      "actual_arrays_sha256": "0ef0f42777c95697fc33289866abbd3594d2e94539cd6b2d89ae369e3f711855",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\fryum_normal_cae_shot0.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    },
+    {
+      "category": "pipe_fryum",
+      "method": "cutpaste_head",
+      "shot": 8,
+      "seed": 0,
+      "device": "cuda",
+      "source_image_sha256": "6f5b7859cf761971e7708bc08a8fa0da3fef70c5c9d1f06b32e81ab8cdcdc2ce",
+      "score": -0.5086527466773987,
+      "expected_score": -0.5086527466773987,
+      "score_absolute_difference": 0.0,
+      "threshold_absolute_difference": 0.0,
+      "raw_map_max_absolute_difference": 0.0,
+      "native_map_max_absolute_difference": 0.0,
+      "raw_map_shape": [
+        32,
+        36
+      ],
+      "native_map_shape": [
+        1154,
+        1300
+      ],
+      "absolute_tolerance": 1e-05,
+      "score_map_agreement": true,
+      "expected_raw_map_sha256": "4be7d0154965862180372af302082517b4ae887f5402b083aa02fe54a534e74b",
+      "actual_arrays_sha256": "5eedaed7a7eff8568fdb57b52768e0ac186224bc7dfa6d0b8b0dc5afddab1a54",
+      "actual_arrays_path": "<PROJECT_ROOT>\\tmp\\p2v_acec7b1e_7387f4\\anomaly_demo_expanded\\validation_actual_outputs\\pipe_fryum_cutpaste_head_shot8.npz",
+      "comparison_scope": "one fixed first-defect query; not exhaustive arbitrary-image parity"
+    }
+  ],
+  "checked_case_count": 10,
+  "checked_methods": [
+    "anomalydino",
+    "balanced_memory",
+    "dino_multilayer",
+    "dino_foreground",
+    "dino_multilayer_balanced25",
+    "template_ssim",
+    "template_ecc_rgb",
+    "template_ecc_ssim",
+    "normal_cae",
+    "cutpaste_head"
+  ],
+  "score_map_agreement": true,
+  "source_and_model_paths_within_extraction": true,
+  "no_full_project_cache_reliance": true,
+  "network_disabled_in_child": true,
+  "payload_files_verified": 783,
+  "child_evidence_path": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\demo\\unpacked_evidence_acec7b1ec721\\child_validation.json",
+  "copied_evidence_directory": "<PROJECT_ROOT>\\outputs\\extensions_20261125\\demo\\unpacked_evidence_acec7b1ec721",
+  "evidence_files_sha256": {
+    "archive_demo_catalog.json": "151ecb567dfc9207e8492d8ecbecc8ede7869d2bfdb3c765bec81f7bee404c09",
+    "archive_payload_SHA256SUMS.json": "49b711334d51c22e27ecac9d50b0c760b923e84b558a3c8f51b71e867a72a06b",
+    "archive_video_manifest.json": "2daaf739ee5c0aa89386fe76d756650916d4d0368749bf78cd3a06f7e71ff03f",
+    "candle_anomalydino_shot1.json": "c5925cab233482dedaf50d65bc0f328feab99fb314faff5227212cd880b5b90c",
+    "candle_balanced_memory_shot8.json": "2781f5aeb15bafd44d811a568986a6c52619b470a20e293b77dae4089eb237d7",
+    "capsules_dino_multilayer_balanced25_shot1.json": "ece184bfb4e288e903c60d8e7a11e282e4936e806acc918d26fde414b55a6669",
+    "capsules_dino_multilayer_shot1.json": "3874afde5288e74cad05fac21906d7e3aa086ade2549fd4a5f434b0fb0bbc897",
+    "cashew_dino_foreground_shot8.json": "39f068d540a7f28ebbf572fb95339a4165436120d8b0be36f8c71c1f6dae2101",
+    "chewinggum_template_ecc_rgb_shot1.json": "bfcf259144057eb0ce6f3e25ed1a0a311746093a023b22a21a4aed8091193a5c",
+    "chewinggum_template_ecc_ssim_shot8.json": "c220ca9e9cdf3755598b62940d55e59a6bb563e9126332969da94900a4f03733",
+    "chewinggum_template_ssim_shot8.json": "ae8f76bbb898d03582fe008d44a3425dcedab06ad3feb4645919455097ddbdfb",
+    "child_validation.json": "4b02f461a4148f368681c24f3c762afb8e234aa6c86809377adea129447b78f8",
+    "environment_versions.json": "00ff3f8a091b8d5a47176cf4b75b7ecb17873c0bb311712872e2f6afb64db311",
+    "fryum_normal_cae_shot0.json": "55aeae68c7d8ec2a7480a73b9f4f666b5da07590d22fa0ba55f97dd5b8f85709",
+    "pipe_fryum_cutpaste_head_shot8.json": "8e629fbf6f5cb9edd68df62ee2a5ca03352fd9913f394a29bd651aef1f13a265",
+    "PROVENANCE.json": "6a378a98ddd7db0a2ee157580eb21247a3860db3aecb86d9dd9be54e332e8aad",
+    "runtime_import_versions.json": "3461927444942b598c81601859abe8ac3af07854f33b7be213bdfabeec045eb2"
+  },
+  "environment_note": "Existing project virtual environment supplies dependencies; code/data/weights come from the fresh archive, not a new dependency environment",
+  "completed_utc": "2026-11-25T13:36:04.276710+00:00"
+}

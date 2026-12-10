@@ -1,0 +1,41 @@
+{
+  "scope": "all360 legacy configurations; original scores and mandatory teacher threshold retained",
+  "methods": [
+    "template",
+    "anomalydino",
+    "random_memory",
+    "coverage_memory",
+    "balanced_memory"
+  ],
+  "categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "pipe_fryum"
+  ],
+  "shots": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "primary_alpha": 0.05,
+  "fixed_sensitivity_alphas": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "pvalue": "(1 + count(calibration_score >= test_score)) / 21",
+  "decision": "NG iff pvalue <= alpha; no test labels used for decisions",
+  "historical_disclosure": "Legacy test results and the primary reliability analysis were inspected before this supplement was proposed. Alpha choices are fixed before running this supplement.",
+  "assumptions_and_limitations": "Marginal finite-sample claims require exchangeable calibration and normal test scores, with the scoring function independent of calibration. Sorted first20 calibration selection and train/test distribution shift make these assumptions unverified here. No empirical 5% FPR guarantee is claimed. Marginal validity is not validity conditional on this particular calibration set.",
+  "source": "Bates et al., Testing for Outliers with Conformal p-values, Ann. Statist. 51(1):149-178, 2023, Eq.(3), https://arxiv.org/abs/2104.08279",
+  "implementation_sha256": "2c20d84672db54e1ea852deec7fe2b096e19464886f105364d6795a7c323c612"
+}

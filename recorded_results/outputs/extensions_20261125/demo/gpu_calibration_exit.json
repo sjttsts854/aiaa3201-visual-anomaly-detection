@@ -1,0 +1,12 @@
+{
+  "pid": 38860,
+  "create_time": 1795612065.74965,
+  "role": "authorized remaining78 demo calibration; preserve36 CPU template records",
+  "started_unix": 1795612067.1505775,
+  "native_configurations": 114,
+  "already_calibrated": 36,
+  "error": "RuntimeError: Checkpoint inference differs from the saved first-query experiment: normal_cae/candle/0",
+  "exit_code": 1,
+  "completed_unix": 1795612122.644772,
+  "calibrated_after": 46
+}

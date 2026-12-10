@@ -1,0 +1,41 @@
+{
+  "score": 0.16863011866807937,
+  "threshold": 0.170795122012496,
+  "binary_decision": "OK",
+  "normalized_margin": 0.1197144964431024,
+  "margin_band": 0.25,
+  "score_is_probability": false,
+  "confidence_is_probability": false,
+  "selective_decision": "UNCERTAIN",
+  "decision": "OK",
+  "category": "cashew",
+  "method": "dino_foreground",
+  "shot": 8,
+  "seed": 0,
+  "references": [
+    "024.JPG",
+    "025.JPG",
+    "026.JPG",
+    "027.JPG",
+    "028.JPG",
+    "029.JPG",
+    "030.JPG",
+    "031.JPG"
+  ],
+  "training_regime": "8 normal reference images",
+  "threshold_source": "95th percentile of twenty held-out normal images, scored with the identical interactive policy",
+  "query_policy": "v1: DINO query PCA reset to seed0 before every image; twenty normals calibrated identically",
+  "feature_cache_enabled": false,
+  "heatmap_limits": [
+    0.0,
+    0.22858767211437225
+  ],
+  "inference_seconds": 0.11250590000418015,
+  "source_image_sha256": "f28c4dad19810bc27bd38389a430dcc77c4aace06a5350e74c66c9ccb38affbd",
+  "formal_batch_threshold": 0.170795122012496,
+  "formal_batch_metrics_are_distinct_from_interactive_policy": true,
+  "ground_truth": "bad",
+  "source_image": "data/VisA_extended/1cls/cashew/test/bad/000.JPG",
+  "case_selection": "first sorted test image of this label; fixed before viewing its outcome",
+  "source": "fresh interactive-policy prediction with separately recomputed normal calibration"
+}
