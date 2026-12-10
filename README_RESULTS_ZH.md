@@ -1,5 +1,5 @@
 > https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection
-> Public-copy note: publication was authorized on 2026-12-10. The summary below preserves the earlier delivery state; GitHub approval is no longer pending. Student identities and official AnomalyCLIP results remain unavailable. Historical result paths refer to recorded_results/outputs in this repository. Regenerable feature caches were removed on 2026-11-26.
+> Public-copy note: publication was authorized on 2026-12-10. The summary below preserves the earlier delivery state; GitHub approval is no longer pending. The current report identifies Jiatong SHEN (50027187) and Kingfung LUO (50012352). Official AnomalyCLIP results remain unavailable; identity-related pending items below describe the earlier snapshot. Historical result paths refer to recorded_results/outputs in this repository. Regenerable feature caches were removed on 2026-11-26.
 
 # AIAA3201 Project 2 扩展研究：结果与交付说明
 

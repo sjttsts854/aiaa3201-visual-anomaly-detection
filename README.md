@@ -53,13 +53,15 @@ explains original versus public file hashes.
 
 Dataset images, raw raster maps, feature caches and local environments are not
 part of this repository. Prepare upstream sources, data and weights using the
-documented commands. The validated demo ZIP, video, updated report PDF and report source are distributed
-through [Release v1.0.0](https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection/releases/tag/v1.0.0).
+documented commands. The updated report PDF and LaTeX source are available in
+[Release v1.0.1](https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection/releases/tag/v1.0.1).
+The validated demo ZIP and video remain available in
+[Release v1.0.0](https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection/releases/tag/v1.0.0).
 [Release-artifact metadata](provenance/release_assets.json) records their hashes.
 
 The demo supports ten methods and 114 calibrated configurations. Its original
 fresh-unpack check reproduced ten fixed cases exactly using the existing dependency
 environment; a clean dependency installation has not been validated.
 
-Public repository: https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Student names/IDs have not been supplied.
+Public repository: https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Group: Jiatong SHEN (50027187) and Kingfung LUO (50012352).
 No arXiv submission has occurred.

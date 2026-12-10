@@ -232,4 +232,4 @@ reproduced scores, raw maps and native maps exactly for ten fixed method cases.
 original-file preservation and complete experiment grids. See
 `README_RESULTS_ZH.md` for the final Chinese overview and file inventory.
 
-The user authorized public GitHub publication on 2026-12-10. Repository: https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Author names and student IDs remain for the group to supply. No arXiv submission has been performed.
+The user authorized public GitHub publication on 2026-12-10. Repository: https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Group: Jiatong SHEN (50027187) and Kingfung LUO (50012352). No arXiv submission has been performed.

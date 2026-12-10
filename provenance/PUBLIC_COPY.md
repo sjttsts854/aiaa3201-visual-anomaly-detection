@@ -14,8 +14,8 @@ Historical audit timestamps and local-ready states do not attest remote upload.
 
 On 2026-12-10 the user explicitly requested a public GitHub repository. Earlier
 notes saying publication needs approval describe the historical review stage;
-the confirmed destination is https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Student identities remain
-unsupplied. Official AnomalyCLIP and Direction D remain unevaluated.
+the confirmed destination is https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection. Student names and IDs were supplied and added in report update v1.0.1:
+Jiatong SHEN (50027187) and Kingfung LUO (50012352). Official AnomalyCLIP and Direction D remain unevaluated.
 
 The original regenerable feature caches were removed with user authorization
 on 2026-11-26. Older experiment notes describing their presence are historical.

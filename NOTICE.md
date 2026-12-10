@@ -32,6 +32,6 @@ redistributed. The repository archive excludes the dataset, pretrained weights,
 environments, caches, and private account configuration. The separately packaged
 local demo includes official DINOv2 weights and upstream license files.
 
-Author names and student IDs have not been supplied. The user authorized public
+Authors: Jiatong SHEN (50027187) and Kingfung LUO (50012352). The user authorized public
 GitHub publication on 2026-12-10. Publication does not submit coursework to the course
 platform. No additional license is assigned to the students' original work.

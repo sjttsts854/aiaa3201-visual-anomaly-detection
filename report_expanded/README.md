@@ -9,7 +9,7 @@ All 882 clean configurations and 228 robustness configurations have complete
 native evaluation. The 228 include 36 clean controls. The separate 72 post-hoc
 score-support variants are diagnostics, not replacements for those formal runs.
 AnomalyCLIP and direction D remain explicitly blocked by unavailable official
-assets. No substitute results are reported. Names and student IDs remain blank pending group input. The public
+assets. No substitute results are reported. The report identifies Jiatong SHEN (50027187) and Kingfung LUO (50012352). The public
 repository link in the abstract is https://github.com/sjttsts854/aiaa3201-visual-anomaly-detection.
 
 To reproduce the final report from the project root:
