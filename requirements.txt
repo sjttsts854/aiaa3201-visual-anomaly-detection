@@ -1,5 +1,5 @@
 # Install a CUDA-compatible torch/torchvision pair separately.
-numpy>=1.26,<2.3
+numpy>=2.0,<2.3
 opencv-python==4.11.0.86
 scipy
 scikit-learn
@@ -10,4 +10,5 @@ PyYAML
 tqdm
 tifffile
 pandas
+psutil==7.0.0
 pytest
